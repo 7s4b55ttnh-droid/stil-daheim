@@ -56,6 +56,8 @@
 "skandi": {"g": 95557, "p": [["Hafer", "#d3c4b4"], ["Milchkaffee", "#9e8168"], ["Tabak", "#7f6147"], ["Leder", "#6b4425"], ["Espresso", "#2a1405"]]},
 "skandinavisch-2": {"g": 75306, "p": [["Schnee", "#f5f7fa"], ["Eisblau", "#d2d5da"], ["Beton", "#aaa7a4"], ["Taupe", "#857c71"], ["Kaffee", "#463c31"]]},
 "start": {"g": 103392, "p": [["Weizen", "#f3cc92"], ["Kamel", "#cb9d68"], ["Tabak", "#825c37"], ["Olivbraun", "#4b3c12"], ["Mahagoni", "#41230c"]]},
+"tee": {"g": 60976, "p": [["Karamell", "#c38144"], ["Taupe", "#887068"], ["Teak", "#835635"], ["Walnuss", "#543927"], ["Ebenholz", "#14110a"]]},
+"tee-2": {"g": 81274, "p": [["Puder", "#d5bca7"], ["Kamel", "#c89d72"], ["Taupe", "#927560"], ["Bronze", "#906b31"], ["Leder", "#6f4b26"]]},
 "tischdeko": {"g": 80289, "p": [["Karamell", "#c18e57"], ["Haselnuss", "#99693e"], ["Walnuss", "#5b3d27"], ["Tinte", "#262b39"], ["Ebenholz", "#1f150d"]]},
 "tischdeko-2": {"g": 78660, "p": [["Kamel", "#c89a6e"], ["Taupe", "#927463"], ["Umbra", "#6b5040"], ["Mokka", "#462e1d"], ["Ebenholz", "#120904"]]},
 "vintage": {"g": 104796, "p": [["Düne", "#c2ad83"], ["Bernstein", "#ca7737"], ["Tabak", "#785a3b"], ["Rost", "#874a23"], ["Schokolade", "#3e1d0e"]]},
