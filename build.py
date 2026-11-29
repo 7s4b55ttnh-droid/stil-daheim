@@ -158,6 +158,75 @@ def amz(m):
     return amz_url(m.group(1))
 
 
+# ---- GLÄSER UND TASSEN IM VERGLEICH (seit 29.11.2026): {{GLAS:kaffee}} und {{GLAS:matcha}} ----
+# Jede Karte: Zeichnung im gleichen Maßstab (typische Maße in mm, nur zur Anschauung), Fassungsvermögen, wofür, worauf achten, Suche bei Amazon (Anzeige).
+# Die Mengen in „fuer“ stammen aus den Rezepten auf kaffee-rezepte.html und matcha.html. Keine Marken, keine Preise.
+# Felder: id, Name, Fassung, oben mm, unten mm, Höhe mm, Form (tasse|glas|doppel|schale|ausguss), Schichten von unten [(Anteil, Farbe)], Eis?, Für, Achte auf, Suchbegriff
+GL_K, GL_M, GL_S, GL_T = '#5b3a27', '#efe4d2', '#f8f2e7', '#86a04a'   # Kaffee, Milch, Schaum, Matcha
+GLAS = {
+    'kaffee': [
+        ('espresso', 'Espressotasse', '60 bis 90 ml', 62, 38, 54, 'tasse', [(.42, GL_K), (.06, '#c58a4e')], False, 'Espresso mit rund 25&nbsp;ml und den doppelten mit 50&nbsp;ml.', 'dicke Wand aus Porzellan, vor dem Bezug vorwärmen', 'Espressotassen dickwandig Porzellan 70 ml'),
+        ('cappuccino', 'Cappuccinotasse', '150 bis 160 ml', 90, 46, 62, 'tasse', [(.2, GL_K), (.5, '#b98b63'), (.2, GL_S)], False, 'Cappuccino: 25&nbsp;ml Espresso und 100&nbsp;ml Milch, die beim Schäumen auf rund 125&nbsp;ml wächst.', 'bauchige Form mit rundem Boden, darin verbindet sich der Schaum mit dem Espresso', 'Cappuccinotassen Set dickwandig 160 ml'),
+        ('doppelwand', 'Doppelwandiges Glas', '250 ml', 84, 62, 96, 'doppel', [(.2, GL_K), (.5, '#b98b63'), (.18, GL_S)], False, 'Cappuccino und Flat White, wenn man die Schichten sehen soll.', 'Borosilikatglas, außen bleibt es kühl; in der Spülmaschine nur, wenn der Hersteller es erlaubt', 'Doppelwandige Gläser Cappuccino 250 ml'),
+        ('latte', 'Latte-macchiato-Glas', '300 bis 350 ml', 74, 56, 140, 'glas', [(.5, GL_M), (.16, GL_K), (.22, GL_S)], False, 'Latte macchiato: erst die Milch, dann der Espresso, der sich als Schicht dazwischen setzt.', 'hohe, schlanke Form und ein langer Löffel dazu', 'Latte Macchiato Gläser 350 ml Set'),
+        ('becher', 'Großer Becher', '250 bis 300 ml', 84, 78, 94, 'tasse', [(.82, GL_K)], False, 'Filterkaffee und der Kaffee am Schreibtisch.', 'liegt gut in der Hand, steht sicher, spülmaschinenfest', 'Kaffeebecher Steinzeug 300 ml'),
+        ('eisglas', 'Hohes Glas für Eis', 'ab 300 ml', 78, 64, 128, 'glas', [(.58, '#d9c2a3'), (.26, GL_K)], True, 'Iced Latte und Cold Brew: 150&nbsp;ml kalte Milch, ein doppelter Espresso und viel Eis.', 'mindestens 300&nbsp;ml, damit Eis und Milch hineinpassen', 'Longdrinkgläser 350 ml Set'),
+    ],
+    'matcha': [
+        ('chawan', 'Matcha-Schale', 'Chawan', 122, 56, 76, 'schale', [(.22, GL_T), (.07, '#a9bf6c')], False, 'Den klassischen Matcha mit 70&nbsp;ml Wasser. Die Schale ist bewusst viel größer: Der Besen braucht Platz.', 'breiter, flacher Boden und innen glatt glasiert', 'Matcha Schale Chawan Keramik'),
+        ('ausguss', 'Schale mit Ausguss', 'Katakuchi', 122, 56, 76, 'ausguss', [(.3, GL_T), (.07, '#a9bf6c')], False, 'Aufschlagen und ohne Kleckern ins Glas gießen, für Matcha Latte und die Variante auf Eis.', 'der Ausguss sitzt gegenüber deiner Schlaghand', 'Matcha Schale mit Ausguss'),
+        ('doppelwand', 'Doppelwandiges Glas', '250 ml', 84, 62, 96, 'doppel', [(.62, '#b9c88a'), (.2, GL_S)], False, 'Matcha Latte mit aufgeschäumter Milch. Das Grün sieht man durchs Glas.', 'Borosilikatglas, außen bleibt es kühl', 'Doppelwandige Gläser 250 ml'),
+        ('eisglas', 'Hohes Glas für Eis', 'ab 300 ml', 78, 64, 128, 'glas', [(.42, GL_M), (.4, GL_T)], True, 'Iced Matcha Latte: 100&nbsp;ml kalte Milch, Eis und 100&nbsp;ml aufgeschlagener Matcha obenauf.', 'mindestens 300&nbsp;ml und klares Glas, damit man die Schichten sieht', 'Longdrinkgläser 350 ml Set'),
+    ],
+}
+
+
+def glas_svg(top, bot, h, form, schichten, eis):
+    """Zeichnung eines Gefäßes: 1 mm = 0,85 Einheiten, alle stehen auf derselben Linie (y = 150)."""
+    k, cx, by = .85, 80, 150
+    T, B, H = top * k / 2, bot * k / 2, h * k
+    ty = by - H
+    rund = form in ('tasse', 'schale', 'ausguss')
+    if rund:   # Bauch: Seiten als Kurve
+        wand = 'M%.1f %.1fC%.1f %.1f %.1f %.1f %.1f %.1fH%.1fC%.1f %.1f %.1f %.1f %.1f %.1f' % (cx - T, ty, cx - T, by - H * .35, cx - B - 6, by, cx - B, by, cx + B, cx + B + 6, by, cx + T, by - H * .35, cx + T, ty)
+    else:
+        wand = 'M%.1f %.1fL%.1f %.1fQ%.1f %.1f %.1f %.1fH%.1fQ%.1f %.1f %.1f %.1fL%.1f %.1f' % (cx - T, ty, cx - B - 1, by - 5, cx - B, by, cx - B + 5, by, cx + B - 5, cx + B, by, cx + B + 1, by - 5, cx + T, ty)
+    uid = 'g%d%d%d%s' % (top, bot, h, form[0])
+    out = ['<svg viewBox="0 0 160 160" aria-hidden="true"><defs><clipPath id="%s"><path d="%sZ"/></clipPath></defs>' % (uid, wand), '<g clip-path="url(#%s)">' % uid]
+    y = by
+    for teil, farbe in schichten:
+        hh = H * teil
+        out.append('<rect x="0" y="%.1f" width="160" height="%.1f" fill="%s"/>' % (y - hh, hh + .5, farbe))
+        y -= hh
+    if eis:
+        for ex, ey, r in ((cx - 14, by - H * .55, -12), (cx + 6, by - H * .42, 9), (cx - 4, by - H * .76, 18)):
+            out.append('<rect class="gl-e" x="%.1f" y="%.1f" width="17" height="17" rx="3" transform="rotate(%d %.1f %.1f)"/>' % (ex, ey, r, ex + 8, ey + 8))
+    out.append('</g>')
+    if form == 'doppel':
+        out.append('<path class="gl-o gl-d" d="M%.1f %.1fL%.1f %.1fQ%.1f %.1f %.1f %.1fH%.1fQ%.1f %.1f %.1f %.1fL%.1f %.1f"/>' % (cx - T - 5, ty, cx - B - 7, by - 3, cx - B - 6, by + 3, cx - B, by + 3, cx + B, cx + B + 6, by + 3, cx + B + 7, by - 3, cx + T + 5, ty))
+    out.append('<path class="gl-o" d="%s"/>' % wand)
+    if form == 'tasse':
+        out.append('<path class="gl-o" d="M%.1f %.1fc%.1f -2 %.1f %.1f 0 %.1f"/>' % (cx + T - 1, ty + H * .2, 22 if H > 60 else 16, 22 if H > 60 else 16, H * .42, H * .44))
+    if form == 'ausguss':
+        out.append('<path class="gl-o" d="M%.1f %.1fl-13 -5 4 13"/>' % (cx - T + 1, ty + 1))
+    out.append('<path class="gl-b" d="M12 %.1fH148"/></svg>' % (by + (3.6 if form == 'doppel' else .6)))
+    return ''.join(out)
+
+
+def glas(key):
+    """{{GLAS:kaffee}} / {{GLAS:matcha}}: Vergleich der Gläser und Tassen als Karten mit maßstäblicher Zeichnung."""
+    L = GLAS[key]
+    assert len({g[0] for g in L}) == len(L)
+    karten = ''.join(
+        '<article class="gl-k" id="gl-%s"><div class="gl-z">%s</div><h3>%s</h3><p class="gl-ml">%s</p><p class="gl-f">%s</p><p class="gl-a"><b>Achte auf:</b> %s.</p>'
+        '<a class="gl-go" href="%s" rel="sponsored nofollow noopener" target="_blank"><span>Bei Amazon%s</span><small>Anzeige</small></a></article>'
+        % (i, glas_svg(top, bot, h, form, sch, eis), name, ml.replace(' ml', '&nbsp;ml'), fuer, achte, amz_url(such), EXT)
+        for i, name, ml, top, bot, h, form, sch, eis, fuer, achte, such in L)
+    schluss = {'kaffee': 'Gläser und Tassen gibt es in vielen Größen: Miss nach, was unter den Auslauf deiner Maschine passt.', 'matcha': 'Schalen und Gläser gibt es in vielen Größen und Glasuren.'}[key]
+    return ('<div class="gl gl-%d" role="group" aria-label="Gläser und Tassen im Vergleich">%s</div>'
+            '<p class="gl-n">Die Zeichnungen stehen im gleichen Maßstab und zeigen übliche Formen. Die Knöpfe öffnen eine Suche bei Amazon. %s</p>') % (len(L), karten, schluss)
+
+
 # ---- Partnerlinks über Awin (seit 20.11.2026): direkt zum Händler, zusätzlich zu den Amazon-Suchen. ----
 # Publisher-ID 3156925. Zugelassen: Lampenwelt 7619, teppich.de 53143, Möbel Inhofer 41312, OTTO 14336.
 # Die Zeile steht automatisch unter der Einkaufsliste (class="shop") der Seiten in AWIN_SEITEN, immer mit „Anzeige“.
@@ -1266,6 +1335,7 @@ def page(src):
     html = html.replace('{{STRIPS}}', strips()).replace('{{STYLES_JSON}}', styles_json())
     if '{{LEXIKON}}' in html:
         html = html.replace('{{LEXIKON}}', lexikon_liste())
+    html = re.sub(r'\{\{GLAS:(\w+)\}\}', lambda m: glas(m.group(1)), html)
     html = re.sub(r'\{\{PALETTE:(\w+)\}\}', lambda m: palette(m.group(1)), html)
     html = re.sub(r'\{\{STARTS:(\w+)\}\}', lambda m: starts(m.group(1)), html)
     html = re.sub(r'\{\{PIC:([^|}]+)\|([^|}]*)\|([^}]*)\}\}', lambda m: pic(m.group(1), m.group(2), m.group(3)), html)
