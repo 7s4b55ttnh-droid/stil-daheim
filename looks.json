@@ -6,6 +6,8 @@
 "arbeitsecke-2": {"g": 59478, "p": [["Pfirsich", "#d7b185"], ["Haselnuss", "#a28061"], ["Tabak", "#78593e"], ["Walnuss", "#4e321a"], ["Espresso", "#2a1e10"]]},
 "ausmisten": {"g": 66261, "p": [["Weizen", "#e6be88"], ["Haselnuss", "#a17753"], ["Rauchblau", "#747084"], ["Umbra", "#624f45"], ["Schokolade", "#3d2613"]]},
 "ausmisten-2": {"g": 86540, "p": [["Milchkaffee", "#c9a385"], ["Karamell", "#c3864c"], ["Teak", "#8e5b30"], ["Umbra", "#6c5441"], ["Mokka", "#452d1b"]]},
+"bad": {"g": 55795, "p": [["Aprikose", "#e5b57a"], ["Stahlblau", "#676c86"], ["Tabak", "#866342"], ["Rauch", "#584b42"], ["Mokka", "#462f18"]]},
+"bad-2": {"g": 62314, "p": [["Pfirsich", "#e3bd90"], ["Milchkaffee", "#b09b8c"], ["Kamel", "#be8e5e"], ["Tabak", "#856c53"], ["Umbra", "#554932"]]},
 "bilderwand": {"g": 68487, "p": [["Sandstein", "#d1ab84"], ["Haselnuss", "#9e7b59"], ["Umbra", "#746254"], ["Kaffee", "#493d32"], ["Ebenholz", "#20160d"]]},
 "boho": {"g": 134181, "p": [["Sandstein", "#cdad8b"], ["Aprikose", "#daa56c"], ["Haselnuss", "#ac8059"], ["Olivbraun", "#5e4b22"], ["Kastanie", "#6c3a17"]]},
 "boho-2": {"g": 125333, "p": [["Kamel", "#c29267"], ["Taupe", "#937b61"], ["Oliv", "#81753b"], ["Nussbaum", "#724f35"], ["Mahagoni", "#4b2c16"]]},
