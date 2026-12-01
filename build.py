@@ -422,7 +422,7 @@ def fcols(cur):
     cols = []
     for f, label in FILTER[1:]:
         links = ''.join('<a href="%s"%s>%s</a>' % (h, CUR if k == cur else '', n) for h, n, s, k, p in GRID
-                        if (KAT.get(k, 'werkzeug').split() or ['werkzeug'])[0] == f)
+                        if k not in RUHT and (KAT.get(k, 'werkzeug').split() or ['werkzeug'])[0] == f)
         if links:
             cols.append('<div><p class="fc-h">%s</p>%s</div>' % (label, links))
     return ''.join(cols)
@@ -1066,6 +1066,9 @@ def kf_zahl(key):
 # JETZT DRAN (seit 21.11.2026): Saison-Ratgeber rücken kurz vor ihrem Termin in „Alle Ratgeber“ nach vorn und tragen eine kleine Marke.
 # Je Seite: (ab, [(Termin, Text), …]). Sichtbar von „ab“ bis zum letzten Termin, die Marke nennt den nächsten Termin; danach verschwindet sie von selbst
 # (die Seite wird täglich neu gebaut). Höchstens 4 Seiten gleichzeitig. Jedes Jahr die Termine für das neue Jahr eintragen (erbbuch/events.json).
+# RUHT (seit 01.12.2026): Aktionsseiten außerhalb ihrer Saison. Die Seite bleibt erreichbar (Sitemap, Suche, Links),
+# steht aber nicht in „Alle Ratgeber“, im Menü und in der Fußzeile. Black Friday: im Oktober 2027 aktualisieren und hier austragen.
+RUHT = {'black-friday'}
 JETZT = {'black-friday': ('2026-11-01', [('2026-11-30', 'Angebote bis 30.11.')]),
          'adventskranz': ('2026-11-08', [('2026-11-29', '1. Advent am 29.11.'), ('2026-12-06', '2. Advent am 6.12.')]),
          'geschenke': ('2026-11-22', [('2026-12-06', 'Nikolaus am 6.12.'), ('2026-12-24', 'Weihnachten am 24.12.')]),
@@ -1104,7 +1107,7 @@ def alle():
     reihe = sorted(GRID, key=lambda g: ERST.get(g[3], '2026-01-01'), reverse=True)
     reihe = sorted([g for g in reihe if g[3] in jd], key=lambda g: jd[g[3]][0]) + [g for g in reihe if g[3] not in jd]
     for href, title, desc, key, img in reihe:
-        if key in ('finder', 'lexikon', 'wohnideen'):
+        if key in ('finder', 'lexikon', 'wohnideen') or key in RUHT:
             continue
         t = thumb(img) if img else ''
         if 'werkzeug' in KAT.get(key, '').split():
@@ -1286,7 +1289,7 @@ def page(src):
     for fk, lab in FILTER:
         if fk in ('', 'werkzeug'):
             continue
-        hs = [(h, n, k) for h, n, s_, k, p in GRID if not istool(k) and k not in ('finder', 'lexikon', 'wohnideen') and KAT.get(k, '').split()[:1] == [fk]]
+        hs = [(h, n, k) for h, n, s_, k, p in GRID if not istool(k) and k not in ('finder', 'lexikon', 'wohnideen') and k not in RUHT and KAT.get(k, '').split()[:1] == [fk]]
         if hs:
             cols += '<details class="m-d"%s><summary>%s</summary><div>%s</div></details>' % (' open' if any(k == key for h, n, k in hs) else '', lab, ''.join('<a href="%s"%s>%s</a>' % (h, CUR if k == key else '', n) for h, n, k in hs))
     grid += '<p class="m-h">Ratgeber</p><nav class="m-cols" aria-label="Ratgeber nach Thema">%s</nav>' % cols
