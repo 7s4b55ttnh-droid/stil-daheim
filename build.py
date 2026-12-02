@@ -92,6 +92,7 @@ GRID = [('index.html#stil-finder', 'Welcher Stil passt zu mir?', 'Der Stil-Finde
         ('wohnzimmer.html', 'Wohnzimmer einrichten', 'Maße, Anordnung, Licht, Wohnzimmer-Check', 'wohnzimmer', 'wohnzimmer'),
         ('flur.html', 'Flur und Eingang einrichten', 'Maße, Garderobe, Licht, Flur-Check', 'flur', 'flur'),
         ('ausmisten.html', 'Wohnung ausmisten', 'Vier Kisten, Ausmist-Planer, wohin damit', 'ausmisten', 'ausmisten'),
+        ('winterdeko.html', 'Winterdeko nach Weihnachten', 'Was bleibt, was geht, Deko-Check', 'winterdeko', 'winterdeko'),
         ('bad.html', 'Kleines Bad einrichten', 'Abstände, Höhen, Stauraum, Bad-Planer', 'bad', 'bad'),
         ('kueche.html', 'Kleine Küche einrichten', 'Arbeitshöhe, Abstände, Stauraum, Küchen-Planer', 'kueche', 'kueche'),
         ('pflanzen.html', 'Zimmerpflanzen im Winter', 'Licht, Gießen, Heizungsluft, Gieß-Check', 'pflanzen', 'pflanzen'),
@@ -411,7 +412,7 @@ def fig(name, alt, cap):
 KAT = {'wohnideen': 'stile', 'stile': 'stile', 'vintage': 'stile', 'modern': 'stile', 'skandinavisch': 'stile', 'japandi': 'stile', 'industrial': 'stile', 'boho': 'stile',
        'kleine-raeume': 'raum', 'wohnzimmer': 'raum', 'esszimmer': 'raum', 'gaestezimmer': 'raum saison', 'vorhaenge': 'raum licht', 'schlafzimmer': 'raum', 'flur': 'raum', 'arbeitsecke': 'raum', 'kaffee': 'raum', 'kaffee-rezepte': 'raum', 'tee': 'raum', 'matcha': 'raum', 'mieten': 'raum', 'ausmisten': 'raum saison', 'kueche': 'raum werkzeug', 'bad': 'raum werkzeug',
        'farben': 'licht', 'wandfarben': 'licht', 'licht': 'licht', 'gemuetlich': 'licht saison',
-       'weihnachten': 'saison', 'tischdeko': 'saison', 'adventskranz': 'saison', 'weihnachtsbaum': 'saison', 'fensterdeko': 'saison licht', 'silvester': 'saison', 'geschenke': 'saison', 'black-friday': 'saison', 'pflanzen': 'saison raum',
+       'weihnachten': 'saison', 'tischdeko': 'saison', 'adventskranz': 'saison', 'weihnachtsbaum': 'saison', 'fensterdeko': 'saison licht', 'silvester': 'saison', 'geschenke': 'saison', 'black-friday': 'saison', 'pflanzen': 'saison raum', 'winterdeko': 'saison',
        'rechner': 'werkzeug', 'raumplaner': 'werkzeug raum', 'bilderwand': 'werkzeug raum', 'farbpalette': 'werkzeug stile', 'wandfarbe-testen': 'werkzeug licht', 'lexikon': 'stile licht'}
 FILTER = [('', 'Alle'), ('stile', 'Wohnstile'), ('raum', 'Räume'), ('licht', 'Licht und Farbe'), ('saison', 'Saison'), ('werkzeug', 'Planer und Rechner')]
 
@@ -496,14 +497,15 @@ LOOK_TIPP = {
     'fensterdeko': 'Für eine Lichterkette rund um das Fenster rechnest du zweimal Breite plus zweimal Höhe. Draußen braucht sie mindestens IP44.',
     'weihnachtsbaum': 'Ein etwa 2&nbsp;m hoher Weihnachtsbaum trinkt rund 2&nbsp;Liter Wasser am Tag. Säg den Stamm frisch an und spitz ihn nicht an.',
     'weihnachten': 'Naturmaterialien, zwei bis drei Farbtöne und warmweißes Licht statt bunter Lichterketten.',
+    'winterdeko': 'Nach Weihnachten bleiben Licht, Holz und Weiß. Rot, Gold und Sterne kommen in die Kiste.',
     'wohnzimmer': 'Der Couchtisch steht 40 bis 50&nbsp;cm vor dem Sofa. Für Laufwege bleiben etwa 70&nbsp;cm.',
 }
 # Saison: Seite -> (von, bis) als Monat-Tag. Außerhalb blendet wohnideen.js die Fotos dieser Seite aus (im Quelltext bleiben sie stehen).
 LOOK_ZEIT = {'adventskranz': ('11-01', '12-24'), 'weihnachten': ('11-01', '12-26'), 'tischdeko': ('11-01', '12-26'), 'geschenke': ('11-01', '12-26'), 'weihnachtsbaum': ('11-15', '12-26'), 'fensterdeko': ('11-15', '12-26'),
-             'silvester': ('12-01', '01-01'), 'pflanzen': ('10-01', '03-31')}
+             'silvester': ('12-01', '01-01'), 'winterdeko': ('12-27', '02-28'), 'pflanzen': ('10-01', '03-31')}
 # Kurzname der Seite für Karten (Schaufenster, „Alle Räume“); ohne Eintrag: Titel aus GRID ohne „ einrichten“.
 LOOK_KURZ = {'kleine-raeume': 'Kleine Räume', 'kueche': 'Kleine Küche', 'bad': 'Kleines Bad', 'farben': 'Wandfarbe wählen', 'mieten': 'Wohnen zur Miete', 'pflanzen': 'Zimmerpflanzen', 'arbeitsecke': 'Arbeitsecke', 'flur': 'Flur und Eingang',
-             'kaffee': 'Kaffee-Ecke', 'matcha': 'Matcha', 'gemuetlich': 'Gemütlich', 'weihnachten': 'Weihnachten', 'tischdeko': 'Festliche Tischdeko', 'farbpalette': 'Farbpalette', 'bilderwand': 'Bilderwand', 'geschenke': 'Geschenke', 'fensterdeko': 'Fensterdeko'}
+             'kaffee': 'Kaffee-Ecke', 'matcha': 'Matcha', 'gemuetlich': 'Gemütlich', 'weihnachten': 'Weihnachten', 'tischdeko': 'Festliche Tischdeko', 'farbpalette': 'Farbpalette', 'bilderwand': 'Bilderwand', 'geschenke': 'Geschenke', 'fensterdeko': 'Fensterdeko', 'winterdeko': 'Winterdeko'}
 # Bildmitte (0 bis 1 von links) für den Hochformat-Ausschnitt (assets/<name>-h.webp); ohne Eintrag: Mitte.
 LOOK_FX = {'japandi': .34, 'modern': .42, 'start': .58, 'vintage': .36, 'weihnachten': .58, 'adventskranz': .44}
 # Kurze Filme über dem Standbild (kaffee-film.js): Foto -> Ausschnitt (object-position) für Bild und Film
@@ -1077,6 +1079,7 @@ JETZT = {'black-friday': ('2026-11-01', [('2026-11-30', 'Angebote bis 30.11.')])
          'tischdeko': ('2026-12-01', [('2026-12-24', 'Heiligabend am 24.12.')]),
          'gaestezimmer': ('2026-12-07', [('2026-12-24', 'Besuch zu Weihnachten')]),
          'silvester': ('2026-12-10', [('2026-12-31', 'Silvester am 31.12.')]),
+         'winterdeko': ('2026-12-27', [('2027-01-06', 'Dreikönig am 6.1.'), ('2027-02-02', 'Lichtmess am 2.2.')]),
          'ausmisten': ('2026-12-27', [('2027-01-31', 'Neues Jahr, neue Ordnung')])}
 
 
