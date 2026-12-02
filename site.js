@@ -408,3 +408,18 @@ window.__VTHERO='.hero.sub';
  function alle(){[].forEach.call(document.querySelectorAll('a[href*="amazon.de/s?k="]'),um)}
  alle();if(window.MutationObserver)new MutationObserver(alle).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
 })();
+
+/* Maßlinie (Design-Agent 02.12.2026): Maß-Kacheln (.masse>div) mit einer Länge (cm, m) bekommen unter der Zahl eine
+   Messing-Maßlinie mit Endstrichen, wie in den Skizzen. Sie zieht sich beim ersten Erscheinen von der Mitte auf.
+   Rein optisch (aria-hidden); aus bei 'Bewegung reduzieren' (dann steht sie sofort). */
+(function(){
+  var d=document,gs=[].slice.call(d.querySelectorAll('main .masse'));if(!gs.length)return;
+  gs.forEach(function(g){var n=0;
+    [].forEach.call(g.children,function(c){var b=c.querySelector('b');if(!b||c.querySelector('.ml'))return;
+      if(!/\d\s*(cm|m)\b/.test(b.textContent.replace(/ /g,' ')))return;
+      var i=d.createElement('i');i.className='ml';i.setAttribute('aria-hidden','true');i.style.setProperty('--d',(n++*0.12)+'s');
+      b.parentNode.insertBefore(i,b.nextSibling)});
+    if(!n)return;
+    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();g.classList.add('ml-on')}},{threshold:.4});io.observe(g)}else g.classList.add('ml-on');
+  });
+})();

@@ -705,3 +705,10 @@ main table.ltab td[data-l]::before{content:attr(data-l);font-size:.8rem;font-wei
 .gl-n{margin:16px 0 0;font-size:.88rem;color:var(--mut);max-width:70ch}
 @media(max-width:520px){.gl{grid-template-columns:1fr 1fr;gap:10px}.gl-k{padding:10px 12px 12px}.gl-f{font-size:.9rem}.gl-go{padding:8px 10px;gap:4px;font-size:.84rem}.gl-go small{font-size:.66rem}}
 @media(max-width:359px){.gl-go{flex-direction:column;align-items:flex-start;gap:0;border-radius:14px}}
+/* Maßlinie (Design-Agent 02.12.2026), Skript in site.js: Messing-Maßlinie mit Endstrichen unter Längen in .masse. */
+.masse .ml{position:relative;display:block;height:11px;margin:10px 0 10px;transform:scaleX(.04);opacity:0;transition:transform .9s cubic-bezier(.2,.8,.2,1) var(--d,0s),opacity .3s var(--d,0s)}
+.masse .ml::before{content:"";position:absolute;left:0;right:0;top:5px;height:1.5px;background:var(--brass)}
+.masse .ml::after{content:"";position:absolute;inset:0;border-inline:1.5px solid var(--brass)}
+.masse.ml-on .ml{transform:none;opacity:1}
+@media (prefers-reduced-motion:reduce){.masse .ml{transform:none;opacity:1;transition:none}}
+@media print{.masse .ml{transform:none;opacity:1}}
