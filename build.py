@@ -93,6 +93,7 @@ GRID = [('index.html#stil-finder', 'Welcher Stil passt zu mir?', 'Der Stil-Finde
         ('flur.html', 'Flur und Eingang einrichten', 'Maße, Garderobe, Licht, Flur-Check', 'flur', 'flur'),
         ('ausmisten.html', 'Wohnung ausmisten', 'Vier Kisten, Ausmist-Planer, wohin damit', 'ausmisten', 'ausmisten'),
         ('winterdeko.html', 'Winterdeko nach Weihnachten', 'Was bleibt, was geht, Deko-Check', 'winterdeko', 'winterdeko'),
+        ('kinderzimmer.html', 'Kinderzimmer einrichten', 'Maße, Sicherheit, Schreibtisch-Rechner', 'kinderzimmer', 'schlafzimmer'),
         ('bad.html', 'Kleines Bad einrichten', 'Abstände, Höhen, Stauraum, Bad-Planer', 'bad', 'bad'),
         ('kueche.html', 'Kleine Küche einrichten', 'Arbeitshöhe, Abstände, Stauraum, Küchen-Planer', 'kueche', 'kueche'),
         ('pflanzen.html', 'Zimmerpflanzen im Winter', 'Licht, Gießen, Heizungsluft, Gieß-Check', 'pflanzen', 'pflanzen'),
@@ -410,7 +411,7 @@ def fig(name, alt, cap):
 
 # Themen für die Filter auf der Startseite ({{ALLE}}). Neue Seite: Schlüssel hier eintragen (auch mehrere Themen, mit Leerzeichen).
 KAT = {'wohnideen': 'stile', 'stile': 'stile', 'vintage': 'stile', 'modern': 'stile', 'skandinavisch': 'stile', 'japandi': 'stile', 'industrial': 'stile', 'boho': 'stile',
-       'kleine-raeume': 'raum', 'wohnzimmer': 'raum', 'esszimmer': 'raum', 'gaestezimmer': 'raum saison', 'vorhaenge': 'raum licht', 'schlafzimmer': 'raum', 'flur': 'raum', 'arbeitsecke': 'raum', 'kaffee': 'raum', 'kaffee-rezepte': 'raum', 'tee': 'raum', 'matcha': 'raum', 'mieten': 'raum', 'ausmisten': 'raum saison', 'kueche': 'raum werkzeug', 'bad': 'raum werkzeug',
+       'kleine-raeume': 'raum', 'wohnzimmer': 'raum', 'esszimmer': 'raum', 'gaestezimmer': 'raum saison', 'vorhaenge': 'raum licht', 'schlafzimmer': 'raum', 'flur': 'raum', 'arbeitsecke': 'raum', 'kaffee': 'raum', 'kaffee-rezepte': 'raum', 'tee': 'raum', 'matcha': 'raum', 'mieten': 'raum', 'ausmisten': 'raum saison', 'kueche': 'raum werkzeug', 'bad': 'raum werkzeug', 'kinderzimmer': 'raum werkzeug',
        'farben': 'licht', 'wandfarben': 'licht', 'licht': 'licht', 'gemuetlich': 'licht saison',
        'weihnachten': 'saison', 'tischdeko': 'saison', 'adventskranz': 'saison', 'weihnachtsbaum': 'saison', 'fensterdeko': 'saison licht', 'silvester': 'saison', 'geschenke': 'saison', 'black-friday': 'saison', 'pflanzen': 'saison raum', 'winterdeko': 'saison',
        'rechner': 'werkzeug', 'raumplaner': 'werkzeug raum', 'bilderwand': 'werkzeug raum', 'farbpalette': 'werkzeug stile', 'wandfarbe-testen': 'werkzeug licht', 'lexikon': 'stile licht'}
@@ -469,6 +470,7 @@ LOOK_TIPP = {
     'adventskranz': 'Für einen selbst gebundenen Kranz reichen ein Strohrohling, Wickeldraht, Nadelgrün und vier Kerzen.',
     'arbeitsecke': 'Stell die Arbeitsecke ans Fenster oder in eine Nische. Dann siehst du sie vom Sofa aus nicht ständig.',
     'kueche': 'Die Arbeitsplatte liegt am besten 15&nbsp;cm unter deinem Ellenbogen.',
+    'kinderzimmer': 'Regale und Kommoden gehören kippsicher an die Wand, die obere Etage im Hochbett ist erst ab sechs Jahren gedacht.',
     'bad': 'Neben dem WC bleiben auf jeder Seite mindestens 20&nbsp;cm frei.',
     'tee': 'Schwarzer Tee will kochendes Wasser, grüner Tee nur 70 bis 90&nbsp;Grad.',
     'ausmisten': 'Miste nach Kategorien aus statt nach Zimmern: zuerst Kleidung, Erinnerungsstücke zuletzt.',

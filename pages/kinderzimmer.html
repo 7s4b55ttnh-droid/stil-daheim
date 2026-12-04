@@ -1,0 +1,199 @@
+<!--meta {"key":"kinderzimmer","title":"Kinderzimmer einrichten: Maße, Sicherheit und Schreibtisch – Stil-Daheim","desc":"Kinderzimmer einrichten: Hochbett erst ab 6 Jahren, Möbel kippsicher an die Wand. Der Schreibtisch-Rechner zeigt Tisch- und Stuhlhöhe zur Größe.","og":"assets/kinderzimmer.jpg","updated":"2026-12-04","kurz":"Die obere Etage eines Hochbetts ist nach DIN&nbsp;EN&nbsp;747 erst für Kinder ab sechs Jahren gedacht. Regale, Kommoden und Schränke gehören kippsicher an die Wand, besonders gefährdet sind Kinder von ein bis sieben Jahren. Der Schreibtisch wächst mit: Nach DIN&nbsp;EN&nbsp;1729 passen bei 119 bis 142&nbsp;cm Körpergröße etwa 59&nbsp;cm Tischhöhe und 35&nbsp;cm Sitzhöhe, bei 146 bis 177&nbsp;cm etwa 71 und 43&nbsp;cm."} -->
+<!--HEAD-->
+<style>
+.masse{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px}
+.masse div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+.masse b{display:block;font-size:1.9rem;font-stretch:80%;line-height:1;color:var(--brass-t);font-variant-numeric:tabular-nums;margin-bottom:6px}
+.masse span{font-size:.92rem;color:var(--mut)}
+.kcheck{display:grid;gap:16px;margin-top:28px}
+.kcheck .in{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.kcheck label{display:flex;align-items:center;gap:10px;font-weight:600}
+.kcheck input[type=text]{width:6ch;min-height:44px;font:inherit;font-size:1.2rem;font-weight:700;text-align:right;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--pan);color:var(--ink)}
+.kres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kres div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kres b{display:block;font-size:1.4rem;font-stretch:85%;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--brass-t);margin-bottom:4px}
+.kres span{font-size:.9rem;color:var(--mut)}
+#kplan{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:12px}
+#kplan svg{display:block;width:100%;height:auto;max-height:300px}
+#kplan .f{stroke:var(--ink);stroke-width:3;opacity:.5}
+#kplan .c{fill:var(--ink);opacity:.16}
+#kplan .m{stroke:var(--brass-t);stroke-width:1.6;fill:none}
+#kplan text{fill:var(--brass-t);font:600 14px Archivo,system-ui,sans-serif}
+.ktxt{margin:0;color:var(--mut)}
+@media (max-width:640px){.masse{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<!--MAIN-->
+<div class="hero sub">
+  {{HERO:kinderzimmer|Helles Kinderzimmer im Altbau am Abend mit niedrigem Holzbett, Spielteppich, offenem Regal mit Körben, kleinem Schreibtisch am Fenster und warmem Licht einer Papierleuchte}}
+  <div class="wrap">
+    <h1>Kinderzimmer einrichten: Maße, Sicherheit und Schreibtisch</h1>
+    <p>Ein gutes Kinderzimmer ist sicher, hat für Schlafen, Spielen und Lernen je einen eigenen Platz und wächst mit. Hier stehen die Maße, die wirklich zählen, und ein Rechner für Schreibtisch und Stuhl.</p>
+    <div class="btns"><a class="btn" href="#planer">Zum Schreibtisch-Rechner</a><a class="btn ghost" href="#sicher">Sicherheit</a></div>
+  </div>
+</div>
+
+<section id="masse"><div class="wrap narrow">
+  <h2>Die wichtigsten Maße.</h2>
+  <p class="lede">Vier Zahlen, die du beim Einrichten im Kopf haben solltest.</p>
+  <div class="masse">
+    <div><b>6&nbsp;Jahre</b><span>ab diesem Alter ist die obere Etage von Hochbett und Etagenbett gedacht (DIN&nbsp;EN&nbsp;747)</span></div>
+    <div><b>16&nbsp;cm</b><span>so hoch soll der Schutzrand oben mindestens über die Matratze ragen</span></div>
+    <div><b>1–7&nbsp;Jahre</b><span>in diesem Alter sind Kinder durch kippende Möbel besonders gefährdet</span></div>
+    <div><b>46–82&nbsp;cm</b><span>Tischhöhe je nach Körpergröße, von der Kita bis zum Teenager (DIN&nbsp;EN&nbsp;1729)</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="planer"><div class="wrap narrow">
+  <h2>Der Schreibtisch-Rechner.</h2>
+  <p class="lede">Gib die Körpergröße deines Kindes ein. Der Rechner zeigt, wie hoch Tisch und Sitzfläche ungefähr sein sollten und ab wann die nächste Stufe passt. Mit dem Alter prüft er auch, ob ein Hochbett schon infrage kommt.</p>
+  <div class="kcheck">
+    <div class="in">
+      <label for="kg">Körpergröße <input id="kg" type="text" inputmode="numeric" autocomplete="off" value="125" aria-label="Körpergröße des Kindes in Zentimetern"> cm</label>
+      <label for="ka">Alter <input id="ka" type="text" inputmode="numeric" autocomplete="off" value="7" aria-label="Alter des Kindes in Jahren"> Jahre</label>
+    </div>
+    <div class="kres" aria-live="polite"><div><b id="k1"></b><span>Tischhöhe</span></div><div><b id="k2"></b><span>Sitzhöhe des Stuhls</span></div><div><b id="k3"></b><span id="k3s">Größenstufe</span></div><div><b id="k4"></b><span>Hochbett oben</span></div></div>
+    <div id="kplan" aria-hidden="true"></div>
+    <p class="ktxt" id="ktxt"></p>
+  </div>
+  <p class="tip">So rechnet der Rechner: Er nutzt die Größenstufen der Norm DIN&nbsp;EN&nbsp;1729 für Schultische und -stühle, wie Stiftung Warentest sie abdruckt (Zirkamaße). Die Spannen der Stufen überschneiden sich; der Rechner nimmt die Stufe, in deren Mitte dein Kind am besten passt. Am besten sind Tisch und Stuhl in der Höhe verstellbar, dann wächst beides mit. Probe im Sitzen: Füße flach am Boden, Knie etwa im rechten Winkel, Unterarme liegen locker auf dem Tisch.</p>
+</div></section>
+
+<section id="zonen"><div class="wrap narrow">
+  <h2>Drei Zonen in einem Zimmer.</h2>
+  <p class="lede">Auch ein kleines Kinderzimmer wird ruhiger, wenn jede Tätigkeit ihren festen Platz hat. Das hilft beim Einschlafen und beim Aufräumen.</p>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>Schlafen an der ruhigsten Wand</h3><p>Das Bett steht am besten an einer Innenwand, nicht direkt unter dem Fenster und nicht neben der Heizung. Ein Nachtlicht mit warmem Licht reicht für die Nacht.</p></li>
+    <li><h3>Spielen in der Mitte</h3><p>Ein großer Teppich zeigt, wo gespielt wird, und dämpft den Schall für die Nachbarn unten. Der Platz davor bleibt frei, die Möbel stehen an den Wänden.</p></li>
+    <li><h3>Lernen am Fenster</h3><p>Der Schreibtisch steht seitlich zum Fenster, für Rechtshänder mit dem Licht von links. So fällt kein Schatten der Hand aufs Heft. Mehr zur Lichtfarbe steht im Ratgeber <a href="licht.html">Licht planen</a>.</p></li>
+    <li><h3>Stauraum auf Kinderhöhe</h3><p>Was das Kind selbst holen und wegräumen soll, gehört in offene Fächer und Kisten unten. Selteneres und Zerbrechliches wandert nach oben.</p></li>
+  </ol>
+  <p style="margin-top:22px">Wie die Möbel im Zimmer stehen, probierst du am einfachsten im <a href="raumplaner.html">Raumplaner</a> aus, bevor du schiebst. Welche Wandfarbe beruhigt und welche aktiv macht, zeigt <a href="wandfarbe-kinderzimmer.html">Wandfarbe fürs Kinderzimmer</a>.</p>
+</div></section>
+
+<section class="band" id="sicher"><div class="wrap narrow">
+  <h2>Sicherheit im Kinderzimmer.</h2>
+  <p class="lede">Die meisten Unfälle im Kinderzimmer passieren beim Klettern. Deshalb steht hier alles, was Kinder hochziehen, umwerfen oder herunterfallen lassen können.</p>
+  <ul class="rechte">
+    <li><b>Möbel an die Wand:</b> Regale, Kommoden und Schränke kippen, wenn Kinder mehrere Schubladen aufziehen, hineinsteigen oder daran hochklettern. Jedes hohe Möbel bekommt eine Kippsicherung. Die Beschläge liegen meist bei, Schrauben und Dübel müssen zur Wand passen.</li>
+    <li><b>Hochbett erst ab sechs:</b> Die obere Etage ist nach DIN&nbsp;EN&nbsp;747 nicht für Kinder unter sechs Jahren gedacht. Der Schutzrand ragt oben mindestens 16&nbsp;cm über die Matratze, die Leiter ist fest verankert.</li>
+    <li><b>Gitterbett rechtzeitig umbauen:</b> Die Seitenteile sollen den Lattenrost um mindestens 30&nbsp;cm überragen. Will das Kind darüberklettern, ist es Zeit für das offene Bett.</li>
+    <li><b>Nichts zum Klettern unters Fenster:</b> Bett, Stuhl oder Kiste unter dem Fenster laden zum Hochsteigen ein. Abschließbare Fenstergriffe helfen, gerade bei Kindern unter sechs.</li>
+    <li><b>Steckdosen und Kabel:</b> Steckdosen mit Kinderschutz sichern, Kabel festlegen, damit niemand stolpert. Lichterketten im Kinderzimmer nur mit Kleinspannung oder Batterie, mehr dazu in <a href="fensterdeko.html">Fensterdeko</a>.</li>
+  </ul>
+  <p class="tip">Bei IKEA liegt jedem Möbelpaket ein Kippschutz bei. Die beiliegenden Dübel passen laut IKEA für die meisten Wände; bei Gipskarton oder bröseligem Altbau-Putz lieber passende Spezialdübel kaufen. In der Mietwohnung darfst du für die Sicherheit bohren, beim Auszug die Löcher verschließen. Mehr dazu in <a href="mieten.html">Schöner wohnen zur Miete</a>.</p>
+</div></section>
+
+<section id="wachsen"><div class="wrap narrow">
+  <h2>Ein Zimmer, das mitwächst.</h2>
+  <p class="lede">Alle paar Jahre ändert sich, was ein Kind braucht. Wer schlicht kauft, muss später nur Teile tauschen statt alles.</p>
+  <table class="ltab">
+    <thead><tr><th>Alter</th><th>Was jetzt wichtig ist</th></tr></thead>
+    <tbody>
+      <tr><td><b>Baby</b></td><td>Gitterbett, Wickelplatz in einer Ecke mit hohem Rand, gedämpftes Licht für die Nacht. Viel freie Fläche zum Krabbeln.</td></tr>
+      <tr><td><b>Kleinkind</b></td><td>Niedriges Bett, Spielteppich, offene Kisten auf Bodenhöhe. Jetzt spätestens alle hohen Möbel an die Wand schrauben.</td></tr>
+      <tr><td><b>Schulkind</b></td><td>Schreibtisch und Stuhl passend zur Größe, Licht am Tisch, ein Regal für Hefte und Bücher. Ab sechs kommt ein Hochbett infrage.</td></tr>
+      <tr><td><b>Teenager</b></td><td>Größeres Bett, ein Platz für Freunde, mehr Ordnung hinter Türen. Mitbestimmen lassen, vor allem bei Farben und Deko.</td></tr>
+    </tbody>
+  </table>
+  <p class="tip">Ein Bett mit 90&nbsp;×&nbsp;200&nbsp;cm reicht vom Kindergarten bis zum Auszug. Bei Kinderbetten in Sondergrößen passt später oft keine normale Matratze mehr.</p>
+</div></section>
+
+<section class="band" id="ordnung"><div class="wrap narrow">
+  <h2>Ordnung, die Kinder selbst schaffen.</h2>
+  <ul class="rechte">
+    <li><b>Eine Kiste je Sorte:</b> Bausteine, Autos, Puppen, Bastelsachen. Ein Bild auf der Kiste hilft Kindern, die noch nicht lesen.</li>
+    <li><b>Spielzeug tauschen statt horten:</b> Ein Teil kommt in den Keller und nach ein paar Wochen wieder hervor. So bleibt es spannend, und das Zimmer bleibt frei.</li>
+    <li><b>Haken auf Kinderhöhe:</b> Für Jacke, Rucksack und Turnbeutel. Was einen festen Platz hat, liegt seltener auf dem Boden.</li>
+    <li><b>Nach Weihnachten aussortieren:</b> Wenn Neues dazukommt, darf Altes gehen. Wie du mit Kindern aussortierst, steht im Ratgeber <a href="ausmisten.html">Wohnung ausmisten</a>.</li>
+  </ul>
+</div></section>
+
+<section id="fehler"><div class="wrap narrow">
+  <h2>Häufige Fehler.</h2>
+  <ul class="rechte">
+    <li><b>Zu viele Möbel:</b> Ein Kinderzimmer braucht vor allem Boden zum Spielen. Lieber ein großes Regal an der Wand als drei kleine Schränke im Raum.</li>
+    <li><b>Der Schreibtisch für Erwachsene:</b> An einem Tisch mit 72 bis 76&nbsp;cm sitzt ein Grundschulkind mit hochgezogenen Schultern. Verstellbar kaufen oder einen Stuhl mit Fußstütze dazunehmen.</li>
+    <li><b>Hochbett zu früh:</b> Unter sechs Jahren gehört das Kind unten hin, auch wenn es oben schöner findet.</li>
+    <li><b>Ohne Kippsicherung:</b> Schon eine halbhohe Kommode kann kippen, wenn ein Kind auf die offenen Schubladen steigt.</li>
+    <li><b>Alles in kräftigen Farben:</b> Bunte Möbel, bunte Wände und buntes Spielzeug machen unruhig. Eine ruhige Basis lässt das Spielzeug strahlen.</li>
+  </ul>
+</div></section>
+
+<section class="band" id="checkliste"><div class="wrap narrow">
+  <h2>Checkliste.</h2>
+  <p class="lede">Hak ab, was erledigt ist. Der Stand bleibt nur in deinem Browser.</p>
+  <div class="ck" id="ck" style="margin-top:26px"></div>
+</div></section>
+
+<section id="einkauf"><div class="wrap">
+  <div class="sec-h"><h2>Fürs Kinderzimmer.</h2><p class="lede">Ideen zum Stöbern. Die Links führen zu einer Suche bei Amazon<span class="tag">Anzeige</span></p></div>
+  <div class="shop">
+    <div class="items">
+      <a class="item" href="{{amz:Kippschutz Möbel Kindersicherung Wandbefestigung}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Kippsicherung</b><span>Für Regal, Kommode und Schrank</span><span class="chk">Achte auf: Schrauben und Dübel passend zu deiner Wand</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Kinderschreibtisch höhenverstellbar}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Höhenverstellbarer Schreibtisch</b><span>Wächst von der Einschulung an mit</span><span class="chk">Achte auf: Verstellbereich, der deine Tischhöhe aus dem Rechner abdeckt</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Kinderschreibtischstuhl höhenverstellbar mit Fußstütze}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Mitwachsender Stuhl</b><span>Sitz und Fußstütze verstellbar</span><span class="chk">Achte auf: Füße stehen flach, Knie etwa im rechten Winkel</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Spielteppich Kinderzimmer waschbar groß}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Spielteppich</b><span>Zeigt, wo gespielt wird, und dämpft Schritte</span><span class="chk">Achte auf: waschbar, rutschfeste Unterseite</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Aufbewahrungsboxen Kinderzimmer Spielzeug Regal}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Spielzeugkisten</b><span>Eine Kiste je Sorte, unten im Regal</span><span class="chk">Achte auf: leicht genug, dass das Kind sie selbst trägt</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Nachtlicht Kinderzimmer warmweiß dimmbar}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Nachtlicht</b><span>Gedämpftes Licht für den Weg in der Nacht</span><span class="chk">Achte auf: warmweiß und dimmbar, nicht blau</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Schreibtischlampe Kinder LED}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Schreibtischlampe</b><span>Licht aufs Heft ohne Schatten der Hand</span><span class="chk">Achte auf: Leuchtkopf schwenkbar, blendfrei</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Steckdosen Kindersicherung}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Steckdosenschutz</b><span>Für alle Dosen in Reichweite</span><span class="chk">Achte auf: lässt sich von Erwachsenen leicht lösen</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="fragen"><div class="wrap narrow">
+  <h2>Häufige Fragen.</h2>
+  <div class="faq" style="margin-top:28px">
+    <details><summary>Ab welchem Alter darf ein Kind im Hochbett schlafen?</summary><div><p>Die obere Etage von Hochbetten und Etagenbetten ist nach DIN&nbsp;EN&nbsp;747 erst für Kinder ab sechs Jahren gedacht. Jüngere schlafen unten. Wichtig sind ein Schutzrand mindestens 16&nbsp;cm über der Matratze und eine fest verankerte Leiter.</p></div></details>
+    <details><summary>Wie hoch sollte ein Kinderschreibtisch sein?</summary><div><p>Das hängt von der Körpergröße ab. Nach den Größenstufen der DIN&nbsp;EN&nbsp;1729 passt bei 119 bis 142&nbsp;cm etwa 59&nbsp;cm Tischhöhe, bei 133 bis 159&nbsp;cm etwa 64&nbsp;cm und bei 146 bis 177&nbsp;cm etwa 71&nbsp;cm. Der Rechner oben zeigt den Wert für dein Kind.</p></div></details>
+    <details><summary>Muss ich Möbel im Kinderzimmer an der Wand befestigen?</summary><div><p>Ja, alles Hohe und alles mit Schubladen. Kinder zwischen ein und sieben Jahren sind durch kippende Möbel besonders gefährdet, etwa wenn sie mehrere Schubladen aufziehen oder daran hochklettern.</p></div></details>
+    <details><summary>Wo steht das Bett im Kinderzimmer am besten?</summary><div><p>An einer Innenwand, nicht unter dem Fenster und nicht direkt an der Heizung. Unter dem Fenster lädt es zum Klettern ein, an der Heizung wird es nachts zu warm.</p></div></details>
+    <details><summary>Darf ich in der Mietwohnung für die Kippsicherung bohren?</summary><div><p>Dübellöcher in üblichem Umfang gehören in der Regel zum normalen Wohnen. Beim Auszug verschließt du sie sauber. Das ist keine Rechtsberatung, im Zweifel kurz mit dem Vermieter sprechen.</p></div></details>
+  </div>
+</div></section>
+
+<section id="quellen"><div class="wrap narrow">
+  <h2>Quellen.</h2>
+  <div class="src"><ol>
+    <li>Stiftung Warentest: Schülerschreibtische, So passen Tisch und Stuhl zum Kind, Tabelle nach DIN&nbsp;EN&nbsp;1729 (Tischhöhe 46 bis 82&nbsp;cm, Sitzhöhe 26 bis 51&nbsp;cm, Zirkamaße) <a href="https://www.test.de/Schuelerschreibtische-Der-teuerste-ist-mangelhaft-1379842-1379903/" target="_blank" rel="noopener">test.de</a></li>
+    <li>ÖKO-TEST: Wohnung kindersicher machen, Möbel kippsicher montieren, Hochbett frühestens ab sechs Jahren, Gitterbett 30&nbsp;cm über dem Lattenrost, Fenster (aktualisiert 2026) <a href="https://www.oekotest.de/kinder-familie/wohnung-kindersicher-machen-von-kinderzimmer-bis-kuche_13865_1.html" target="_blank" rel="noopener">oekotest.de</a></li>
+    <li>IKEA: Möbel-Kippschutz, Kinder von 1 bis 7 Jahren besonders gefährdet, Montageset in jedem Paket <a href="https://www.ikea.com/de/de/rooms/bedroom/how-to/kippschutz-fuer-moebel-pubb52df5c0/" target="_blank" rel="noopener">ikea.com</a></li>
+    <li>kita.de: Hochbett für Kinder, obere Ebene nach DIN&nbsp;EN&nbsp;747 nicht unter sechs Jahren, Schutzrand mindestens 16&nbsp;cm über der Matratze (aktualisiert 03.09.2026) <a href="https://www.kita.de/ratgeber/haushalt/kinderzimmer/baby-kinderbetten/hochbett-kinder-mit-treppe/" target="_blank" rel="noopener">kita.de</a></li>
+  </ol><p style="margin-top:14px">Geprüft am 04.12.2026.</p></div>
+</div></section>
+
+<section class="sis"><div class="wrap narrow"><a class="sis-a" href="https://strom-daheim.de/pc-stromverbrauch.html"><span class="sis-k">Von unserer Schwesterseite Strom-Daheim</span><b>PC und Laptop: was der Strom kostet →</b><span>Für Hausaufgaben, Spielen und Homeoffice.</span></a></div></section>
+
+{{RELATED:schlafzimmer,kleine-raeume,ausmisten}}
+<!--END-->
+<script>
+/* Schreibtisch-Rechner: Größenstufen nach DIN EN 1729 (Stiftung Warentest, Zirkamaße): [von, bis, Tischhöhe, Sitzhöhe];
+   Stufe = die, zu deren Mitte die Körpergröße am nächsten liegt. Hochbett oben ab 6 Jahren (DIN EN 747, ÖKO-TEST, kita.de). */
+(function(){var $=function(i){return document.getElementById(i)},G=$('kg'),A=$('ka');
+ var S=[[93,116,46,26],[108,121,53,31],[119,142,59,35],[133,159,64,38],[146,177,71,43],[159,188,76,46],[174,207,82,51]];
+ function num(v){var n=parseFloat(String(v).trim().replace(/\s|cm|jahre?/gi,'').replace(',','.'));return isFinite(n)?n:NaN}
+ function draw(t,s,k){var sc=2.2,H=95*sc,o=[],fl=H-10,x0=40;
+  o.push('<svg viewBox="0 0 420 '+(H+6)+'">');
+  o.push('<path class="f" d="M10 '+fl+'H410"/>');
+  o.push('<rect class="c" x="'+(x0+170)+'" y="'+(fl-t*sc)+'" width="170" height="8" rx="2"/><rect class="c" x="'+(x0+320)+'" y="'+(fl-t*sc+8)+'" width="8" height="'+(t*sc-8)+'"/>');
+  o.push('<rect class="c" x="'+(x0+60)+'" y="'+(fl-s*sc)+'" width="80" height="7" rx="2"/><rect class="c" x="'+(x0+66)+'" y="'+(fl-s*sc+7)+'" width="6" height="'+(s*sc-7)+'"/><rect class="c" x="'+(x0+128)+'" y="'+(fl-s*sc+7)+'" width="6" height="'+(s*sc-7)+'"/><rect class="c" x="'+(x0+60)+'" y="'+(fl-s*sc-70)+'" width="7" height="70" rx="2"/>');
+  o.push('<path class="m" d="M'+(x0+355)+' '+fl+'V'+(fl-t*sc)+'M'+(x0+349)+' '+(fl-t*sc)+'h12"/><text x="'+(x0+345)+'" y="'+(fl-t*sc-8)+'" text-anchor="end">'+t+' cm</text>');
+  o.push('<path class="m" d="M'+(x0+40)+' '+fl+'V'+(fl-s*sc)+'M'+(x0+34)+' '+(fl-s*sc)+'h12"/><text x="'+(x0+34)+'" y="'+(fl-s*sc/2)+'" text-anchor="end">'+s+' cm</text>');
+  o.push('</svg>');$('kplan').innerHTML=o.join('')}
+ function up(){var g=num(G.value),a=num(A.value),txt=[];
+  if(!(g>=80&&g<=210)){['k1','k2','k3','k4'].forEach(function(i){$(i).textContent='–'});$('kplan').innerHTML='';$('ktxt').textContent='Bitte eine Körpergröße von 80 bis 210 cm eingeben.';return}
+  var best=0,d=1e9;S.forEach(function(x,i){var m=(x[0]+x[1])/2,dd=Math.abs(g-m);if(g>=x[0]&&g<=x[1]&&dd<d){d=dd;best=i}});
+  if(d===1e9)best=g<S[0][0]?0:S.length-1;
+  var s=S[best];$('k1').textContent=s[2]+' cm';$('k2').textContent=s[3]+' cm';$('k3').textContent='Stufe '+(best+1);$('k3s').textContent='für '+s[0]+' bis '+s[1]+' cm Körpergröße';
+  var ok=a>=6;$('k4').textContent=isFinite(a)&&a>=0&&a<=18?(ok?'ab jetzt möglich':'noch nicht'):'–';
+  if(g<S[0][0])txt.push('Für so kleine Kinder reicht ein Spieltisch; die Norm beginnt bei 93 cm.');
+  else if(best<S.length-1)txt.push('Die nächste Stufe mit '+S[best+1][2]+' cm Tischhöhe passt ab etwa '+Math.max(S[best+1][0],Math.ceil(((s[0]+s[1])/2+(S[best+1][0]+S[best+1][1])/2)/2))+' cm Körpergröße.');
+  else txt.push('Das ist schon die Größe für Erwachsene.');
+  if(s[2]<72)txt.push('Ein normaler Erwachsenen-Tisch mit 72 bis 76 cm ist noch zu hoch: Nimm einen verstellbaren Tisch oder einen höheren Stuhl mit Fußstütze.');
+  if(isFinite(a)&&a>=0&&a<=18)txt.push(ok?'Die obere Etage eines Hochbetts kommt infrage, mit Schutzrand mindestens 16 cm über der Matratze.':'Unter sechs Jahren schläft dein Kind besser unten, die obere Etage ist erst ab sechs gedacht.');
+  $('ktxt').textContent=txt.join(' ');draw(s[2],s[3],best)}
+ [G,A].forEach(function(x){x.addEventListener('input',up)});up()})();
+/* Checkliste, gespeichert nur im Browser */
+document.addEventListener('DOMContentLoaded',()=>{const L=[['Hohe Möbel gesichert','Regal, Kommode und Schrank mit Kippschutz an der Wand.'],['Bett an der Innenwand','Nicht unter dem Fenster, nicht an der Heizung.'],['Hochbett passend zum Alter','Oben erst ab sechs Jahren, Schutzrand mindestens 16 cm.'],['Steckdosen gesichert','Kinderschutz in allen Dosen in Reichweite.'],['Schreibtisch eingestellt','Tisch- und Sitzhöhe nach dem Rechner.'],['Licht am Tisch','Für Rechtshänder von links.'],['Spielfläche frei','Teppich in der Mitte, Möbel an den Wänden.'],['Kisten auf Kinderhöhe','Eine Kiste je Sorte, mit Bild.'],['Ausgemistet','Was zu klein ist oder fehlt, aussortiert.']];
+sdChecklist('ck',L,'sdkz',{verb:'erledigt',done:'Das Kinderzimmer ist bereit. Viel Freude beim Spielen!'})});
+</script>
