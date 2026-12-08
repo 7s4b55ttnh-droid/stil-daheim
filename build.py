@@ -93,7 +93,7 @@ GRID = [('index.html#stil-finder', 'Welcher Stil passt zu mir?', 'Der Stil-Finde
         ('flur.html', 'Flur und Eingang einrichten', 'Maße, Garderobe, Licht, Flur-Check', 'flur', 'flur'),
         ('ausmisten.html', 'Wohnung ausmisten', 'Vier Kisten, Ausmist-Planer, wohin damit', 'ausmisten', 'ausmisten'),
         ('winterdeko.html', 'Winterdeko nach Weihnachten', 'Was bleibt, was geht, Deko-Check', 'winterdeko', 'winterdeko'),
-        ('landhaus.html', 'Landhausstil modern einrichten', 'Weiß, eine Holzart, Leinen und Karo', 'landhaus', 'gemuetlich'),
+        ('landhaus.html', 'Landhausstil modern einrichten', 'Weiß, eine Holzart, Leinen und Karo', 'landhaus', 'landhaus'),
         ('kinderzimmer.html', 'Kinderzimmer einrichten', 'Maße, Sicherheit, Schreibtisch-Rechner', 'kinderzimmer', 'kinderzimmer'),
         ('bad.html', 'Kleines Bad einrichten', 'Abstände, Höhen, Stauraum, Bad-Planer', 'bad', 'bad'),
         ('kueche.html', 'Kleine Küche einrichten', 'Arbeitshöhe, Abstände, Stauraum, Küchen-Planer', 'kueche', 'kueche'),

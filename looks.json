@@ -40,6 +40,8 @@
 "kleine-raeume-2": {"g": 81137, "p": [["Kreide", "#e9e9e9"], ["Kiesel", "#c8c0b5"], ["Taupe", "#938069"], ["Walnuss", "#58462e"], ["Espresso", "#231a10"]]},
 "kueche": {"g": 82552, "p": [["Aprikose", "#d39350"], ["Kupfer", "#a76834"], ["Umbra", "#7c6056"], ["Zeder", "#7d4f2d"], ["Mokka", "#4b2f1c"]]},
 "kueche-2": {"g": 75564, "p": [["Bernstein", "#d79349"], ["Kamel", "#b78861"], ["Tabak", "#765133"], ["Olivbraun", "#483f0f"], ["Espresso", "#25190e"]]},
+"landhaus": {"g": 98716, "p": [["Kamel", "#cd9f75"], ["Taupe", "#937d6d"], ["Haselnuss", "#9d6c3f"], ["Nussbaum", "#6a4b30"], ["Espresso", "#23170c"]]},
+"landhaus-2": {"g": 69054, "p": [["Kamel", "#c49774"], ["Karamell", "#c48145"], ["Taupe", "#967862"], ["Nussbaum", "#6b4f3b"], ["Schokolade", "#361908"]]},
 "licht": {"g": 113569, "p": [["Bernstein", "#e58e3a"], ["Kupfer", "#b05f25"], ["Rost", "#884a1f"], ["Mahagoni", "#5f2d0e"], ["Schokolade", "#3f1908"]]},
 "licht-2": {"g": 54258, "p": [["Aprikose", "#df9d5b"], ["Zimt", "#a66f43"], ["Leder", "#663e1f"], ["Abendblau", "#3f3f4b"], ["Schokolade", "#402512"]]},
 "matcha": {"g": 55581, "p": [["Sandstein", "#c6b59b"], ["Matcha", "#aab25a"], ["Taupe", "#998c71"], ["Umbra", "#675e45"], ["Mokka", "#45311c"]]},
