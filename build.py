@@ -93,6 +93,7 @@ GRID = [('index.html#stil-finder', 'Welcher Stil passt zu mir?', 'Der Stil-Finde
         ('flur.html', 'Flur und Eingang einrichten', 'Maße, Garderobe, Licht, Flur-Check', 'flur', 'flur'),
         ('ausmisten.html', 'Wohnung ausmisten', 'Vier Kisten, Ausmist-Planer, wohin damit', 'ausmisten', 'ausmisten'),
         ('winterdeko.html', 'Winterdeko nach Weihnachten', 'Was bleibt, was geht, Deko-Check', 'winterdeko', 'winterdeko'),
+        ('teppich.html', 'Teppich kaufen', 'Material-Finder, Größe, Fußbodenheizung', 'teppich', 'teppich'),
         ('landhaus.html', 'Landhausstil modern einrichten', 'Weiß, eine Holzart, Leinen und Karo', 'landhaus', 'landhaus'),
         ('kinderzimmer.html', 'Kinderzimmer einrichten', 'Maße, Sicherheit, Schreibtisch-Rechner', 'kinderzimmer', 'kinderzimmer'),
         ('bad.html', 'Kleines Bad einrichten', 'Abstände, Höhen, Stauraum, Bad-Planer', 'bad', 'bad'),
@@ -257,6 +258,7 @@ AWIN_SEITEN = {
     'arbeitsecke': [LW('Tischlampen', 'innenleuchten/tischlampen')],
     'mieten': [LW('Stehlampen', 'innenleuchten/stehlampen'), TP('Teppiche', 'teppiche')],
     'vorhaenge': [OTTO('Vorhänge', 'vorhänge')],
+    'teppich': [TP('Teppiche', 'teppiche'), TP('Läufer', 'teppich-laeufer'), TP('Wohnzimmer-Teppiche', 'wohnzimmer-teppiche')],
     'boho': _stil, 'industrial': _stil, 'japandi': _stil, 'landhaus': _stil, 'modern': _stil, 'skandinavisch': _stil, 'vintage': _stil,
 }
 
@@ -417,7 +419,7 @@ def fig(name, alt, cap):
 
 # Themen für die Filter auf der Startseite ({{ALLE}}). Neue Seite: Schlüssel hier eintragen (auch mehrere Themen, mit Leerzeichen).
 KAT = {'wohnideen': 'stile', 'stile': 'stile', 'vintage': 'stile', 'modern': 'stile', 'skandinavisch': 'stile', 'japandi': 'stile', 'industrial': 'stile', 'boho': 'stile', 'landhaus': 'stile',
-       'kleine-raeume': 'raum', 'wohnzimmer': 'raum', 'esszimmer': 'raum', 'gaestezimmer': 'raum saison', 'vorhaenge': 'raum licht', 'schlafzimmer': 'raum', 'flur': 'raum', 'arbeitsecke': 'raum', 'kaffee': 'raum', 'kaffee-rezepte': 'raum', 'tee': 'raum', 'matcha': 'raum', 'mieten': 'raum', 'ausmisten': 'raum saison', 'kueche': 'raum werkzeug', 'bad': 'raum werkzeug', 'kinderzimmer': 'raum werkzeug',
+       'kleine-raeume': 'raum', 'wohnzimmer': 'raum', 'esszimmer': 'raum', 'gaestezimmer': 'raum saison', 'vorhaenge': 'raum licht', 'schlafzimmer': 'raum', 'flur': 'raum', 'arbeitsecke': 'raum', 'kaffee': 'raum', 'kaffee-rezepte': 'raum', 'tee': 'raum', 'matcha': 'raum', 'mieten': 'raum', 'ausmisten': 'raum saison', 'kueche': 'raum werkzeug', 'bad': 'raum werkzeug', 'kinderzimmer': 'raum werkzeug', 'teppich': 'raum werkzeug',
        'farben': 'licht', 'wandfarben': 'licht', 'licht': 'licht', 'gemuetlich': 'licht saison',
        'weihnachten': 'saison', 'tischdeko': 'saison', 'adventskranz': 'saison', 'weihnachtsbaum': 'saison', 'fensterdeko': 'saison licht', 'silvester': 'saison', 'geschenke': 'saison', 'black-friday': 'saison', 'pflanzen': 'saison raum', 'winterdeko': 'saison',
        'rechner': 'werkzeug', 'raumplaner': 'werkzeug raum', 'bilderwand': 'werkzeug raum', 'farbpalette': 'werkzeug stile', 'wandfarbe-testen': 'werkzeug licht', 'lexikon': 'stile licht'}

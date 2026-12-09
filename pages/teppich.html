@@ -1,0 +1,176 @@
+<!--meta {"key": "teppich", "title": "Teppich kaufen: Material, Größe und Pflege – Stil-Daheim", "desc": "Teppich kaufen: Wolle, Baumwolle, Jute oder Kunstfaser? Der Material-Finder zeigt in vier Fragen, was zu Raum, Haustier und Fußbodenheizung passt.", "og": "assets/teppich.jpg", "updated": "2026-12-09", "kurz": "Welches Teppich-Material passt, hängt vom Raum ab: Wolle wärmt und eignet sich fürs Wohn- und Schlafzimmer, Kunstfasern wie Polypropylen sind pflegeleicht für Ess- und Kinderzimmer, Polyamid hält im Flur am meisten aus. Jute und Sisal sind robust, vertragen aber keine Nässe. Auf Fußbodenheizung sollte der Wärmedurchlasswiderstand höchstens 0,15&nbsp;m²K/W betragen."} -->
+<!--HEAD-->
+<style>
+.hero.sub img{object-position:62% 60%}
+.fact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:baseline;margin-top:34px;padding:20px 22px;border-radius:12px;background:var(--pan);border:1px solid var(--line)}
+.fact .n{grid-row:1/span 2;font-size:clamp(2.6rem,7vw,3.6rem);font-weight:700;font-stretch:78%;line-height:.95;color:var(--brass-t);font-variant-numeric:tabular-nums}
+.fact b{font-size:1.08rem;line-height:1.3}
+.fact p{margin:0;color:var(--mut)}
+.tfind{display:grid;gap:22px;margin-top:28px}
+.tfind fieldset{border:0;margin:0;padding:0;min-width:0}
+.tfind legend{font-weight:700;margin-bottom:10px}
+.tfind .opts{display:flex;flex-wrap:wrap;gap:8px}
+.tfind .opts label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--pan);cursor:pointer;font-weight:600}
+.tfind .opts input{accent-color:var(--brass-t);width:18px;height:18px;margin:0}
+.tfind .opts label:has(input:checked){border-color:var(--brass-t);box-shadow:inset 0 0 0 1px var(--brass-t)}
+.tres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tres>div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+.tres b{display:block;font-size:1.45rem;font-stretch:85%;line-height:1.1;color:var(--brass-t);margin-bottom:6px}
+.tres span{font-size:.93rem;color:var(--mut)}
+.tres .no{grid-column:1/-1}
+.tres .no b{font-size:1.05rem;color:var(--ink)}
+.ttips{margin:0;padding-left:1.2em;color:var(--mut)}
+.ttips li{margin:4px 0}
+@media (max-width:640px){.tres{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!--MAIN-->
+<div class="hero sub">
+  {{HERO:teppich|Altbau-Wohnzimmer am Abend mit Fischgrätparkett, hellem Leinensofa und Sessel, deren vordere Füße auf einem großen, cremefarbenen Wollteppich stehen, darauf ein runder Holz-Couchtisch}}
+  <div class="wrap">
+    <h1>Teppich kaufen: Material, Größe und Pflege</h1>
+    <p>Wolle, Baumwolle, Jute oder Kunstfaser? Welcher Teppich passt, hängt vom Raum ab, von Kindern und Haustieren und davon, ob eine Fußbodenheizung darunter liegt. Der Material-Finder sortiert das für dich.</p>
+    <div class="btns"><a class="btn" href="#finder">Zum Material-Finder</a><a class="btn ghost" href="#groesse">Welche Größe?</a></div>
+  </div>
+</div>
+
+<section class="band" id="finder"><div class="wrap narrow">
+  <h2>Der Material-Finder.</h2>
+  <p class="lede">Vier kurze Fragen. Der Finder zeigt die zwei Materialien, die am besten passen, und worauf du beim Kauf achten solltest.</p>
+  <div class="tfind">
+    <fieldset><legend>Wo liegt der Teppich?</legend><div class="opts" id="tf-raum">
+      <label><input type="radio" name="tr" value="wohnen" checked> Wohnzimmer</label>
+      <label><input type="radio" name="tr" value="schlafen"> Schlafzimmer</label>
+      <label><input type="radio" name="tr" value="essen"> Esszimmer oder Küche</label>
+      <label><input type="radio" name="tr" value="kind"> Kinderzimmer</label>
+      <label><input type="radio" name="tr" value="flur"> Flur oder Eingang</label>
+    </div></fieldset>
+    <fieldset><legend>Was trifft zu?</legend><div class="opts">
+      <label><input type="checkbox" id="tf-tier"> Haustiere</label>
+      <label><input type="checkbox" id="tf-heiz"> Fußbodenheizung</label>
+      <label><input type="checkbox" id="tf-all"> Hausstauballergie</label>
+    </div></fieldset>
+    <div class="tres" aria-live="polite"><div><b id="tf-t1"></b><span id="tf-t1s"></span></div><div><b id="tf-t2"></b><span id="tf-t2s"></span></div><div class="no"><b>Worauf du achtest</b><ul class="ttips" id="tf-tips"></ul></div></div>
+  </div>
+  <p class="tip">So entscheidet der Finder: Jedes Material bekommt Punkte je Raum, nach den Eigenschaften aus den Quellen unten (Wärme, Pflege, Strapazierfähigkeit, Nässe). Haustiere bevorzugen flach gewebte Kunstfasern, eine Fußbodenheizung dünne Teppiche ohne Gummi- oder Filzrücken, eine Allergie kurzen Flor. Es ist eine Orientierung, kein Test einzelner Produkte.</p>
+</div></section>
+
+<section id="material"><div class="wrap narrow">
+  <h2>Die Materialien im Überblick.</h2>
+  <p class="lede">Jede Faser hat Stärken und eine Schwachstelle. Wer die kennt, kauft einmal und lange.</p>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Wolle</dt><dd>Wärmt die Füße und gleicht Feuchtigkeit aus. Neue Wollteppiche fusseln, mit der Zeit weniger, ganz hört es nie auf. Am besten im Wohnbereich, wo nicht ständig gelaufen wird.</dd>
+    <dt>Baumwolle</dt><dd>Weich, hautfreundlich und atmungsaktiv. Nimmt aber Feuchtigkeit und Schmutz auf. Kleine Flachgewebe sind oft waschbar, das Etikett sagt es.</dd>
+    <dt>Jute und Sisal</dt><dd>Pflanzenfasern, sehr strapazierfähig, schwer entflammbar und kaum anfällig für Motten. Nässe vertragen sie nicht: Es bleiben Flecken und Wellen. Nichts für Küche und Bad.</dd>
+    <dt>Polypropylen</dt><dd>Kunstfaser, die kaum Feuchtigkeit aufnimmt und sich abwischen lässt. Günstig und pflegeleicht, gut für Ess- und Kinderzimmer.</dd>
+    <dt>Polyamid</dt><dd>Die strapazierfähigste Kunstfaser. Erste Wahl für Eingang, Flur und alles, wo viel gelaufen wird.</dd>
+    <dt>Viskose</dt><dd>Glänzt schön und fühlt sich seidig an, braucht aber sorgfältige Pflege. Eher für ruhige Ecken als für Laufwege.</dd>
+  </dl>
+</div></section>
+
+{{FIG:teppich-2|Drei Teppichecken übereinander auf Eichenparkett: grobe Jute, cremefarbene Wolle mit kurzem Flor und ein flach gewebter Baumwollteppich mit grauen Streifen|Jute, Wolle, Baumwolle: Fühl die Fasern im Laden, bevor du dich festlegst.}}
+
+<section class="band" id="groesse"><div class="wrap narrow">
+  <h2>Welche Größe wohin.</h2>
+  <p class="lede">Ein zu kleiner Teppich ist der häufigste Fehler. Im Zweifel nimm das nächstgrößere Maß.</p>
+  <div style="margin-top:28px"><table class="ltab">
+    <thead><tr><th>Raum</th><th>Faustregel</th><th>Typische Größe</th></tr></thead>
+    <tbody>
+      <tr><td><b>Wohnzimmer</b></td><td>30 bis 50&nbsp;cm breiter als das Sofa, die vorderen Füße aller Sitzmöbel stehen darauf</td><td>160 × 230 bis 240 × 340&nbsp;cm</td></tr>
+      <tr><td><b>Esszimmer</b></td><td>60 bis 80&nbsp;cm über die Tischkante hinaus, damit die Stühle beim Zurückschieben draufbleiben</td><td>240 × 340&nbsp;cm für einen Tisch von 180 × 90&nbsp;cm</td></tr>
+      <tr><td><b>Schlafzimmer</b></td><td>50 bis 60&nbsp;cm sichtbar links, rechts und am Fußende, oder zwei Läufer neben dem Bett</td><td>200 × 300&nbsp;cm quer unter einem 160er-Bett</td></tr>
+      <tr><td><b>Flur</b></td><td>Läufer je Seite 10 bis 15&nbsp;cm schmaler als der Flur, Türen schleifen nicht</td><td>80&nbsp;cm breit, Länge nach Flur</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:20px">Für den ganzen Raum gilt: Der Teppich bleibt rund 50&nbsp;cm schmaler als das Zimmer, große Schränke ziehst du vorher ab. Dein genaues Maß mit Zeichnung rechnet der <a href="rechner.html#teppich">Teppich-Rechner</a>, den Läufer der <a href="rechner.html#laeufer">Läufer-Rechner</a>. Probier die Fläche vorher mit Malerkrepp auf dem Boden aus.</p>
+</div></section>
+
+<section id="heizung"><div class="wrap narrow">
+  <h2>Teppich auf Fußbodenheizung.</h2>
+  <p class="lede">Jeder Teppich bremst die Wärme etwas. Mit dem richtigen Modell merkst du davon kaum etwas.</p>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>Auf das Zeichen achten</h3><p>Geeignete Teppiche tragen auf dem Etikett oder der Rückseite das Zeichen „für Fußbodenheizung geeignet“.</p></li>
+    <li><h3>Dünn statt hochflorig</h3><p>Flachgewebe oder kurzer Flor bis etwa 1,5&nbsp;cm. Hochflor dämmt zu stark.</p></li>
+    <li><h3>Ohne Gummi- und Filzrücken</h3><p>Filz bremst die Wärme, Latex- und Gummischichten können bei Wärme leiden. Besser ein Textil- oder Latexrücken, den der Hersteller ausdrücklich freigibt.</p></li>
+    <li><h3>Ab und zu anheben</h3><p>Unter dem Teppich sollte sich keine Feuchtigkeit sammeln. Bei Holz, Laminat und Vinyl ist der Stau unter dem Teppich heikler als bei Fliesen.</p></li>
+  </ol>
+  <div class="fact"><span class="n">0,15</span><b>m²K/W höchstens</b><p>Diesen Wärmedurchlasswiderstand empfiehlt Vattenfall für Teppiche auf Fußbodenheizung. Je kleiner der Wert, desto besser kommt die Wärme durch.</p></div>
+</div></section>
+
+<section class="band" id="pflege"><div class="wrap narrow">
+  <h2>So hält der Teppich lange.</h2>
+  <div class="faq" style="margin-top:28px">
+    <details open><summary>Regelmäßig saugen</summary><div><p>Einmal pro Woche, in Laufwegen öfter. Velours saugst du mit dem Strich, also in Florrichtung.</p></div></details>
+    <details><summary>Ab und zu drehen</summary><div><p>Dreh den Teppich alle paar Monate um 180 Grad. So nutzt er sich gleichmäßig ab und bleicht in der Sonne nicht nur auf einer Seite aus.</p></div></details>
+    <details><summary>Flecken sofort tupfen</summary><div><p>Nicht reiben, sondern von außen nach innen tupfen, damit der Fleck nicht wächst. Reinigungsmittel vorher an einer versteckten Stelle auf Farbechtheit prüfen.</p></div></details>
+    <details><summary>Antirutschmatte darunter</summary><div><p>Sie hält den Teppich an seinem Platz und dämmt zusätzlich etwas. Auf Fußbodenheizung nur eine, die dafür freigegeben ist.</p></div></details>
+  </div>
+</div></section>
+
+<section id="einkauf"><div class="wrap">
+  <div class="sec-h"><h2>Für den richtigen Teppich.</h2><p class="lede">Nach Material sortiert. Die Links führen zu einer Suche bei Amazon<span class="tag">Anzeige</span></p></div>
+  <div class="shop">
+    <h3>Wohn- und Schlafzimmer</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Wollteppich handgewebt}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Wollteppich</b><span>Warm unter den Füßen, für Sofa und Bett</span><span class="chk">Achte auf: Kurzer Flor, wenn Fußbodenheizung oder Allergie</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Baumwollteppich waschbar}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Baumwollteppich</b><span>Weich und oft waschbar</span><span class="chk">Achte auf: Maschinenwäsche laut Etikett und Größe der Trommel</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Bettvorleger Läufer Schlafzimmer}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Läufer fürs Bett</b><span>Zwei Läufer statt eines großen Teppichs</span><span class="chk">Achte auf: Etwa so lang wie das Bett</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Ess-, Kinderzimmer und Flur</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Teppich Flachgewebe Polypropylen abwaschbar}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Flachgewebe aus Kunstfaser</b><span>Abwischbar, gut unter dem Esstisch</span><span class="chk">Achte auf: Flach gewebt, dann rollen Stühle leichter</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Läufer Flur Polyamid}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Läufer für den Flur</b><span>Polyamid hält viel Lauferei aus</span><span class="chk">Achte auf: Breite 10 bis 15 cm je Seite schmaler als der Flur</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Juteteppich natur}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Juteteppich</b><span>Natürliche Struktur, sehr robust</span><span class="chk">Achte auf: Nicht in Küche oder Bad, Jute mag keine Nässe</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Zubehör</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Antirutschmatte Teppich Fußbodenheizung geeignet}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Antirutschmatte</b><span>Hält den Teppich an seinem Platz</span><span class="chk">Achte auf: Zuschneidbar und für deinen Boden freigegeben</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Malerkrepp breit}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Malerkrepp</b><span>Zum Abkleben der Teppichfläche vor dem Kauf</span><span class="chk">Achte auf: Für empfindliche Böden geeignet</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="fragen"><div class="wrap narrow">
+  <h2>Häufige Fragen.</h2>
+  <div class="faq" style="margin-top:28px">
+    <details><summary>Welches Teppich-Material ist am pflegeleichtesten?</summary><div><p>Kunstfasern wie Polypropylen: Sie nehmen kaum Feuchtigkeit auf und lassen sich abwischen. Für sehr viel Lauferei ist Polyamid die strapazierfähigste Kunstfaser.</p></div></details>
+    <details><summary>Welcher Teppich passt zu Haustieren?</summary><div><p>Ein flach gewebter Teppich aus Kunstfaser. Krallen bleiben darin nicht hängen, und Haare lassen sich leichter aufsaugen als aus hohem Flor.</p></div></details>
+    <details><summary>Darf ein Teppich auf die Fußbodenheizung?</summary><div><p>Ja, wenn er dafür gekennzeichnet ist: dünn, ohne Gummi- oder Filzrücken, mit einem Wärmedurchlasswiderstand von höchstens 0,15&nbsp;m²K/W.</p></div></details>
+    <details><summary>Welcher Teppich bei Hausstauballergie?</summary><div><p>Kurzflor oder Flachgewebe statt Hochflor, besonders im Schlafzimmer. Dazu ein Staubsauger mit HEPA-Filter.</p></div></details>
+    <details><summary>Wie groß muss der Teppich im Wohnzimmer sein?</summary><div><p>30 bis 50&nbsp;cm breiter als das Sofa, mindestens die vorderen Füße der Sitzmöbel stehen darauf. Meist sind das 160 × 230 oder 200 × 300&nbsp;cm. Das genaue Maß rechnet der <a href="rechner.html#teppich">Teppich-Rechner</a>.</p></div></details>
+  </div>
+</div></section>
+
+<section id="quellen"><div class="wrap narrow">
+  <h2>Quellen.</h2>
+  <div class="src"><ol>
+    <li>Vattenfall: Teppich auf Fußbodenheizung, darauf kommt es an <a href="https://www.vattenfall.de/infowelt-energie/nachhaltig-heizen/teppich-auf-fussbodenheizung" target="_blank" rel="noopener">vattenfall.de</a></li>
+    <li>OTTO Ratgeber: Teppiche, Materialien und Pflege <a href="https://www.otto.de/service/guidance/heimtextilienratgeber/lp_ratgeber_teppich/" target="_blank" rel="noopener">otto.de</a></li>
+    <li>heimwerker.de: Teppich, Material und Größe wählen <a href="https://www.heimwerker.de/teppich-material-groesse-waehlen/" target="_blank" rel="noopener">heimwerker.de</a></li>
+    <li>BAUR Magazin: Teppichgrößen <a href="https://www.baur.de/magazin/teppichgroessen" target="_blank" rel="noopener">baur.de</a></li>
+  </ol><p style="margin-top:14px">Geprüft am 09.12.2026.</p></div>
+</div></section>
+
+{{RELATED:wohnzimmer,rechner,gemuetlich|plain}}
+
+<script>
+/* Material-Finder: Punkte je Raum (0–3) nach den Eigenschaften aus den Quellen; Zusatzfragen verschieben die Punkte. */
+(function(){var $=function(i){return document.getElementById(i)};
+ var M={wolle:['Wolle','Wärmt und gleicht Feuchtigkeit aus, fusselt anfangs.'],bw:['Baumwolle','Weich und hautfreundlich, kleine Flachgewebe oft waschbar.'],jute:['Jute oder Sisal','Sehr robust und natürlich, aber nichts für Nässe.'],pp:['Polypropylen','Nimmt kaum Feuchtigkeit auf, lässt sich abwischen.'],pa:['Polyamid','Die strapazierfähigste Kunstfaser für viel Lauferei.']};
+ var P={wohnen:{wolle:3,bw:2,jute:2,pp:1,pa:1},schlafen:{wolle:3,bw:3,jute:1,pp:1,pa:0},essen:{wolle:0,bw:1,jute:0,pp:3,pa:2},kind:{wolle:1,bw:3,jute:0,pp:3,pa:1},flur:{wolle:0,bw:0,jute:2,pp:2,pa:3}};
+ function up(){var r=(document.querySelector('input[name=tr]:checked')||{}).value||'wohnen',t=$('tf-tier').checked,h=$('tf-heiz').checked,a=$('tf-all').checked,s={},k,tips=[];
+  for(k in P[r])s[k]=P[r][k];
+  if(t){s.pp+=1.5;s.pa+=1;s.wolle-=.5;tips.push('Mit Haustieren: flach gewebt, dann bleiben Krallen nicht hängen und Haare lassen sich leichter saugen.')}
+  if(h){s.wolle+=.5;s.jute+=.5;s.pp-=1;s.pa-=.5;tips.push('Fußbodenheizung: Zeichen „für Fußbodenheizung geeignet“, höchstens 0,15 m²K/W, kein Gummi- oder Filzrücken, Flor höchstens etwa 1,5 cm.')}
+  if(a){tips.push('Allergie: Kurzflor oder Flachgewebe statt Hochflor, dazu ein Staubsauger mit HEPA-Filter.')}
+  if(r==='essen')tips.push('Unter dem Esstisch: 60 bis 80 cm über die Tischkante hinaus, damit die Stühle draufbleiben.');
+  if(r==='flur')tips.push('Läufer: je Seite 10 bis 15 cm Boden frei, an den Enden Platz für die Türen.');
+  if(r==='wohnen')tips.push('Größe: 30 bis 50 cm breiter als das Sofa, die vorderen Füße stehen darauf.');
+  if(r==='schlafen')tips.push('Größe: 50 bis 60 cm sichtbar neben und vor dem Bett, oder zwei Läufer.');
+  if(r==='kind')tips.push('Kinderzimmer: lieber waschbar oder abwischbar, mit Antirutschmatte darunter.');
+  var o=Object.keys(s).sort(function(x,y){return s[y]-s[x]});
+  $('tf-t1').textContent=M[o[0]][0];$('tf-t1s').textContent='Passt am besten. '+M[o[0]][1];$('tf-t2').textContent=M[o[1]][0];$('tf-t2s').textContent='Auch gut. '+M[o[1]][1];
+  $('tf-tips').innerHTML='';tips.forEach(function(x){var li=document.createElement('li');li.textContent=x;$('tf-tips').appendChild(li)});
+  var l=document.createElement('li');l.innerHTML=r==='flur'?'Dein genaues Maß: <a href="rechner.html#laeufer">Läufer-Rechner</a>':'Dein genaues Maß: <a href="rechner.html#teppich">Teppich-Rechner</a>';$('tf-tips').appendChild(l)}
+ document.querySelectorAll('.tfind input').forEach(function(x){x.addEventListener('change',up)});up()})();
+</script>
+<!--END-->
