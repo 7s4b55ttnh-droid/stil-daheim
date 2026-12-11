@@ -62,6 +62,8 @@
 "silvester-2": {"g": 79671, "p": [["Honig", "#e29b4a"], ["Karamell", "#b4743a"], ["Teak", "#8c5b35"], ["Nussbaum", "#67452f"], ["Schokolade", "#3d2416"]]},
 "skandi": {"g": 95557, "p": [["Hafer", "#d3c4b4"], ["Milchkaffee", "#9e8168"], ["Tabak", "#7f6147"], ["Leder", "#6b4425"], ["Espresso", "#2a1405"]]},
 "skandinavisch-2": {"g": 75306, "p": [["Schnee", "#f5f7fa"], ["Eisblau", "#d2d5da"], ["Beton", "#aaa7a4"], ["Taupe", "#857c71"], ["Kaffee", "#463c31"]]},
+"sofa": {"g": 59823, "p": [["Aprikose", "#d9a365"], ["Karamell", "#a97646"], ["Tabak", "#7b5638"], ["Umbra", "#6a544c"], ["Schokolade", "#3a281b"]]},
+"sofa-2": {"g": 89104, "p": [["Milchkaffee", "#b49a84"], ["Karamell", "#a16f3d"], ["Tabak", "#8b6f59"], ["Kastanie", "#66361b"], ["Schokolade", "#322615"]]},
 "start": {"g": 103392, "p": [["Weizen", "#f3cc92"], ["Kamel", "#cb9d68"], ["Tabak", "#825c37"], ["Olivbraun", "#4b3c12"], ["Mahagoni", "#41230c"]]},
 "tee": {"g": 60976, "p": [["Karamell", "#c38144"], ["Taupe", "#887068"], ["Teak", "#835635"], ["Walnuss", "#543927"], ["Ebenholz", "#14110a"]]},
 "tee-2": {"g": 81274, "p": [["Puder", "#d5bca7"], ["Kamel", "#c89d72"], ["Taupe", "#927560"], ["Bronze", "#906b31"], ["Leder", "#6f4b26"]]},

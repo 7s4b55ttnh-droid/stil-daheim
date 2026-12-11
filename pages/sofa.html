@@ -1,0 +1,191 @@
+<!--meta {"key": "sofa", "title": "Sofa kaufen: Größe, Sitzhöhe und Bezug – Stil-Daheim", "desc": "Sofa kaufen mit den richtigen Maßen: Sitzhöhe 40 bis 50 cm je nach Körpergröße, 60 cm je Sitzplatz. Der Sofa-Finder rechnet mit deiner Wand.", "og": "assets/sofa.jpg", "updated": "2026-12-11", "kurz": "Die Sitzhöhe eines Sofas liegt meist zwischen 40 und 50&nbsp;cm: Wer größer als 1,85&nbsp;m ist, sitzt auf 45 bis 50&nbsp;cm gut, wer kleiner als 1,65&nbsp;m ist, auf 40 bis 45&nbsp;cm. Pro Sitzplatz rechnet man rund 60&nbsp;cm Breite, ein Dreisitzer misst ohne Armlehnen also etwa 180&nbsp;cm. Ein Bezugsstoff sollte mindestens 15.000 Scheuertouren nach Martindale haben, ab 25.000 gilt er als sehr robust."} -->
+<!--HEAD-->
+<style>
+.hero.sub img{object-position:45% 60%}
+.sfind{display:grid;gap:22px;margin-top:28px}
+.sfind fieldset{border:0;margin:0;padding:0;min-width:0}
+.sfind legend,.sfind .lbl{font-weight:700;margin-bottom:10px;display:block}
+.sfind .opts{display:flex;flex-wrap:wrap;gap:8px}
+.sfind .opts label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--pan);cursor:pointer;font-weight:600}
+.sfind .opts input{accent-color:var(--brass-t);width:18px;height:18px;margin:0}
+.sfind .opts label:has(input:checked){border-color:var(--brass-t);box-shadow:inset 0 0 0 1px var(--brass-t)}
+.sfind .wall{display:inline-flex;align-items:center;gap:10px;font-weight:600}
+.sfind .wall input{width:7.5em;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--pan);color:var(--ink);font:inherit;font-variant-numeric:tabular-nums}
+.sres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sres>div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+.sres b{display:block;font-size:1.45rem;font-stretch:85%;line-height:1.1;color:var(--brass-t);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.sres span{font-size:.93rem;color:var(--mut)}
+.sres .no{grid-column:1/-1}
+.sres .no b{font-size:1.05rem;color:var(--ink)}
+.stips{margin:0;padding-left:1.2em;color:var(--mut)}
+.stips li{margin:4px 0}
+.sf-warn{color:var(--ink);font-weight:600}
+@media (max-width:640px){.sres{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!--MAIN-->
+<div class="hero sub">
+  {{HERO:sofa|Altbau-Wohnzimmer am Abend mit olivgrünem Dreisitzer aus Stoff auf schlanken Holzbeinen, davor ein runder Eichen-Couchtisch, daneben eine leuchtende Stehlampe mit Leinenschirm}}
+  <div class="wrap">
+    <h1>Sofa kaufen: Größe, Sitzhöhe und Bezug</h1>
+    <p>Ein Sofa kaufst du für viele Jahre. Ob es passt, entscheiden drei Dinge: wie hoch und tief du darauf sitzt, wie breit es an deiner Wand sein darf und welcher Bezug deinen Alltag aushält. Der Sofa-Finder rechnet das mit deinen Maßen aus.</p>
+    <div class="btns"><a class="btn" href="#finder">Zum Sofa-Finder</a><a class="btn ghost" href="#lieferung">Passt es durch die Tür?</a></div>
+  </div>
+</div>
+
+<section class="band" id="finder"><div class="wrap narrow">
+  <h2>Der Sofa-Finder.</h2>
+  <p class="lede">Vier Angaben. Du bekommst Sitzhöhe, Sitztiefe, die größte sinnvolle Breite für deine Wand und den passenden Bezug.</p>
+  <div class="sfind">
+    <fieldset><legend>Wie groß bist du (oder wer am meisten darauf sitzt)?</legend><div class="opts">
+      <label><input type="radio" name="sfk" value="s"> unter 1,65&nbsp;m</label>
+      <label><input type="radio" name="sfk" value="m" checked> 1,65 bis 1,85&nbsp;m</label>
+      <label><input type="radio" name="sfk" value="l"> über 1,85&nbsp;m</label>
+    </div></fieldset>
+    <fieldset><legend>Wie sitzt du am liebsten?</legend><div class="opts">
+      <label><input type="radio" name="sfn" value="auf" checked> Aufrecht: lesen, reden, essen</label>
+      <label><input type="radio" name="sfn" value="lounge"> Tief: lümmeln, Filme schauen</label>
+    </div></fieldset>
+    <div><label class="lbl" for="sf-wand">Wie lang ist die Wand fürs Sofa?</label>
+      <span class="wall"><input id="sf-wand" type="text" inputmode="decimal" autocomplete="off" value="320" aria-label="Wandlänge in Zentimetern"> cm</span></div>
+    <fieldset><legend>Was trifft zu?</legend><div class="opts">
+      <label><input type="checkbox" id="sf-weg"> Neben dem Sofa führt ein Weg vorbei</label>
+      <label><input type="checkbox" id="sf-tier"> Haustiere oder kleine Kinder</label>
+    </div></fieldset>
+    <div class="sres" aria-live="polite">
+      <div><b id="sf-h"></b><span>Sitzhöhe</span></div>
+      <div><b id="sf-t"></b><span>Sitztiefe</span></div>
+      <div><b id="sf-b"></b><span id="sf-bs">Sofa höchstens so breit</span></div>
+      <div><b id="sf-p"></b><span>Sitzplätze bei 60&nbsp;cm je Platz</span></div>
+      <div class="no"><b>Worauf du achtest</b><ul class="stips" id="sf-tips"></ul></div>
+    </div>
+  </div>
+  <p class="tip">So rechnet der Finder: Sitzhöhe nach Körpergröße wie in den Quellen unten (unter 1,65&nbsp;m 40 bis 45&nbsp;cm, dazwischen die üblichen 44 bis 49&nbsp;cm, über 1,85&nbsp;m 45 bis 50&nbsp;cm). Bei der Breite zieht er je Seite 10&nbsp;cm Luft ab, damit das Sofa nicht eingequetscht wirkt, und 70&nbsp;cm für einen Laufweg. Für die Sitzplätze nimmt er schmale Armlehnen von je etwa 15&nbsp;cm an; breite Armlehnen kosten Platz. Das ist eine Orientierung, kein Test einzelner Sofas. Ob alles zusammen ins Zimmer passt, probierst du im <a href="raumplaner.html">Raumplaner</a>.</p>
+</div></section>
+
+<section id="masse"><div class="wrap narrow">
+  <h2>Die wichtigsten Maße.</h2>
+  <p class="lede">Probesitzen schlägt jedes Datenblatt. Mit diesen Zahlen weißt du aber vorher, wonach du suchst.</p>
+  <div style="margin-top:28px"><table class="ltab">
+    <thead><tr><th>Maß</th><th>Üblich</th><th>So prüfst du es</th></tr></thead>
+    <tbody>
+      <tr><td><b>Sitzhöhe</b></td><td>40 bis 50&nbsp;cm, oft 44 bis 49&nbsp;cm</td><td>Füße stehen flach, die Oberschenkel liegen etwa waagerecht. Weiche Polster sinken 3 bis 5&nbsp;cm ein.</td></tr>
+      <tr><td><b>Sitztiefe</b></td><td>ab etwa 55&nbsp;cm, zum Lümmeln 65 bis 68&nbsp;cm</td><td>Die Oberschenkel liegen fast bis zur Kniekehle auf.</td></tr>
+      <tr><td><b>Sitzbreite</b></td><td>rund 60&nbsp;cm je Platz</td><td>Zweisitzer etwa 120&nbsp;cm, Dreisitzer etwa 180&nbsp;cm, Armlehnen kommen dazu.</td></tr>
+      <tr><td><b>Abstand zur Wand</b></td><td>5 bis 10&nbsp;cm, am Heizkörper 20&nbsp;cm</td><td>So bleibt die Wand trocken und die Wärme kommt in den Raum.</td></tr>
+      <tr><td><b>Couchtisch</b></td><td>40 bis 50&nbsp;cm vor dem Sofa</td><td>Nah genug für die Tasse, weit genug für die Beine.</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:20px">Passt kein Dreisitzer an die Wand, sind ein Zweisitzer und ein Sessel oft die bessere Lösung als ein Sofa, das in die Ecke gequetscht wirkt. Den Abstand zum Couchtisch rechnet der <a href="rechner.html#couchtisch">Couchtisch-Rechner</a>, den Teppich darunter der <a href="rechner.html#teppich">Teppich-Rechner</a>.</p>
+</div></section>
+
+{{FIG:sofa-2|Vier Stoffmuster auf der Sitzfläche eines olivgrünen Sofas: cremefarbenes Bouclé, beiges Leinen, dunkelgrüner Samt und cognacfarbenes Glattleder, daneben ein gelber Zollstock und ein Maßband|Stoffmuster und Zollstock: Bezug und Maße prüfst du am besten zu Hause, im Licht deines Zimmers.}}
+
+<section class="band" id="bezug"><div class="wrap narrow">
+  <h2>Welcher Bezug hält?</h2>
+  <p class="lede">Auf dem Etikett steht oft die Scheuerbeständigkeit nach Martindale. Sie verrät mehr als jedes Werbewort.</p>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Martindale</dt><dd>Ein neuer Polsterstoff sollte mindestens 15.000 Scheuertouren schaffen. Ab 25.000 Touren gilt er als sehr robust, das lohnt sich bei Kindern und Haustieren.</dd>
+    <dt>Mikrofaser</dt><dd>Sehr widerstandsfähig und wasserabweisend. Eine gute Wahl für Familien, Haustierhalter und Allergiker.</dd>
+    <dt>Leinen und Baumwolle</dt><dd>Atmungsaktiv und angenehm auf der Haut, aber fleckempfindlich. Ohne Ausrüstung knittert Baumwolle und zieht Schmutz an.</dd>
+    <dt>Samt und Cord</dt><dd>Weich und edel. Starke Belastung hinterlässt Druckstellen, Cord nutzt sich an viel genutzten Stellen ab.</dd>
+    <dt>Leder</dt><dd>Glattleder ist langlebig und leicht abzuwischen, Rauleder sehr pflegeintensiv. Kunstleder ist günstig und pflegeleicht, sollte aber mindestens 1&nbsp;mm dick sein. Im Sommer schwitzt man darauf leichter.</dd>
+    <dt>Pilling und Licht</dt><dd>Die Pillingnote reicht von 1 (starke Knötchen) bis 5 (keine), die Lichtechtheit von 1 bis 8. Steht das Sofa in der Sonne, nimm eine hohe Lichtechtheit oder einen Vorhang.</dd>
+  </dl>
+</div></section>
+
+<section id="qualitaet"><div class="wrap narrow">
+  <h2>Gute Qualität erkennen.</h2>
+  <p class="lede">Was unter dem Bezug steckt, entscheidet, ob das Sofa nach drei Jahren durchhängt.</p>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>Gestell aus Massivholz</h3><p>Pressspan ist günstiger, bricht aber leichter. Mit kleinen Kindern, die auch mal springen, lohnt das massive Gestell.</p></li>
+    <li><h3>Federung prüfen</h3><p>Federkern oder Nosagfedern aus Stahl halten besser als reine Gummigurte. Gurte leiern vor allem bei großen Ecksofas schneller aus.</p></li>
+    <li><h3>Schaum mit Raumgewicht</h3><p>Das Raumgewicht (RG) sagt, wie dicht der Schaum ist. Für Sitzpolster sollte es über 40&nbsp;kg pro Kubikmeter liegen, sonst entstehen schnell Kuhlen.</p></li>
+    <li><h3>Probesitzen mit Zeit</h3><p>Setz dich mindestens ein paar Minuten so hin, wie du zu Hause sitzt: aufrecht und angelehnt, mit und ohne Kissen im Rücken.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" id="lieferung"><div class="wrap narrow">
+  <h2>Passt es durch die Tür?</h2>
+  <p class="lede">Ein Sofa am Stück muss durch Haustür, Treppenhaus oder Aufzug und durch die Zimmertür. Miss den ganzen Weg, bevor du bestellst.</p>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>Jede Engstelle messen</h3><p>Haustür, Flur, Treppenabsätze, Geländer, Deckenhöhe und Wohnungstür. Miss die lichte Öffnung, also mit Türblatt, Klinke und Zarge, nicht den Rahmen von außen.</p></li>
+    <li><h3>Die Kurven nicht vergessen</h3><p>Enge Treppenabsätze sind oft das Problem, nicht die Tür. Eine einfache Diagonalrechnung beweist nicht, dass das Sofa um die Ecke kommt.</p></li>
+    <li><h3>Aufzug prüfen</h3><p>Kabine, Türöffnung und erlaubte Last. Frag beim Händler nach den Packmaßen und dem Gewicht, nicht nur nach den Außenmaßen.</p></li>
+    <li><h3>Lieferart klären</h3><p>Bis zur Bordsteinkante oder bis ins Zimmer, mit oder ohne Aufbau? Ist der Weg knapp, schick dem Händler eine Skizze mit deinen Maßen. Sofas mit abschraubbaren Füßen oder aus Modulen kommen leichter durch.</p></li>
+  </ol>
+</div></section>
+
+<section id="einkauf"><div class="wrap">
+  <div class="sec-h"><h2>Rund ums Sofa.</h2><p class="lede">Kleine Helfer für Maß, Pflege und Komfort. Die Links führen zu einer Suche bei Amazon oder OTTO<span class="tag">Anzeige</span></p></div>
+  <div class="shop">
+    <h3>Vor dem Kauf</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Laser Entfernungsmesser}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Laser-Entfernungsmesser</b><span>Misst Wand, Türen und Treppenhaus in Sekunden</span><span class="chk">Achte auf: Messbereich und Anzeige in Zentimetern</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Malerkrepp breit}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Malerkrepp</b><span>Klebt die Sofafläche vorher auf den Boden</span><span class="chk">Achte auf: Für empfindliche Böden geeignet</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Komfort</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Möbelerhöher Sofa}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Möbelerhöher</b><span>Macht ein zu niedriges Sofa ein paar Zentimeter höher</span><span class="chk">Achte auf: Passend zur Form der Sofafüße</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Rückenkissen Sofa groß}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Große Rückenkissen</b><span>Machen eine tiefe Sitzfläche für Kleinere bequem</span><span class="chk">Achte auf: Abnehmbarer, waschbarer Bezug</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Filzgleiter Möbel selbstklebend}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Filzgleiter</b><span>Schützen Parkett, wenn das Sofa verrückt wird</span><span class="chk">Achte auf: Durchmesser passend zu den Füßen</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Pflege und Schutz</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Sofaüberwurf Haustiere waschbar}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Sofaüberwurf</b><span>Schützt den Bezug vor Krallen und Krümeln</span><span class="chk">Achte auf: Waschbar und rutschfest</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Polsterreiniger Sofa}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Polsterreiniger</b><span>Für Flecken auf Stoffbezügen</span><span class="chk">Achte auf: Erst an einer versteckten Stelle testen</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Lederpflege Sofa Glattleder}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Lederpflege</b><span>Hält Glattleder geschmeidig</span><span class="chk">Achte auf: Passend zur Lederart laut Hersteller</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="fragen"><div class="wrap narrow">
+  <h2>Häufige Fragen.</h2>
+  <div class="faq" style="margin-top:28px">
+    <details><summary>Welche Sitzhöhe ist bei einem Sofa normal?</summary><div><p>Meist 40 bis 50&nbsp;cm, viele Sofas liegen bei 44 bis 49&nbsp;cm. Wer über 1,85&nbsp;m groß ist, sitzt auf 45 bis 50&nbsp;cm bequemer, wer unter 1,65&nbsp;m ist, auf 40 bis 45&nbsp;cm.</p></div></details>
+    <details><summary>Wie tief sollte ein Sofa sein?</summary><div><p>Zum aufrechten Sitzen reichen etwa 55&nbsp;cm Sitztiefe. Zum Lümmeln sind 65 bis 68&nbsp;cm angenehm. Die Oberschenkel sollten fast bis zur Kniekehle aufliegen; ist die Fläche zu tief, helfen große Rückenkissen.</p></div></details>
+    <details><summary>Wie breit ist ein Dreisitzer?</summary><div><p>Gerechnet werden rund 60&nbsp;cm je Platz, also etwa 180&nbsp;cm Sitzfläche. Mit Armlehnen wird das Sofa entsprechend breiter.</p></div></details>
+    <details><summary>Wie viele Scheuertouren braucht ein Sofastoff?</summary><div><p>Mindestens 15.000 Scheuertouren nach Martindale. Ab 25.000 gilt ein Stoff als sehr robust, das ist mit Kindern und Haustieren sinnvoll.</p></div></details>
+    <details><summary>Welcher Sofabezug eignet sich bei Haustieren?</summary><div><p>Mikrofaser: Sie ist sehr widerstandsfähig und wasserabweisend. Achte auf eine hohe Scheuerbeständigkeit und leg einen waschbaren Überwurf auf den Lieblingsplatz.</p></div></details>
+  </div>
+</div></section>
+
+<section id="quellen"><div class="wrap narrow">
+  <h2>Quellen.</h2>
+  <div class="src"><ol>
+    <li>BAUR Magazin: Sofa-Maße, Sitzhöhe, Sitztiefe und Breite <a href="https://www.baur.de/magazin/sofa-masse" target="_blank" rel="noopener">baur.de</a></li>
+    <li>hausjournal: Die richtige Sofahöhe nach Körpergröße (09.12.2024) <a href="https://www.hausjournal.net/sofa-hoehe" target="_blank" rel="noopener">hausjournal.net</a></li>
+    <li>hausjournal: Sofa platzieren, Abstand zu Wand und Heizkörper <a href="https://www.hausjournal.net/sofa-platzieren" target="_blank" rel="noopener">hausjournal.net</a></li>
+    <li>moebel.de: Ratgeber Bezugsstoffe für Polstermöbel, Martindale, Pilling, Lichtechtheit <a href="https://www.moebel.de/magazin/materialien/ratgeber-bezugsstoffe-fuer-polstermoebel" target="_blank" rel="noopener">moebel.de</a></li>
+    <li>moebel.de: So erkennst du ein gutes Sofa, Gestell, Federung, Raumgewicht <a href="https://www.moebel.de/magazin/so-erkennst-du-ein-gutes-sofa" target="_blank" rel="noopener">moebel.de</a></li>
+    <li>heimwerker.de: Das perfekte Sofa, welcher Stoff ist der beste? <a href="https://www.heimwerker.de/das-perfekte-sofa-welcher-stoff-ist-der-beste/" target="_blank" rel="noopener">heimwerker.de</a></li>
+    <li>Verbandsbüro: Wohnmöbel messen, Lieferung und Transportweg (27.10.2026) <a href="https://www.verbandsbuero.de/wohnmoebel-maessen-lieferung-transportweg/" target="_blank" rel="noopener">verbandsbuero.de</a></li>
+    <li>Baur Magazin: Couchtisch-Ideen, Größe und Abstand <a href="https://www.baur.de/magazin/couchtisch-ideen" target="_blank" rel="noopener">baur.de</a></li>
+  </ol><p style="margin-top:14px">Geprüft am 11.12.2026.</p></div>
+</div></section>
+
+{{RELATED:wohnzimmer,teppich,raumplaner|plain}}
+
+<script>
+/* Sofa-Finder: Sitzhöhe nach Körpergröße, Sitztiefe nach Sitzart, Breite = Wand − 2 × 10 cm Luft − 70 cm Laufweg (falls angehakt), Plätze = (Breite − 2 × 15 cm Armlehnen) / 60 cm. */
+(function(){var $=function(i){return document.getElementById(i)};
+ var H={s:'40–45 cm',m:'44–49 cm',l:'45–50 cm'};
+ function num(v){v=parseFloat(String(v).replace(',','.'));return isFinite(v)?v:NaN}
+ function up(){var k=(document.querySelector('input[name=sfk]:checked')||{}).value||'m',n=(document.querySelector('input[name=sfn]:checked')||{}).value||'auf',w=num($('sf-wand').value),weg=$('sf-weg').checked,t=$('sf-tier').checked,tips=[];
+  $('sf-h').textContent=H[k];
+  $('sf-t').textContent=n==='lounge'?'65–68 cm':'um 55 cm';
+  if(!(w>=80&&w<=2000)){$('sf-b').textContent='–';$('sf-p').textContent='–';$('sf-bs').textContent='Gib eine Wandlänge zwischen 80 und 2000 cm ein'}
+  else{var b=w-20-(weg?70:0),p=Math.floor((b-30)/60);
+   $('sf-bs').textContent='Sofa höchstens so breit, mit Armlehnen';
+   if(b<120){$('sf-b').textContent=Math.max(0,Math.round(b))+' cm';$('sf-p').textContent='zu knapp';tips.push('Für einen Zweisitzer (etwa 120 cm plus Armlehnen) ist die Wand zu kurz. Ein Sessel oder eine andere Wand passt besser.')}
+   else{$('sf-b').textContent=Math.round(b)+' cm';$('sf-p').textContent=p<1?'1':(p>4?'4 und mehr':String(p));
+    if(p===2)tips.push('Für mehr Plätze: Zweisitzer plus Sessel statt eines gequetschten Dreisitzers.')}}
+  if(k==='s')tips.push(n==='lounge'?'Tiefe Sitzflächen sind für dich oft zu tief: Plane große Rückenkissen ein oder nimm eine Sitztiefe um 55 cm.':'Achte darauf, dass deine Füße flach auf dem Boden stehen, auch wenn du angelehnt sitzt.');
+  if(k==='l')tips.push('Zu niedrig? Ein paar Zentimeter holen Möbelerhöher oder höhere Füße heraus.');
+  if(n==='lounge')tips.push('Zum Lümmeln: Rückenlehne eher niedrig, Kissen lose, damit du die Tiefe anpassen kannst.');
+  tips.push(t?'Bezug: Mikrofaser oder ein anderer robuster Stoff mit mindestens 25.000 Scheuertouren nach Martindale, dazu ein waschbarer Überwurf.':'Bezug: mindestens 15.000 Scheuertouren nach Martindale, für viel genutzte Sofas besser 25.000.');
+  tips.push('Weiche Polster sinken beim Sitzen 3 bis 5 cm ein. Probesitzen lohnt sich.');
+  $('sf-tips').innerHTML='';tips.forEach(function(x){var li=document.createElement('li');li.textContent=x;$('sf-tips').appendChild(li)});
+  var l=document.createElement('li');l.innerHTML='Vor dem Bestellen: <a href="#lieferung">Tür, Treppe und Aufzug messen</a>';$('sf-tips').appendChild(l)}
+ document.querySelectorAll('.sfind input').forEach(function(x){x.addEventListener(x.type==='text'?'input':'change',up)});up()})();
+</script>
+<!--END-->
