@@ -34,6 +34,7 @@
 "japandi-2": {"g": 56299, "p": [["Weizen", "#f5ce9c"], ["Milchkaffee", "#b8a38b"], ["Haselnuss", "#916e4b"], ["Leder", "#654427"], ["Espresso", "#231509"]]},
 "kaffee": {"g": 40804, "p": [["Champagner", "#f0d4ad"], ["Milchkaffee", "#aa9381"], ["Rost", "#834724"], ["Schokolade", "#3d2316"], ["Ebenholz", "#190e08"]]},
 "kaffee-2": {"g": 60350, "p": [["Karamell", "#b37f55"], ["Umbra", "#725b48"], ["Teak", "#7e512d"], ["Mokka", "#4b311f"], ["Ebenholz", "#1f150f"]]},
+"kaffee-3": {"g": 54802, "p": [["Puder", "#e7d0bc"], ["Pfirsich", "#e9bd8e"], ["Stein", "#9b8a84"], ["Tabak", "#7b5538"], ["Schokolade", "#382818"]]},
 "kaffee-rezepte-2": {"g": 62755, "p": [["Weizen", "#f3c98f"], ["Aprikose", "#dca15c"], ["Milchkaffee", "#b49171"], ["Teak", "#8a5d34"], ["Leder", "#5e3f25"]]},
 "kinderzimmer": {"g": 74762, "p": [["Greige", "#c2ac9e"], ["Aprikose", "#dd9f61"], ["Milchkaffee", "#b79172"], ["Umbra", "#7e614c"], ["Kaffee", "#503c2c"]]},
 "kinderzimmer-2": {"g": 70759, "p": [["Stein", "#a49086"], ["Bernstein", "#c07e3a"], ["Teak", "#895a35"], ["Olivbraun", "#423c19"], ["Mahagoni", "#4c2c15"]]},
