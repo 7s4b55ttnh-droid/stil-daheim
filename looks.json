@@ -58,6 +58,8 @@
 "pflanzen-2": {"g": 83421, "p": [["Eisblau", "#d6d6db"], ["Beton", "#afacac"], ["Umbra", "#766554"], ["Walnuss", "#503521"], ["Flaschengrün", "#2a2f17"]]},
 "raumplaner": {"g": 74041, "p": [["Leinen", "#e1d3c4"], ["Kamel", "#cea67b"], ["Milchkaffee", "#b8a48e"], ["Haselnuss", "#956f4a"], ["Leder", "#604122"]]},
 "raumplaner-2": {"g": 53333, "p": [["Nebel", "#d5cbc5"], ["Milchkaffee", "#b39a84"], ["Haselnuss", "#956b48"], ["Walnuss", "#51351c"], ["Olivbraun", "#3a3b11"]]},
+"regal": {"g": 64755, "p": [["Bernstein", "#b8742f"], ["Asche", "#7c7174"], ["Tabak", "#82654f"], ["Walnuss", "#563720"], ["Torf", "#333027"]]},
+"regal-2": {"g": 56871, "p": [["Teak", "#8e5f33"], ["Umbra", "#7d634e"], ["Leder", "#643a1c"], ["Kaffee", "#423722"], ["Schokolade", "#3d1e0a"]]},
 "schlafzimmer": {"g": 67920, "p": [["Zimt", "#9c6439"], ["Kastanie", "#673a1e"], ["Abendblau", "#3e3a48"], ["Schokolade", "#402a1e"], ["Kohle", "#131113"]]},
 "schlafzimmer-2": {"g": 43815, "p": [["Kamel", "#cda16f"], ["Asche", "#726863"], ["Tabak", "#7e5b3a"], ["Walnuss", "#573922"], ["Torf", "#372f28"]]},
 "silvester": {"g": 64125, "p": [["Karamell", "#c28b52"], ["Zimt", "#9a6435"], ["Walnuss", "#5a3c26"], ["Schokolade", "#37261c"], ["Marine", "#1d2542"]]},

@@ -1,0 +1,202 @@
+<!--meta {"key": "regal", "title": "Bücherregal planen: Maße, Fachhöhe und Deko – Stil-Daheim", "desc": "Bücherregal planen: Taschenbücher brauchen 18 bis 20 cm Tiefe, gebundene Bücher 24 bis 28 cm. Der Regal-Planer rechnet Regalmeter und Fächer für dich.", "og": "assets/regal.jpg", "updated": "2026-12-14", "kurz": "Für Taschenbücher reichen 18 bis 20&nbsp;cm Regaltiefe, für gebundene Bücher sind 24 bis 28&nbsp;cm sinnvoll. Taschenbücher sind knapp 19&nbsp;cm hoch, viele Hardcover etwa 23&nbsp;cm, Bildbände oft 40&nbsp;cm und mehr. Bibliotheken planen rund 30 Bücher auf einen 90&nbsp;cm breiten Boden, dann bleibt ein Viertel frei. Hohe Regale gehören an die Wand geschraubt."} -->
+<!--HEAD-->
+<style>
+.hero.sub img{object-position:72% 50%}
+.rplan{display:grid;gap:22px;margin-top:28px}
+.rplan fieldset{border:0;margin:0;padding:0;min-width:0}
+.rplan legend,.rplan .lbl{font-weight:700;margin-bottom:10px;display:block}
+.rplan .opts{display:flex;flex-wrap:wrap;gap:8px}
+.rplan .opts label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--pan);cursor:pointer;font-weight:600}
+.rplan .opts input{accent-color:var(--brass-t);width:18px;height:18px;margin:0}
+.rplan .opts label:has(input:checked){border-color:var(--brass-t);box-shadow:inset 0 0 0 1px var(--brass-t)}
+.rplan .nums{display:flex;flex-wrap:wrap;gap:14px 22px}
+.rplan .num{display:inline-flex;align-items:center;gap:10px;font-weight:600}
+.rplan .num input{width:6.5em;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--pan);color:var(--ink);font:inherit;font-variant-numeric:tabular-nums}
+.rres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rres>div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+.rres b{display:block;font-size:1.45rem;font-stretch:85%;line-height:1.1;color:var(--brass-t);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.rres span{font-size:.93rem;color:var(--mut)}
+.rres .no{grid-column:1/-1}
+.rres .no b{font-size:1.05rem;color:var(--ink)}
+.rsk{grid-column:1/-1;display:flex;justify-content:center}
+.rsk svg{width:100%;max-width:420px;height:auto}
+.rtips{margin:0;padding-left:1.2em;color:var(--mut)}
+.rtips li{margin:4px 0}
+@media (max-width:640px){.rres{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!--MAIN-->
+<div class="hero sub">
+  {{HERO:regal|Hohes Bücherregal aus Eiche an der Wand eines Altbau-Wohnzimmers am Abend, mit stehenden und liegenden Büchern, Vase, Pflanze und einem angelehnten Bild, davor ein Leinensessel}}
+  <div class="wrap">
+    <h1>Bücherregal planen: Maße, Fachhöhe und Deko</h1>
+    <p>Ein gutes Bücherregal ist tief genug, dass nichts übersteht, hat Fächer in der passenden Höhe und lässt Platz für ein paar schöne Dinge. Der Regal-Planer rechnet aus, wie viel Regal deine Bücher brauchen.</p>
+    <div class="btns"><a class="btn" href="#planer">Zum Regal-Planer</a><a class="btn ghost" href="#dekorieren">Regal dekorieren</a></div>
+  </div>
+</div>
+
+<section class="band" id="planer"><div class="wrap narrow">
+  <h2>Der Regal-Planer.</h2>
+  <p class="lede">Sag, wie viele Bücher du hast und wie hoch und breit das Regal sein darf. Du bekommst Regalmeter, Fächer, Tiefe und eine Skizze.</p>
+  <div class="rplan">
+    <fieldset><legend>Welche Bücher stehen vor allem darin?</legend><div class="opts">
+      <label><input type="radio" name="rpa" value="tb"> Taschenbücher</label>
+      <label><input type="radio" name="rpa" value="mix" checked> Gemischt</label>
+      <label><input type="radio" name="rpa" value="hc"> Gebundene Bücher</label>
+      <label><input type="radio" name="rpa" value="bb"> Viele Bildbände</label>
+    </div></fieldset>
+    <div class="nums">
+      <label class="num">Bücher <input id="rp-n" type="text" inputmode="numeric" autocomplete="off" value="300" aria-label="Zahl der Bücher"></label>
+      <label class="num">Fachbreite <input id="rp-b" type="text" inputmode="decimal" autocomplete="off" value="80" aria-label="Breite eines Fachs in Zentimetern"> cm</label>
+      <label class="num">Regalhöhe höchstens <input id="rp-h" type="text" inputmode="decimal" autocomplete="off" value="200" aria-label="Höchste Regalhöhe in Zentimetern"> cm</label>
+    </div>
+    <fieldset><legend>Was trifft zu?</legend><div class="opts">
+      <label><input type="checkbox" id="rp-wachs"> Die Sammlung soll wachsen</label>
+      <label><input type="checkbox" id="rp-kind"> Kinder oder Haustiere im Haushalt</label>
+    </div></fieldset>
+    <div class="rres" aria-live="polite">
+      <div><b id="rp-m"></b><span>Regalmeter</span></div>
+      <div><b id="rp-f"></b><span id="rp-fs">Fachböden</span></div>
+      <div><b id="rp-t"></b><span>Regaltiefe</span></div>
+      <div><b id="rp-fh"></b><span>Fachhöhe (lichte Höhe)</span></div>
+      <div class="rsk" id="rp-sk" aria-hidden="true"></div>
+      <div class="no"><b>Worauf du achtest</b><ul class="rtips" id="rp-tips"></ul></div>
+    </div>
+  </div>
+  <p class="tip">So rechnet der Planer: Bibliotheken stellen rund 30 Bücher auf einen 90&nbsp;cm breiten Boden, ein Viertel bleibt frei. Das sind etwa 3&nbsp;cm Regal je Buch, mit Luft zum Greifen und für ein paar Deko-Stücke. Soll die Sammlung wachsen, verdoppelt er die Regalmeter. Bei der Fachhöhe legt er rund 3&nbsp;cm über die Buchhöhe, damit du die Bücher gut herausziehst; je Boden rechnet er 2&nbsp;cm Brettstärke. Das ist eine Orientierung, kein Test einzelner Regale. Wo das Regal im Zimmer stehen kann, probierst du im <a href="raumplaner.html">Raumplaner</a>.</p>
+</div></section>
+
+<section id="masse"><div class="wrap narrow">
+  <h2>Die wichtigsten Maße.</h2>
+  <p class="lede">Bücher sind kleiner, als man denkt. Mit diesen Zahlen findest du ein Regal, in dem nichts übersteht oder verloren wirkt.</p>
+  <div style="margin-top:28px"><table class="ltab">
+    <thead><tr><th>Was</th><th>Buchhöhe</th><th>Regaltiefe</th></tr></thead>
+    <tbody>
+      <tr><td><b>Taschenbücher</b></td><td>knapp 19&nbsp;cm</td><td>18 bis 20&nbsp;cm</td></tr>
+      <tr><td><b>Gebundene Bücher</b></td><td>meist um 23&nbsp;cm</td><td>24 bis 28&nbsp;cm</td></tr>
+      <tr><td><b>Bildbände und Atlanten</b></td><td>oft 40&nbsp;cm und mehr</td><td>um 30&nbsp;cm, große liegend</td></tr>
+      <tr><td><b>Gemischte Sammlung</b></td><td>verstellbare Böden</td><td>25&nbsp;cm wie in Bibliotheken</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:20px">Ist das Regal zu flach, stehen gebundene Bücher vorn über und kippen leichter. Ist es viel zu tief, rutschen Taschenbücher nach hinten und dahinter sammelt sich Kram. Verstellbare Böden sind die sichere Wahl, denn kaum eine Sammlung hat nur eine Buchgröße. Ganz große Bildbände legst du flach ins unterste Fach.</p>
+</div></section>
+
+{{FIG:regal-2|Ein Fach eines Eichenregals mit stehenden Büchern in Erdtönen, einem liegenden Stapel Bildbände mit Keramikvase darauf, einer Buchstütze aus Messing und einem gelben Zollstock an der Seitenwand|Liegende Stapel, eine Vase und ein wenig Luft: So wirkt ein volles Fach ruhig statt vollgestopft.}}
+
+<section class="band" id="sicher"><div class="wrap narrow">
+  <h2>Stabil und sicher.</h2>
+  <p class="lede">Ein volles Bücherregal ist schwer. Damit es steht und die Böden gerade bleiben, achtest du auf vier Dinge.</p>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>An die Wand schrauben</h3><p>Möbel können unerwartet kippen. Hohe, schmale Regale werden deshalb mit dem beiliegenden Kippschutz an der Wand befestigt. Dübel und Schrauben müssen zur Wand passen: Beton und Ziegel halten viel, in Gipskarton nimmst du Hohlraumdübel und schraubst möglichst in die Ständer.</p></li>
+    <li><h3>Schweres nach unten</h3><p>Bücher und andere schwere Dinge kommen in die unteren Fächer, leichte nach oben. So liegt der Schwerpunkt tief und du hebst nichts Schweres über Kopf.</p></li>
+    <li><h3>Böden nicht zu breit</h3><p>Dünne Platten biegen sich unter Büchern durch. Lieber mehrere schmalere Fächer als ein langes Brett, und bei Wandregalen ausreichend Halter: Bei schweren Büchern mindestens drei Befestigungspunkte je Regal.</p></li>
+    <li><h3>Tragkraft beachten</h3><p>Steht beim Regal eine Tragkraft je Boden, halte sie ein. Solide Wandboards mit Metallhaltern tragen oft 10 bis 20&nbsp;kg je Boden, leichte schwebende Regale eher 5 bis 10&nbsp;kg. Für eine Reihe Bücher ist das schnell erreicht.</p></li>
+  </ol>
+  <p style="margin-top:20px">Vor dem Bohren mit einem Ortungsgerät nach Leitungen suchen. Wohnst du zur Miete: Dübel für Regale gehören zum normalen Wohnen, mehr dazu unter <a href="mieten.html">Wohnen zur Miete</a>.</p>
+</div></section>
+
+<section id="dekorieren"><div class="wrap narrow">
+  <h2>Regal dekorieren, ohne dass es voll wirkt.</h2>
+  <p class="lede">Ein schönes Regal ist nicht das vollste. Sechs Regeln reichen.</p>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>Stehend und liegend mischen</h3><p>Stell Bücher aufrecht und leg einige zu kleinen Stapeln. Auf einen Stapel passt eine Vase oder eine kleine Skulptur.</p></li>
+    <li><h3>In ungeraden Gruppen</h3><p>Fasse Deko zu kleinen Gruppen zusammen. Eine ungerade Zahl von Dingen wirkt meist harmonischer als eine gerade.</p></li>
+    <li><h3>Verschiedene Höhen</h3><p>Kombiniere hohe und niedrige Dinge, große und kleine Bücher. Das gibt Tiefe; alles auf einer Höhe wirkt flach.</p></li>
+    <li><h3>Wenige Farben, wenige Materialien</h3><p>Ein oder zwei Hauptfarben und neutrale Töne reichen. Zu viele Materialien wie Keramik, Glas, Leder und Holz zugleich machen das Regal unruhig.</p></li>
+    <li><h3>Nach Farbe oder Größe sortieren</h3><p>Nach Farben sortierte Bücher wirken aufgeräumt und fröhlich, nach Größe sortierte ruhig. Wer Bücher schnell finden will, sortiert lieber nach Thema.</p></li>
+    <li><h3>Luft lassen</h3><p>Deko braucht Raum. Lass zwischen den Gruppen Platz und stell nicht jede Lücke voll. Ein Viertel frei pro Boden ist ein guter Anhalt.</p></li>
+  </ol>
+  <div class="fact" style="margin-top:24px"><p><b>Tipp für die Wand:</b> Die Wandfarbe spielt mit. Vor einer weißen Wand darf das Regal bunter sein, vor einer dunklen Wand wirken helle Bücher und Keramik besonders gut. Ideen für Farben findest du bei den <a href="wandfarben.html">Wandfarben</a>.</p></div>
+</div></section>
+
+<section class="band" id="fehler"><div class="wrap narrow">
+  <h2>Häufige Fehler.</h2>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Nur Bücher</dt><dd>Reihe an Reihe wirkt schnell wie ein Lager. Eine Pflanze, ein Bild oder ein Erinnerungsstück machen das Regal persönlich.</dd>
+    <dt>Falsche Größe</dt><dd>Kleine Deko wirkt in einem großen Regal verloren, ein riesiges Stück erdrückt ein kleines. Kleinteile lieber gruppieren.</dd>
+    <dt>Zu viel</dt><dd>Jedes Fach voll heißt: Nichts fällt mehr auf. Lieber etwas weglassen.</dd>
+    <dt>Nicht befestigt</dt><dd>Ein hohes Regal ohne Wandbefestigung kann kippen, gerade wenn Kinder daran ziehen oder klettern.</dd>
+  </dl>
+</div></section>
+
+<section id="einkauf"><div class="wrap">
+  <div class="sec-h"><h2>Rund ums Regal.</h2><p class="lede">Für Aufbau, Ordnung und Deko. Die Links führen zu einer Suche bei Amazon oder OTTO<span class="tag">Anzeige</span></p></div>
+  <div class="shop">
+    <h3>Aufbau und Sicherheit</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Kippschutz Möbel Wandbefestigung}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Kippschutz</b><span>Hält hohe Regale an der Wand</span><span class="chk">Achte auf: Dübel passend zu deiner Wand</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Ortungsgerät Wand Leitungen}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Ortungsgerät</b><span>Findet Leitungen vor dem Bohren</span><span class="chk">Achte auf: Erkennt Strom, Metall und Holz</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Wasserwaage 60 cm}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Wasserwaage</b><span>Damit die Böden gerade hängen</span><span class="chk">Achte auf: Länge passend zur Fachbreite</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Regale</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Bücherregal Holz verstellbare Böden}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Bücherregal</b><span>Mit verstellbaren Böden für jede Buchgröße</span><span class="chk">Achte auf: Tiefe und Tragkraft je Boden</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Wandregal Bücher Metallhalter}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Wandboard</b><span>Für ein paar Lieblingsbücher über Sofa oder Bett</span><span class="chk">Achte auf: Angegebene Tragkraft und Halterzahl</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Ordnung und Deko</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Buchstützen Metall}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Buchstützen</b><span>Halten halbvolle Reihen aufrecht</span><span class="chk">Achte auf: Rutschfeste Unterseite</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Keramik Vase klein matt}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Kleine Vase</b><span>Für den Bücherstapel, mit Trockenzweig</span><span class="chk">Achte auf: Höhe passend zum Fach</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Aufbewahrungsbox Regal Stoff}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Regalboxen</b><span>Verstecken Kleinkram im unteren Fach</span><span class="chk">Achte auf: Maße passend zur Fachtiefe</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:LED Schranklicht Akku Bewegungsmelder warmweiß}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Regalleuchte</b><span>Warmes Licht ohne Kabel im Fach</span><span class="chk">Achte auf: Warmweiß um 2.700 Kelvin</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="fragen"><div class="wrap narrow">
+  <h2>Häufige Fragen.</h2>
+  <div class="faq" style="margin-top:28px">
+    <details><summary>Wie tief sollte ein Bücherregal sein?</summary><div><p>Für Taschenbücher reichen 18 bis 20&nbsp;cm, für gebundene Bücher sind 24 bis 28&nbsp;cm sinnvoll. Bibliotheken planen mit 25&nbsp;cm tiefen Böden. Große Bildbände brauchen etwa 30&nbsp;cm oder liegen flach.</p></div></details>
+    <details><summary>Wie hoch muss ein Regalfach für Bücher sein?</summary><div><p>Taschenbücher sind knapp 19&nbsp;cm hoch, viele Hardcover um 23&nbsp;cm, Bildbände oft 40&nbsp;cm und mehr. Plane ein paar Zentimeter Luft darüber ein, damit du die Bücher gut herausziehst. Verstellbare Böden passen sich an.</p></div></details>
+    <details><summary>Wie viele Bücher passen auf einen Meter Regal?</summary><div><p>Bibliotheken rechnen mit rund 30 Büchern auf einem 90&nbsp;cm bis 1&nbsp;m breiten Boden, wenn ein Viertel frei bleibt. Dicht gestellte Taschenbücher passen mehr, dicke Bildbände weniger.</p></div></details>
+    <details><summary>Muss ein Bücherregal an der Wand befestigt werden?</summary><div><p>Hohe Regale solltest du immer befestigen, denn Möbel können kippen. Den Kippschutz liefern die meisten Hersteller mit; Dübel und Schrauben wählst du passend zu deiner Wand.</p></div></details>
+    <details><summary>Wie dekoriere ich ein Bücherregal schön?</summary><div><p>Bücher stehend und liegend mischen, Deko in kleinen ungeraden Gruppen, verschiedene Höhen, wenige Farben und genug freier Platz zwischen den Gruppen.</p></div></details>
+  </div>
+</div></section>
+
+<section id="quellen"><div class="wrap narrow">
+  <h2>Quellen.</h2>
+  <div class="src"><ol>
+    <li>kita.de: Bücherregal schmal und hoch, Tiefe und Wandbefestigung (24.01.2026) <a href="https://www.kita.de/ratgeber/haushalt/moebel/buecherregal-schmal-hoch/" target="_blank" rel="noopener">kita.de</a></li>
+    <li>kita.de: Bücher-Hängeregal, Tragkraft und Befestigungspunkte (19.01.2026) <a href="https://www.kita.de/ratgeber/haushalt/moebel/buecher-haengeregal/" target="_blank" rel="noopener">kita.de</a></li>
+    <li>MYCS: Dein Bibliotheksregal, Buchhöhen und Regalmeter (23.01.2023) <a href="https://de.mycs.com/blog/?p=24238" target="_blank" rel="noopener">mycs.com</a></li>
+    <li>Landesbibliothekszentrum RLP: Planungszahlen Schulbibliothek (01.2024) <a href="https://lbz.rlp.de/fileadmin/lbz/Labue/Beratung/Arbeitshilfe_Planungszahlen_Stand2024-01-23final.pdf" target="_blank" rel="noopener">lbz.rlp.de</a></li>
+    <li>Universität Trier: Standsicherheit von Regalen in Büros (01.04.2025) <a href="https://www.uni-trier.de/fileadmin/organisation/SSK/Sicherheit/B%C3%BCro__Bildschirmarbeit/2025_Regale_in_Bueros.pdf" target="_blank" rel="noopener">uni-trier.de</a></li>
+    <li>IKEA: Leitfaden für Wandverankerungen (07.2026) <a href="https://www.ikea.com/de/de/files/pdf/1a/98/1a987529/bf_leitfaden_wandverankerung_07-2026_online.pdf" target="_blank" rel="noopener">ikea.com</a></li>
+    <li>moebel.de: Stilvolle Regal-Deko, Tipps und Tricks (17.11.2026) <a href="https://www.moebel.de/magazin/dekoration/stilvolle-regal-deko-tipps-und-tricks-fuer-ein-harmonisches-arrangement" target="_blank" rel="noopener">moebel.de</a></li>
+    <li>weekend.at: Bücherregal dekorieren, die 6 häufigsten Fehler (03.02.2025) <a href="https://www.weekend.at/lifestyle/wohnen/buecherregal-dekorieren-haeufige-fehler" target="_blank" rel="noopener">weekend.at</a></li>
+    <li>Ex Libris: Bücherregal dekorieren, Inspiration und Tipps <a href="https://www.exlibris.ch/de/inspirations-welt/aktuell-im-gespraech/buchtrends/buecherregal-dekorieren/" target="_blank" rel="noopener">exlibris.ch</a></li>
+  </ol><p style="margin-top:14px">Geprüft am 14.12.2026.</p></div>
+</div></section>
+
+{{RELATED:wohnzimmer,arbeitsecke,raumplaner|plain}}
+
+<script>
+/* Regal-Planer: Regalmeter = Bücher × 3 cm (30 Bände je 90-cm-Boden, ein Viertel frei; ×2 wenn die Sammlung wächst),
+   Fachhöhe = Buchhöhe + 3 cm, Fächer übereinander = Regalhöhe / (Fachhöhe + 2 cm Brett), Spalten = Fachböden / Fächer übereinander. */
+(function(){var $=function(i){return document.getElementById(i)};
+ var A={tb:{h:22,t:'18–20 cm',tl:'Taschenbücher'},mix:{h:26,t:'um 25 cm',tl:'gemischt'},hc:{h:26,t:'24–28 cm',tl:'gebunden'},bb:{h:43,t:'um 30 cm',tl:'Bildbände'}};
+ function num(v){v=parseFloat(String(v).replace(',','.'));return isFinite(v)?v:NaN}
+ function draw(cols,rows,used){var W=400,H=Math.round(Math.min(280,Math.max(120,rows*38))),cw=Math.min(90,(W-20)/cols),x0=(W-cw*cols)/2,rh=(H-16)/rows,s='<svg viewBox="0 0 '+W+' '+H+'" role="img"><rect x="'+x0+'" y="4" width="'+(cw*cols)+'" height="'+(H-8)+'" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/>',k=0;
+  for(var c=0;c<cols;c++){if(c)s+='<line x1="'+(x0+c*cw)+'" y1="4" x2="'+(x0+c*cw)+'" y2="'+(H-4)+'" stroke="currentColor" stroke-width="2" opacity=".55"/>';
+   for(var r=0;r<rows;r++){var y=4+r*rh;if(r)s+='<line x1="'+(x0+c*cw)+'" y1="'+y+'" x2="'+(x0+(c+1)*cw)+'" y2="'+y+'" stroke="currentColor" stroke-width="2" opacity=".55"/>';
+    if(k<used){var n=Math.max(3,Math.floor(cw*0.75/7)),bw=(cw*0.75)/n;for(var i=0;i<n;i++){var bh=rh*(0.62+((i*7+r*3+c)%4)*0.07);s+='<rect x="'+(x0+c*cw+4+i*bw)+'" y="'+(y+rh-bh-1)+'" width="'+(bw-1.2)+'" height="'+bh+'" fill="var(--brass-t)" opacity="'+(0.45+((i+r)%3)*0.15)+'"/>'}}
+    k++}}
+  return s+'</svg>'}
+ function up(){var a=(document.querySelector('input[name=rpa]:checked')||{}).value||'mix',n=num($('rp-n').value),b=num($('rp-b').value),h=num($('rp-h').value),w=$('rp-wachs').checked,kid=$('rp-kind').checked,tips=[],o=A[a];
+  $('rp-t').textContent=o.t;$('rp-fh').textContent=(a==='mix'?'26–30 cm':'mind. '+o.h+' cm');
+  if(!(n>=1&&n<=20000)||!(b>=30&&b<=150)||!(h>=40&&h<=320)){$('rp-m').textContent='–';$('rp-f').textContent='–';$('rp-fs').textContent='Bücher 1 bis 20.000, Fachbreite 30 bis 150 cm, Höhe 40 bis 320 cm';$('rp-sk').innerHTML='';$('rp-tips').innerHTML='';return}
+  var m=n*0.03*(w?2:1),f=Math.ceil(m*100/b),per=Math.max(1,Math.floor(h/(o.h+2))),cols=Math.ceil(f/per);
+  $('rp-m').textContent=(Math.round(m*10)/10).toString().replace('.',',')+' m';
+  $('rp-f').textContent=String(f);$('rp-fs').textContent='Fachböden à '+Math.round(b)+' cm, also '+cols+(cols===1?' Spalte':' Spalten')+' mit je '+per+' Fächern, rund '+(cols*Math.round(b))+' cm breit';
+  $('rp-sk').innerHTML=cols<=12?draw(cols,per,f):'';
+  if(b>80)tips.push('Fächer über 80 cm Breite: Achte auf dicke oder verstärkte Böden, sonst biegen sie sich unter Büchern durch.');
+  if(a==='mix')tips.push('Gemischte Bücher: Nimm verstellbare Böden und plane ein bis zwei hohe Fächer für Bildbände ein.');
+  if(a==='bb')tips.push('Große Bildbände flach ins unterste Fach legen, das schont die Bücher und das Regal.');
+  if(h>=120||kid)tips.push(kid?'Mit Kindern oder Haustieren: Regal immer mit Kippschutz an die Wand schrauben, auch niedrige.':'Ein Regal dieser Höhe gehört mit Kippschutz an die Wand, Dübel passend zur Wand.');
+  tips.push('Schwere Bücher nach unten, Leichtes und Deko nach oben.');
+  if(cols>12)tips.push('Das sind sehr viele Fächer. Ein höheres Regal oder breitere Fächer sparen Wandfläche.');
+  $('rp-tips').innerHTML='';tips.forEach(function(x){var li=document.createElement('li');li.textContent=x;$('rp-tips').appendChild(li)});
+  var l=document.createElement('li');l.innerHTML='Schön einräumen: <a href="#dekorieren">sechs Regeln zum Dekorieren</a>';$('rp-tips').appendChild(l)}
+ document.querySelectorAll('.rplan input').forEach(function(x){x.addEventListener(x.type==='text'?'input':'change',up)});up()})();
+</script>
+<!--END-->
