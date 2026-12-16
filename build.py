@@ -93,6 +93,7 @@ GRID = [('index.html#stil-finder', 'Welcher Stil passt zu mir?', 'Der Stil-Finde
         ('flur.html', 'Flur und Eingang einrichten', 'Maße, Garderobe, Licht, Flur-Check', 'flur', 'flur'),
         ('ausmisten.html', 'Wohnung ausmisten', 'Vier Kisten, Ausmist-Planer, wohin damit', 'ausmisten', 'ausmisten'),
         ('winterdeko.html', 'Winterdeko nach Weihnachten', 'Was bleibt, was geht, Deko-Check', 'winterdeko', 'winterdeko'),
+        ('kleiderschrank.html', 'Kleiderschrank planen', 'Schrank-Planer, Maße, Aufteilung, Türen', 'kleiderschrank', 'kleiderschrank'),
         ('regal.html', 'Bücherregal planen', 'Regal-Planer, Maße, Fachhöhe, Deko', 'regal', 'regal'),
         ('sofa.html', 'Sofa kaufen', 'Sofa-Finder, Sitzhöhe, Bezug, Lieferung', 'sofa', 'sofa'),
         ('teppich.html', 'Teppich kaufen', 'Material-Finder, Größe, Fußbodenheizung', 'teppich', 'teppich'),
@@ -260,6 +261,7 @@ AWIN_SEITEN = {
     'arbeitsecke': [LW('Tischlampen', 'innenleuchten/tischlampen')],
     'mieten': [LW('Stehlampen', 'innenleuchten/stehlampen'), TP('Teppiche', 'teppiche')],
     'vorhaenge': [OTTO('Vorhänge', 'vorhänge')],
+    'kleiderschrank': [OTTO('Kleiderschränke', 'kleiderschrank'), OTTO('Schwebetürenschränke', 'schwebetürenschrank'), OTTO('Kommoden', 'kommode')],
     'regal': [OTTO('Bücherregale', 'bücherregal'), OTTO('Wandregale', 'wandregal'), INH('Wohnzimmer-Möbel', 'wohnen/wohnzimmer')],
     'sofa': [OTTO('Sofas', 'sofa'), OTTO('Ecksofas', 'ecksofa'), INH('Wohnzimmer-Möbel', 'wohnen/wohnzimmer')],
     'teppich': [TP('Teppiche', 'teppiche'), TP('Läufer', 'teppich-laeufer'), TP('Wohnzimmer-Teppiche', 'wohnzimmer-teppiche')],
@@ -423,7 +425,7 @@ def fig(name, alt, cap):
 
 # Themen für die Filter auf der Startseite ({{ALLE}}). Neue Seite: Schlüssel hier eintragen (auch mehrere Themen, mit Leerzeichen).
 KAT = {'wohnideen': 'stile', 'stile': 'stile', 'vintage': 'stile', 'modern': 'stile', 'skandinavisch': 'stile', 'japandi': 'stile', 'industrial': 'stile', 'boho': 'stile', 'landhaus': 'stile',
-       'kleine-raeume': 'raum', 'wohnzimmer': 'raum', 'esszimmer': 'raum', 'gaestezimmer': 'raum saison', 'vorhaenge': 'raum licht', 'schlafzimmer': 'raum', 'flur': 'raum', 'arbeitsecke': 'raum', 'kaffee': 'raum', 'kaffee-rezepte': 'raum', 'tee': 'raum', 'matcha': 'raum', 'mieten': 'raum', 'ausmisten': 'raum saison', 'kueche': 'raum werkzeug', 'bad': 'raum werkzeug', 'kinderzimmer': 'raum werkzeug', 'teppich': 'raum werkzeug', 'sofa': 'raum werkzeug', 'regal': 'raum werkzeug',
+       'kleine-raeume': 'raum', 'wohnzimmer': 'raum', 'esszimmer': 'raum', 'gaestezimmer': 'raum saison', 'vorhaenge': 'raum licht', 'schlafzimmer': 'raum', 'flur': 'raum', 'arbeitsecke': 'raum', 'kaffee': 'raum', 'kaffee-rezepte': 'raum', 'tee': 'raum', 'matcha': 'raum', 'mieten': 'raum', 'ausmisten': 'raum saison', 'kueche': 'raum werkzeug', 'bad': 'raum werkzeug', 'kinderzimmer': 'raum werkzeug', 'teppich': 'raum werkzeug', 'sofa': 'raum werkzeug', 'regal': 'raum werkzeug', 'kleiderschrank': 'raum werkzeug',
        'farben': 'licht', 'wandfarben': 'licht', 'licht': 'licht', 'gemuetlich': 'licht saison',
        'weihnachten': 'saison', 'tischdeko': 'saison', 'adventskranz': 'saison', 'weihnachtsbaum': 'saison', 'fensterdeko': 'saison licht', 'silvester': 'saison', 'geschenke': 'saison', 'black-friday': 'saison', 'pflanzen': 'saison raum', 'winterdeko': 'saison',
        'rechner': 'werkzeug', 'raumplaner': 'werkzeug raum', 'bilderwand': 'werkzeug raum', 'farbpalette': 'werkzeug stile', 'wandfarbe-testen': 'werkzeug licht', 'lexikon': 'stile licht'}
@@ -501,6 +503,7 @@ LOOK_TIPP = {
     'licht': 'Plane Licht in drei Ebenen: Grundlicht, Arbeitslicht und Akzentlicht für die Stimmung.',
     'modern': 'Wenige gute Stücke, geschlossener Stauraum und ein warmer Akzent auf ruhiger Basis.',
     'pflanzen': 'Im Winter gehören Zimmerpflanzen nah ans Fenster. Gegossen wird erst, wenn die Erde trocken ist.',
+    'kleiderschrank': 'Hemden hängen an einer Stange auf 100&nbsp;cm Höhe, Mäntel brauchen 165 bis 175&nbsp;cm. Der Schrank ist rund 60&nbsp;cm tief.',
     'regal': 'Taschenbücher brauchen 18 bis 20&nbsp;cm Regaltiefe, gebundene Bücher 24 bis 28&nbsp;cm. Hohe Regale gehören an die Wand.',
     'sofa': 'Die Sitzhöhe passt, wenn die Füße flach stehen: meist 40 bis 50&nbsp;cm. Je Sitzplatz rechnest du rund 60&nbsp;cm Breite.',
     'raumplaner': '70&nbsp;cm für Laufwege, 40 bis 50&nbsp;cm zwischen Sofa und Couchtisch.',
