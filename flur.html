@@ -28,7 +28,27 @@
 .fres span{font-size:.85rem;color:var(--mut)}
 .rechte{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
 .rechte li{background:var(--pan);border:1px solid var(--line);border-left:3px solid var(--brass-t);border-radius:10px;padding:14px 16px}
-@media (max-width:620px){.masse,.fres{grid-template-columns:1fr}}
+#fplan{overflow:visible}
+#fplan text,.skizze .mz{font:600 16px Archivo,system-ui,sans-serif;fill:var(--ink)}
+#fplan .wand{stroke:var(--ink);stroke-width:3;opacity:.8;stroke-linecap:round}
+#fplan .weg{fill:color-mix(in srgb,var(--grn) 14%,transparent)}
+#fplan .weg.eng{fill:color-mix(in srgb,#b4472c 20%,transparent)}
+#fplan .platz{fill:color-mix(in srgb,var(--brass) 26%,transparent)}
+#fplan .mob{fill:var(--pan);stroke:var(--ink);stroke-width:1.5}
+#fplan rect{transition:y .45s cubic-bezier(.2,.8,.2,1),height .45s cubic-bezier(.2,.8,.2,1)}
+.haken svg{max-width:460px;margin:0 auto}
+.haken .sz text{font:500 15px Archivo,system-ui,sans-serif;fill:var(--mut);text-anchor:end}
+.haken .sk{stroke-width:1.4;opacity:.9}
+.haken .zone{fill:var(--brass);opacity:.16}
+.haken .leiste{fill:var(--brass);stroke:none}
+.haken .stoff{stroke:none}.haken .a{fill:#2f5d4e}.haken .b{fill:#a9825a}.haken .c{fill:#c2703d}.haken .d{fill:#4d7c8a}
+.haken #hk-e,.haken #hk-k{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.hk-in{display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;margin-top:14px}
+.hk-in label{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:2px 12px;font-weight:600}
+.hk-in output{font-size:1.3rem;font-stretch:85%;font-weight:700;color:var(--brass-t);font-variant-numeric:tabular-nums}
+.hk-in input{grid-column:1/-1;width:100%;min-height:44px;margin:0;accent-color:var(--brass-t);cursor:pointer}
+@media (prefers-reduced-motion:reduce){#fplan rect,.haken #hk-e,.haken #hk-k{transition:none}}
+@media (max-width:620px){.hk-in{grid-template-columns:1fr}.masse,.fres{grid-template-columns:1fr}}
 </style>
 <script src="site.js" defer></script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Flur und Eingang einrichten", "name": "Flur und Eingang einrichten: Maße, Garderobe, Licht – Stil-Daheim", "description": "Flur einrichten mit den richtigen Maßen: 90 cm Durchgang, Garderobenhaken auf 170 bis 190 cm, schmale Schuhschränke, Läufer und Licht. Mit Flur-Check.", "inLanguage": "de-DE", "url": "https://stil-daheim.de/flur.html", "mainEntityOfPage": "https://stil-daheim.de/flur.html", "datePublished": "2026-11-10", "dateModified": "2026-11-14", "author": {"@type": "Organization", "name": "Stil-Daheim", "url": "https://stil-daheim.de/"}, "publisher": {"@type": "Organization", "name": "Stil-Daheim", "url": "https://stil-daheim.de/"}, "image": "https://stil-daheim.de/assets/og/flur.jpg", "abstract": "Im Flur sollten etwa 90 cm Durchgang frei bleiben, alles darüber kann Möbeltiefe werden. Garderobenhaken hängen für Erwachsene auf 170 bis 190 cm, für Kinder auf 100 bis 150 cm. Fürs Grundlicht reichen 100 bis 150 Lumen pro Quadratmeter in Warmweiß."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie breit muss der Durchgang im Flur sein?", "acceptedAnswer": {"@type": "Answer", "text": "Etwa 90 cm sollten frei bleiben. Was der Flur breiter ist, kannst du für Möbel nutzen."}}, {"@type": "Question", "name": "In welcher Höhe hängt man Garderobenhaken auf?", "acceptedAnswer": {"@type": "Answer", "text": "Für Erwachsene auf 170 bis 190 cm, für Kinder je nach Alter auf 100 bis 150 cm. Prüfe vorher, ob lange Mäntel genug Platz nach unten haben."}}, {"@type": "Question", "name": "Wie tief ist ein Schuhschrank für schmale Flure?", "acceptedAnswer": {"@type": "Answer", "text": "Schuhkipper gibt es ab etwa 16 bis 18 cm Tiefe. Die Schuhe stehen darin schräg. Befestige ihn immer an der Wand."}}, {"@type": "Question", "name": "Wie groß muss ein Spiegel sein, damit ich mich ganz sehe?", "acceptedAnswer": {"@type": "Answer", "text": "Ein flacher Spiegel muss etwa halb so hoch sein wie du, also rund 85 bis 95 cm bei 1,70 bis 1,90 m. Die Oberkante hängt dann etwa auf Höhe deines Scheitels."}}, {"@type": "Question", "name": "Wie hell sollte das Licht im Flur sein?", "acceptedAnswer": {"@type": "Answer", "text": "Fürs Grundlicht etwa 100 bis 150 Lumen pro Quadratmeter. Ein 6 m² großer Flur braucht also 600 bis 900 Lumen, verteilt auf mehrere Leuchten."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stil-Daheim", "item": "https://stil-daheim.de/"}, {"@type": "ListItem", "position": 2, "name": "Flur und Eingang einrichten", "item": "https://stil-daheim.de/flur.html"}]}]}</script>
 </head><body>
@@ -54,18 +74,32 @@
     <div><b>170–190&nbsp;cm</b><span>Höhe der Garderobenhaken für Erwachsene</span></div>
     <div><b>100–150&nbsp;cm</b><span>Höhe der Haken für Kinder, je nach Alter</span></div>
   </div>
-  <figure class="skizze">
-    <svg viewBox="0 0 640 250" role="img" aria-label="Skizze eines Flurs von oben: an einer Wand ein schmaler Schuhschrank mit 17 bis 35 Zentimetern Tiefe, daneben 90 Zentimeter freier Durchgang bis zur gegenüberliegenden Wand">
-      <path class="t" d="M30 40h580M30 210h580"/>
-      <rect class="f" x="60" y="40" width="230" height="36"/><rect class="t" x="60" y="40" width="230" height="36"/>
-      <rect class="t" x="330" y="40" width="160" height="22" rx="3"/>
-      <path class="m" d="M560 76v134M552 76h16M552 210h16"/>
-      <text x="548" y="150" text-anchor="end">90 cm frei</text>
-      <path class="m" d="M300 40v36M294 40h12M294 76h12"/>
-      <text x="175" y="104" text-anchor="middle" style="font-size:17px">Schuhschrank 17–35 cm</text>
-      <text x="410" y="88" text-anchor="middle" style="font-size:17px">Bank oder Konsole</text>
+  <figure class="skizze haken" id="haken">
+    <svg viewBox="0 0 420 400" aria-hidden="true">
+      <path class="t" d="M60 380h350"/>
+      <g class="m sk"><path d="M52 380V28"/><path d="M44 380h16M48 336h8M44 292h16M48 248h8M44 204h16M48 160h8M44 116h16M48 72h8M44 28h16" /></g>
+      <g class="sz"><text x="38" y="385">0</text><text x="38" y="297">50</text><text x="38" y="209">100</text><text x="38" y="121">150</text><text x="38" y="33">200</text></g>
+      <rect class="zone" x="72" y="45.6" width="190" height="35.2"/><rect class="zone" x="282" y="116" width="124" height="88"/>
+      <g class="bank"><path class="leiste" d="M276 300.8h130v9h-130z"/><path class="t" d="M286 310v69M396 310v69"/><path class="stoff a" d="M300 379v-13c5 2 9 1 12-2l7 8c4 1 6 3 6 7zM331 379v-13c5 2 9 1 12-2l7 8c4 1 6 3 6 7z"/></g>
+      <g id="hk-e">
+        <rect class="leiste" x="78" y="-6" width="178" height="12" rx="3"/>
+        <path class="stoff a" d="M112 8c-13 4-21 13-24 30l-9 78 15 3 6-34-3 100h50l-3-100 6 34 15-3-9-78c-3-17-11-26-24-30-6 6-14 6-20 0z"/>
+        <path class="stoff b" d="M196 8c-11 4-18 12-20 27l-6 62 13 2 4-27-2 52h42l-2-52 4 27 13-2-6-62c-2-15-9-23-20-27-6 5-14 5-20 0z"/>
+        <path class="m" d="M122 0v12M206 0v12M248 0v10"/>
+      </g>
+      <g id="hk-k">
+        <rect class="leiste" x="288" y="-5" width="112" height="10" rx="3"/>
+        <path class="stoff c" d="M310 7c-9 3-14 9-16 20l-5 34 11 2 3-16-1 34h32l-1-34 3 16 11-2-5-34c-2-11-7-17-16-20-5 4-11 4-16 0z"/>
+        <path class="stoff d" d="M362 10c-4 10-8 12-8 24v22c0 5 3 8 8 8h16c5 0 8-3 8-8V34c0-12-4-14-8-24-4-5-12-5-16 0z"/>
+        <path class="m" d="M318 0v10M370 0v9"/>
+      </g>
+      <text class="mz" x="341" y="338" text-anchor="middle">Sitz 45 cm</text><text class="mz" id="hk-et" x="262" y="0"></text><text class="mz" id="hk-kt" x="344" y="0" text-anchor="middle"></text>
     </svg>
-    <figcaption>Was über die 90&nbsp;cm hinausgeht, darf Möbeltiefe werden. In einem 110&nbsp;cm breiten Flur bleiben also etwa 20&nbsp;cm, genug für einen flachen Schuhkipper.</figcaption>
+    <div class="hk-in">
+      <label for="hk-er"><span>Haken für Erwachsene</span><output id="hk-eo" for="hk-er">180&nbsp;cm</output><input id="hk-er" type="range" min="170" max="190" step="5" value="180"></label>
+      <label for="hk-kr"><span>Haken für Kinder</span><output id="hk-ko" for="hk-kr">120&nbsp;cm</output><input id="hk-kr" type="range" min="100" max="150" step="5" value="120"></label>
+    </div>
+    <figcaption>Schieb die Leisten auf eure Höhe. Gemessen wird ab dem Boden, die hellen Felder zeigen den üblichen Bereich.</figcaption>
   </figure>
 </div></section>
 
@@ -77,6 +111,7 @@
       <label for="fb">Breite <input id="fb" type="text" inputmode="decimal" autocomplete="off" value="120" aria-label="Flurbreite in Zentimetern"> cm</label>
       <label for="fl">Länge <input id="fl" type="text" inputmode="decimal" autocomplete="off" value="400" aria-label="Flurlänge in Zentimetern"> cm</label>
     </div>
+    <figure class="skizze plan" style="margin:0"><svg id="fplan" role="img" aria-label="Dein Flur von oben, maßstäblich"></svg><figcaption>Was über die 90&nbsp;cm hinausgeht, darf Möbeltiefe werden. In einem 110&nbsp;cm breiten Flur bleiben also etwa 20&nbsp;cm, genug für einen flachen Schuhkipper.</figcaption></figure>
     <div class="fres" aria-live="polite"><div><b id="r1"></b><span>Möbeltiefe höchstens</span></div><div><b id="r2"></b><span>Läufer-Breite</span></div><div><b id="r3"></b><span>Lumen fürs Grundlicht</span></div></div>
     <p id="rtxt" style="margin:0;color:var(--mut)"></p>
   </div>
@@ -184,7 +219,32 @@
   else if(d<40)t='Schuhschrank, schmale Bank oder Garderobe bis '+f(d)+' cm Tiefe passen. Geschlossene Fronten halten den Flur ruhig.';
   else t='Du hast Platz für einen Garderobenschrank. Modelle mit Kleiderstange sind meist ab 55 cm tief.';
   $('rtxt').textContent=t+' Fläche etwa '+m2.toLocaleString('de-DE',{maximumFractionDigits:1})+' m².'}
- B.addEventListener('input',up);L.addEventListener('input',up);up()})();
+ /* Plan von oben im Maßstab: Möbelzone (Breite minus 90 cm) und freier Weg; lange Flure als Ausschnitt */
+ var S=$('fplan'),R=null;
+ function plan(){var b=num(B.value),l=num(L.value);if(!(b>=60&&b<=400)||!(l>=100&&l<=2000))return;
+  var w=Math.max(240,S.parentNode.clientWidth-34),rand=8,s=Math.min((w-rand*2)/l,230/b),cut=b*s<104;if(cut)s=104/b;
+  var lw=Math.min(w-rand*2,l*s),x0=(w-lw)/2,y0=28,h=b*s,d=Math.max(0,b-90);if(d<10)d=0;var weg=b-d,dz=d*s,H=y0+h+30;
+  S.setAttribute('viewBox','0 0 '+w+' '+H);S.style.height=H+'px';
+  if(!R){S.innerHTML='<rect class="platz"/><rect class="weg"/><g></g>';R=S.children}
+  function set(e,y,hh){e.setAttribute('x',x0);e.setAttribute('width',lw);e.setAttribute('y',y);e.setAttribute('height',Math.max(0,hh));e.style.y=y+'px';e.style.height=Math.max(0,hh)+'px'}
+  set(R[0],y0,dz);set(R[1],y0+dz,h-dz);R[1].setAttribute('class','weg'+(b<90?' eng':''));
+  var g='<path class="wand" d="M'+x0+' '+y0+'h'+lw+'M'+x0+' '+(y0+h)+'h'+lw+'"/>';
+  var mt=d>=55?55:d>=25?30:d>=17?17:0,ml=Math.min(d>=55?150:100,l*.4)*s;
+  if(mt)g+='<rect class="mob" x="'+(x0+14)+'" y="'+(y0+2)+'" width="'+ml+'" height="'+(mt*s-2)+'" rx="2"/><path d="M'+(x0+14+ml/2)+' '+(y0+2)+'v'+(mt*s-2)+'" style="stroke:var(--ink);stroke-width:1.2;opacity:.6"/>';
+  else for(var i=0;i<5;i++)g+='<circle cx="'+(x0+26+i*16)+'" cy="'+(y0+6)+'" r="3.4" style="fill:var(--brass)"/>';
+  var mx=x0+lw-22,m=function(a,z){return '<path class="m" d="M'+mx+' '+a+'V'+z+'M'+(mx-7)+' '+a+'h14M'+(mx-7)+' '+z+'h14"/>'};
+  g+=m(y0+dz+3,y0+h-3)+'<text x="'+(mx-14)+'" y="'+(y0+dz+(h-dz)/2+5)+'" text-anchor="end">'+(b<90?'nur '+f(weg):f(weg))+' cm frei</text>';
+  if(d)g+='<text x="'+(x0+lw)+'" y="'+(y0-10)+'" text-anchor="end">Möbel bis '+f(d)+' cm tief</text>';
+  else g+='<text x="'+(x0+lw)+'" y="'+(y0-10)+'" text-anchor="end">nur Haken</text>';
+  g+='<text x="'+(w/2)+'" y="'+(H-8)+'" text-anchor="middle" style="fill:var(--mut);font-weight:500">'+(cut?'Ausschnitt, ':'')+f(l)+' cm lang, '+f(b)+' cm breit</text>';
+  R[2].innerHTML=g;S.setAttribute('aria-label','Dein Flur von oben, '+f(b)+' cm breit: '+(d?'Möbel bis '+f(d)+' cm tief, ':'nur Haken an der Wand, ')+f(weg)+' cm frei')}
+ function neu(){up();plan()}
+ B.addEventListener('input',neu);L.addEventListener('input',neu);addEventListener('resize',plan);neu()})();
+/* Haken-Höhen: 1 cm = 1,76 Einheiten, Boden bei y = 380 */
+(function(){var $=function(i){return document.getElementById(i)},Y=function(c){return 380-c*1.76};
+ function z(r,g,o,t,dy){var c=+$(r).value,y=Y(c);$(g).style.transform='translateY('+y+'px)';$(o).textContent=c+'\u00a0cm';$(r).setAttribute('aria-valuetext',c+' Zentimeter über dem Boden');if(t){$(t).textContent=c+' cm';$(t).setAttribute('y',y+dy)}}
+ function u(){z('hk-er','hk-e','hk-eo','hk-et',5);z('hk-kr','hk-k','hk-ko','hk-kt',-13)}
+ $('hk-er').addEventListener('input',u);$('hk-kr').addEventListener('input',u);u()})();
 /* Checkliste, gespeichert nur im Browser */
 document.addEventListener('DOMContentLoaded',()=>{const L=[['Ausgemistet','Nur Jacken und Schuhe der Saison bleiben.'],['Durchgang gemessen','Etwa 90 cm bleiben frei.'],['Haken angebracht','170 bis 190 cm, für Kinder tiefer.'],['Schuhe verstaut','Schuhkipper an der Wand befestigt.'],['Sitzplatz da','Bank oder Hocker zum Schuhe anziehen.'],['Ablage für Schlüssel','Schale auf Konsole oder Wandbrett.'],['Spiegel hängt','Groß, gegenüber oder schräg zum Licht.'],['Zweites Licht','Wandleuchte oder Tischleuchte, warmweiß.'],['Läufer rutschfest','Mit Antirutschmatte oder rutschfester Rückseite.']];
 sdChecklist('ck',L,'sdfl',{verb:'erledigt',done:'Dein Flur ist fertig. Willkommen daheim!'})});

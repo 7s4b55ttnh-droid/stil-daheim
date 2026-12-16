@@ -743,3 +743,14 @@ main table.ltab td[data-l]::before{content:attr(data-l);font-size:.8rem;font-wei
 
 /* Maß-Kacheln passend (Design-Agent 09.12.2026, site.js): Werte bleiben einzeilig, site.js verkleinert ein Raster bei Bedarf gleichmäßig. */
 .masse>div>b{white-space:nowrap;overflow:hidden}
+
+/* Grundform der Maß-Kacheln (Design-Agent 16.12.2026): gilt für jede Seite ohne eigenes .masse-CSS; ohne Gewicht (:where), Seiten-CSS gewinnt immer */
+:where(.masse){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px}
+:where(.masse)>:where(div){background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+:where(.masse>div)>:where(b){display:block;font-size:1.9rem;font-stretch:80%;line-height:1;color:var(--brass-t);font-variant-numeric:tabular-nums;margin-bottom:6px}
+:where(.masse>div)>:where(span){font-size:.92rem;color:var(--mut)}
+@media (max-width:640px){:where(.masse){grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Luft vor Hinweis-Absätzen und vor den Quellen */
+:where(main .wrap)>.tip{margin-top:22px}
+#quellen h2+.src,#quellen h2+details{margin-top:22px}
+#quellen .sq-chk{margin-top:12px}
