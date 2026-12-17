@@ -1,4 +1,4 @@
-<!--meta {"key":"silvester","title":"Silvester-Tischdeko: Tisch decken und Raclette planen – Stil-Daheim","desc":"Silvester-Tischdeko in Schwarz-Gold, Nachtblau oder Champagner: Raclette-Planer mit 200 g Käse pro Gast, Tischlänge, Sekt und sichere Ideen statt Bleigießen.","og":"assets/silvester.jpg","updated":"2026-11-17","kurz":"Für Raclette rechnest du etwa 200&nbsp;g Käse und 200&nbsp;g Kartoffeln pro Person, dazu 100 bis 200&nbsp;g Fleisch oder Fisch. Eine 0,75-Liter-Flasche Sekt füllt etwa sieben Gläser mit 0,1&nbsp;Liter. Bleigießen-Sets mit Blei dürfen seit 2018 nicht mehr verkauft werden; Wachs ist die einfache Alternative, und Wunderkerzen gehören nicht in geschlossene Räume."} -->
+<!--meta {"key":"silvester","title":"Silvester-Tischdeko: Tisch decken und Raclette planen – Stil-Daheim","desc":"Silvester-Tischdeko in Schwarz-Gold, Nachtblau oder Champagner: Raclette-Planer für Käse, Tischlänge und Sekt, dazu ein Zeitplan für den 31. Dezember.","og":"assets/silvester.jpg","updated":"2026-12-17","kurz":"Für Raclette rechnest du etwa 200&nbsp;g Käse und 200&nbsp;g Kartoffeln pro Person, dazu 100 bis 200&nbsp;g Fleisch oder Fisch. Eine 0,75-Liter-Flasche Sekt füllt etwa sieben Gläser mit 0,1&nbsp;Liter. Bleigießen-Sets mit Blei dürfen seit 2018 nicht mehr verkauft werden; Wachs ist die einfache Alternative, und Wunderkerzen gehören nicht in geschlossene Räume."} -->
 <!--HEAD-->
 <style>
 .hero.sub img{object-position:68% 50%}
@@ -33,7 +33,12 @@
 .welten p{margin:0;color:var(--mut);font-size:.95rem}
 .rechte{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
 .rechte li{background:var(--pan);border:1px solid var(--line);border-left:3px solid var(--brass-t);border-radius:10px;padding:14px 16px}
-@media (max-width:620px){.masse,.welten{grid-template-columns:1fr}}
+.uhr{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:10px}
+.uhr li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 16px;background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.uhr b{font-size:1.2rem;font-stretch:80%;line-height:1.3;color:var(--brass-t);font-variant-numeric:tabular-nums}
+.uhr h3{margin:0 0 4px}
+.uhr p{margin:0;color:var(--mut);font-size:.95rem}
+@media (max-width:620px){.masse,.welten{grid-template-columns:1fr}.uhr li{grid-template-columns:1fr}}
 </style>
 <!--MAIN-->
 <div class="hero sub">
@@ -107,6 +112,30 @@
   </div>
 </div></section>
 
+<section id="zeitplan"><div class="wrap narrow">
+  <h2>Der Zeitplan für den 31. Dezember.</h2>
+  <p class="lede">Silvester 2026 ist ein Donnerstag. Wann wollt ihr essen? Der Plan rechnet die Uhrzeiten für dich aus.</p>
+  <div class="gcheck">
+    <fieldset><legend>Wir essen um</legend><div class="opts">
+      <label><input type="radio" name="ze" value="18"> 18&nbsp;Uhr</label>
+      <label><input type="radio" name="ze" value="19" checked> 19&nbsp;Uhr</label>
+      <label><input type="radio" name="ze" value="20"> 20&nbsp;Uhr</label>
+    </div></fieldset>
+  </div>
+  <ol class="uhr" id="uhr" aria-live="polite">
+    <li><b>30.12.</b><div><h3>Einkaufen und vorbereiten</h3><p>Käse in Scheiben schneiden und abgedeckt kalt stellen, Dips anrühren. Beides geht gut am Vortag.</p></div></li>
+    <li><b>Bis mittags</b><div><h3>Letzte Besorgungen</h3><p>Viele Läden schließen früher. In Bremen, Hessen und Thüringen ist an Silvester um 14&nbsp;Uhr Schluss. Schau vorher auf die Zeiten deines Marktes.</p></div></li>
+    <li><b data-m="-120">17:00</b><div><h3>Tisch decken</h3><p>Läufer, Teller, Kerzen. Das Gerät kommt in die Mitte, das Kabel aus dem Laufweg. Sekt kalt stellen.</p></div></li>
+    <li><b data-m="-60">18:00</b><div><h3>Kartoffeln aufsetzen</h3><p>Mit Schale rund 30&nbsp;Minuten knapp weich kochen. Währenddessen Gemüse schneiden und in Schälchen füllen.</p></div></li>
+    <li><b data-m="-20">18:40</b><div><h3>Fleisch und Fisch schneiden</h3><p>Erst kurz vorher aus dem Kühlschrank holen, mit eigenem Brett und Messer.</p></div></li>
+    <li><b data-m="0">19:00</b><div><h3>Essen</h3><p>Raclette dauert. Plane zwei bis drei Stunden ein, dann bleibt vor Mitternacht noch Luft.</p></div></li>
+    <li><b>23:30</b><div><h3>Mitternacht vorbereiten</h3><p>Gerät aus, Kerzen im Blick, Gläser aufs Tablett, Fenster und Balkontür zu.</p></div></li>
+  </ol>
+  <p class="tip"><b>Und am nächsten Morgen?</b> Eine mit Nelken gespickte Orange oder Zitrone soll den Käseduft über Nacht vertreiben, rät Raclette Suisse. Die Pfännchen weichst du in kaltem Wasser ein, eine Steinplatte aber nicht. Käsereste halten sich in Folie etwa acht Tage. Was danach mit der Deko passiert, steht unter <a href="winterdeko.html">Winterdeko nach Weihnachten</a>.</p>
+</div></section>
+
+{{FIG:silvester-3|Mitternachts-Ecke auf einem Holzsideboard: Messingtablett mit sechs Sektschalen, Sekt im Eiskübel, Wasserschale, Löffel und Kerze zum Wachsgießen, dahinter ein geschlossenes Fenster am Abend|Gläser, Sekt und Wachs stehen abseits vom Esstisch bereit, so räumst du um Mitternacht nichts um.}}
+
 <section id="sicher"><div class="wrap narrow">
   <h2>Sicher bis Mitternacht.</h2>
   <ul class="rechte">
@@ -144,6 +173,8 @@
   <h2>Häufige Fragen.</h2>
   <div class="faq" style="margin-top:28px">
     <details><summary>Wie viel Raclette-Käse pro Person?</summary><div><p>Etwa 200&nbsp;g. Gibt es viele Beilagen, reichen 150&nbsp;g, bei wenigen Beilagen eher 250&nbsp;g.</p></div></details>
+    <details><summary>Was kann ich für Raclette am Vortag vorbereiten?</summary><div><p>Käse schneiden und abgedeckt kalt stellen, Dips anrühren. Die Kartoffeln kannst du einige Stunden vorher kochen, Fleisch und Fisch schneidest du erst kurz vor dem Essen.</p></div></details>
+    <details><summary>Wann wird 2026 Feuerwerk verkauft?</summary><div><p>Raketen, Batterien und Böller (Kategorie F2) gibt es vom 29. bis 31.&nbsp;Dezember 2026, nur für Erwachsene. Zünden darfst du sie am 31.&nbsp;Dezember und 1.&nbsp;Januar. Viele Städte haben eigene Verbotszonen, frag deshalb vorher bei deiner Gemeinde nach.</p></div></details>
     <details><summary>Wie viele Flaschen Sekt brauche ich für Mitternacht?</summary><div><p>Eine 0,75-Liter-Flasche füllt etwa sieben Gläser mit 0,1&nbsp;Liter. Für zwölf Gäste und je ein Glas brauchst du also zwei Flaschen.</p></div></details>
     <details><summary>Ist Bleigießen verboten?</summary><div><p>Sets mit Blei dürfen seit 2018 nicht mehr verkauft werden. Wachsgießen funktioniert genauso und ist ungiftig.</p></div></details>
     <details><summary>Darf ich Wunderkerzen in der Wohnung anzünden?</summary><div><p>Besser nicht. Feuerwehrverbände raten, Wunderkerzen nicht in geschlossenen Räumen abzubrennen, und kleine Kinder sollten keine bekommen.</p></div></details>
@@ -158,7 +189,13 @@
     <li>Stiftung Warentest: Bleigießen – besser bleifrei ins neue Jahr (01.12.2021) <a href="https://www.test.de/Bleigiessen-Besser-bleifrei-ins-Neue-Jahr-4484000-0/" target="_blank" rel="noopener">test.de</a></li>
     <li>Landesfeuerwehrverband Bayern: Ohne Ärger ins neue Jahr (Merkblatt) <a href="https://ff-obertraubling.feuerwehren.bayern/media/filer_public/c1/c9/c1c9e656-5b98-4aa2-be29-d0a40184e26a/ohne-aerger-ins-neue-jahr.pdf" target="_blank" rel="noopener">feuerwehren.bayern</a></li>
     <li>g-wie-gastro: Richten der Festtafel (aktualisiert 19.10.2023) <a href="https://g-wie-gastro.de/abteilungen/bankett/richten-der-festtafel" target="_blank" rel="noopener">g-wie-gastro.de</a></li>
-  </ol><p style="margin-top:14px">Geprüft am 14.11.2026.</p></div>
+    <li>Raclette Suisse: Nützliche Tipps (Kartoffeln, Geruch, Reinigung, Reste) <a href="https://www.raclette-suisse.ch/fileadmin/dateiablage/07_PDF/raclette_suisse_nuetzliche_tipps_d.pdf" target="_blank" rel="noopener">raclette-suisse.ch</a></li>
+    <li>Lecker: Raclette, Zutaten, Ideen und Rezepte <a href="https://www.lecker.de/raclette-zutaten-ideen-und-rezepte-51603.html" target="_blank" rel="noopener">lecker.de</a></li>
+    <li>Utopia: Raclette wie ein Profi, 7 Fehler (31.12.2024) <a href="https://utopia.de/ratgeber/raclette-wie-ein-profi-vermeide-diese-7-fehler_764773/" target="_blank" rel="noopener">utopia.de</a></li>
+    <li>Schnelle Online: Silvester 2026, Wochentag und Ladenschluss <a href="https://www.schnelle-online.info/Feiertage/Silvester.html" target="_blank" rel="noopener">schnelle-online.info</a></li>
+    <li>IHK München: Verkauf von Feuerwerkskörpern <a href="https://www.ihk-muenchen.de/ratgeber/recht/gewerberecht/verkauf-feuerwerkskoerper/" target="_blank" rel="noopener">ihk-muenchen.de</a></li>
+    <li>Drohnen.de: Feuerwerk-Prospekte 2026, Verkaufstage und Regeln (16.12.2026) <a href="https://www.drohnen.de/109432/feuerwerk-prospekte-2026/" target="_blank" rel="noopener">drohnen.de</a></li>
+  </ol><p style="margin-top:14px">Quellen 1 bis 4 geprüft am 14.11.2026, 5 bis 10 am 17.12.2026.</p></div>
 </div></section>
 
 <section class="sis"><div class="wrap narrow"><a class="sis-a" href="https://strom-daheim.de/weihnachten-strom.html"><span class="sis-k">Von unserer Schwesterseite Strom-Daheim</span><b>Raclette, Ofen, Lichterkette: Was die Feiertage an Strom kosten →</b><span>Mit Rechner für die Festtage.</span></a></div></section>
@@ -184,6 +221,9 @@
  $('pm').addEventListener('click',function(){n.value=Math.max(2,(+n.value||2)-1);up()});
  $('pp').addEventListener('click',function(){n.value=Math.min(24,(+n.value||2)+1);up()});
  n.addEventListener('input',up);document.querySelectorAll('input[name="pb"]').forEach(function(i){i.addEventListener('change',up)});up()})();
+/* Zeitplan: Uhrzeiten relativ zum Essensbeginn */
+(function(){function z(){var e=document.querySelector('input[name="ze"]:checked'),h=e?+e.value:19;document.querySelectorAll('#uhr b[data-m]').forEach(function(b){var m=h*60+ +b.dataset.m;b.textContent=Math.floor(m/60)+':'+('0'+m%60).slice(-2)})}
+ document.querySelectorAll('input[name="ze"]').forEach(function(i){i.addEventListener('change',z)});z()})();
 /* Checkliste, gespeichert nur im Browser */
 document.addEventListener('DOMContentLoaded',()=>{const L=[['Gäste gezählt','Pro Platz 70 cm einplanen.'],['Raclette getestet','Alle Pfännchen da, Kabel reicht bis zur Steckdose.'],['Käse und Beilagen eingekauft','Etwa 200 g Käse pro Person.'],['Sekt kalt gestellt','Eine Flasche reicht für etwa sieben Gläser.'],['Kerzen in festen Haltern','Weg von Servietten und Girlanden.'],['Wachs statt Blei bereit','Mit Löffel, Kerze und Schüssel kaltem Wasser.'],['Fenster und Balkontür zu','Vor Mitternacht schließen.']];
 sdChecklist('ck',L,'sdsv',{verb:'erledigt',done:'Alles bereit. Guten Rutsch!'})});

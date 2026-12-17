@@ -67,6 +67,7 @@
 "schlafzimmer-2": {"g": 43815, "p": [["Kamel", "#cda16f"], ["Asche", "#726863"], ["Tabak", "#7e5b3a"], ["Walnuss", "#573922"], ["Torf", "#372f28"]]},
 "silvester": {"g": 64125, "p": [["Karamell", "#c28b52"], ["Zimt", "#9a6435"], ["Walnuss", "#5a3c26"], ["Schokolade", "#37261c"], ["Marine", "#1d2542"]]},
 "silvester-2": {"g": 79671, "p": [["Honig", "#e29b4a"], ["Karamell", "#b4743a"], ["Teak", "#8c5b35"], ["Nussbaum", "#67452f"], ["Schokolade", "#3d2416"]]},
+"silvester-3": {"g": 67264, "p": [["Pfirsich", "#efc186"], ["Haselnuss", "#98704e"], ["Walnuss", "#4d351e"], ["Marine", "#192a4e"], ["Ebenholz", "#1a1312"]]},
 "skandi": {"g": 95557, "p": [["Hafer", "#d3c4b4"], ["Milchkaffee", "#9e8168"], ["Tabak", "#7f6147"], ["Leder", "#6b4425"], ["Espresso", "#2a1405"]]},
 "skandinavisch-2": {"g": 75306, "p": [["Schnee", "#f5f7fa"], ["Eisblau", "#d2d5da"], ["Beton", "#aaa7a4"], ["Taupe", "#857c71"], ["Kaffee", "#463c31"]]},
 "sofa": {"g": 59823, "p": [["Aprikose", "#d9a365"], ["Karamell", "#a97646"], ["Tabak", "#7b5638"], ["Umbra", "#6a544c"], ["Schokolade", "#3a281b"]]},
