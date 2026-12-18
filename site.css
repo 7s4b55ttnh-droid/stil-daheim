@@ -349,6 +349,8 @@ details.src[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
 .fc a[aria-current]{color:var(--ink);font-weight:600}
 .fc a[aria-current]::before{content:"";display:inline-block;width:6px;height:6px;margin:0 7px 2px 0;border-radius:50%;background:var(--brass)}
 .fc-c{margin:30px 0 0;font-size:.85rem}
+/* Spalten mit mehr als 14 Links (build.py fcols) laufen am PC zweispaltig, sonst rutscht das Impressum auf wohnideen.html hinter die Kopfzeile */
+@media(min-width:1100px){.ft-links.fc{grid-template-columns:repeat(7,minmax(0,1fr))}.fc>.fc-2{grid-column:span 2;align-items:stretch}.fc-2>.fc-l{columns:2;column-gap:28px}.fc-2 a{break-inside:avoid}}
 @media(max-width:520px){.ft-links.fc{grid-template-columns:1fr 1fr;gap:28px 18px}}
 .preview{display:inline-block;margin-top:14px;padding:4px 10px;border-radius:4px;background:var(--band);color:var(--ink);font-weight:600;font-size:.85rem}
 
