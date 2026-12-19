@@ -31,6 +31,7 @@
 "gemuetlich-2": {"g": 74866, "p": [["Karamell", "#c48e55"], ["Teak", "#926237"], ["Umbra", "#634c46"], ["Leder", "#654024"], ["Ebenholz", "#1e0e06"]]},
 "geschenke": {"g": 80955, "p": [["Kupfer", "#b57232"], ["Tabak", "#825c43"], ["Cognac", "#7d4a21"], ["Graphit", "#453e44"], ["Schokolade", "#442815"]]},
 "geschenke-2": {"g": 73865, "p": [["Aprikose", "#f5be78"], ["Bernstein", "#db964f"], ["Taupe", "#947766"], ["Nussbaum", "#75523b"], ["Espresso", "#26170d"]]},
+"geschenke-3": {"g": 76481, "p": [["Milchkaffee", "#b2947c"], ["Karamell", "#b47744"], ["Umbra", "#7f6657"], ["Mokka", "#4a311e"], ["Ebenholz", "#221d12"]]},
 "industrial": {"g": 145895, "p": [["Bernstein", "#d2843e"], ["Zimt", "#9c5f32"], ["Umbra", "#785a4a"], ["Mahagoni", "#4b2813"], ["Espresso", "#23160d"]]},
 "industrial-2": {"g": 90629, "p": [["Karamell", "#b3774b"], ["Umbra", "#6f584b"], ["Walnuss", "#573521"], ["Torf", "#40352e"], ["Ebenholz", "#1d140e"]]},
 "japandi": {"g": 100407, "p": [["Champagner", "#eed6bb"], ["Aprikose", "#e9b377"], ["Milchkaffee", "#c19f82"], ["Teak", "#8d623f"], ["Leder", "#62391b"]]},

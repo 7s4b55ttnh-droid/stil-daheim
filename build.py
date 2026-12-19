@@ -85,7 +85,7 @@ GRID = [('index.html#stil-finder', 'Welcher Stil passt zu mir?', 'Der Stil-Finde
         ('adventskranz.html', 'Adventskranz binden', 'Frische-Check, Anleitung, sicher mit Kerzen', 'adventskranz', 'adventskranz'),
         ('weihnachtsbaum.html', 'Weihnachtsbaum aufstellen', 'Größe, Sorten, Wasser, Baum-Planer', 'weihnachtsbaum', 'weihnachtsbaum'),
         ('fensterdeko.html', 'Fensterdeko zu Weihnachten', 'Lichterkette, Stern, Fensterbank, Fenster-Planer', 'fensterdeko', 'fensterdeko'),
-        ('geschenke.html', 'Geschenke fürs Zuhause', 'Kleine Ideen für Nikolaus und Weihnachten', 'geschenke', 'geschenke'),
+        ('geschenke.html', 'Geschenke fürs Zuhause', 'Ideen nach Budget, auch last minute', 'geschenke', 'geschenke'),
         ('gaestezimmer.html', 'Gästezimmer einrichten', 'Schlafplatz für Besuch, Gäste-Planer', 'gaestezimmer', 'gaestezimmer'),
         ('vorhaenge.html', 'Vorhänge aufhängen', 'Länge, Breite, Höhe, Vorhang-Planer', 'vorhaenge', 'vorhaenge'),
         ('esszimmer.html', 'Esszimmer einrichten', 'Esstisch-Größe, Abstände, Esstisch-Rechner', 'esszimmer', 'esszimmer'),
