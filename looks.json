@@ -4,6 +4,7 @@
 "adventskranz-3": {"g": 66739, "p": [["Aprikose", "#e6a363"], ["Kamel", "#cb9e7c"], ["Cognac", "#824e2a"], ["Schokolade", "#372718"], ["Ebenholz", "#161008"]]},
 "arbeitsecke": {"g": 102694, "p": [["Bernstein", "#c77733"], ["Cognac", "#8c4d22"], ["Nussbaum", "#6f4834"], ["Schokolade", "#39190c"], ["Ebenholz", "#1a0d07"]]},
 "arbeitsecke-2": {"g": 59478, "p": [["Pfirsich", "#d7b185"], ["Haselnuss", "#a28061"], ["Tabak", "#78593e"], ["Walnuss", "#4e321a"], ["Espresso", "#2a1e10"]]},
+"arbeitsecke-3": {"g": 67869, "p": [["Nebel", "#d8cec4"], ["Beton", "#a6988b"], ["Taupe", "#87725f"], ["Nussbaum", "#60442b"], ["Espresso", "#251d14"]]},
 "ausmisten": {"g": 66261, "p": [["Weizen", "#e6be88"], ["Haselnuss", "#a17753"], ["Rauchblau", "#747084"], ["Umbra", "#624f45"], ["Schokolade", "#3d2613"]]},
 "ausmisten-2": {"g": 86540, "p": [["Milchkaffee", "#c9a385"], ["Karamell", "#c3864c"], ["Teak", "#8e5b30"], ["Umbra", "#6c5441"], ["Mokka", "#452d1b"]]},
 "ausmisten-3": {"g": 68695, "p": [["Beton", "#b1a7a3"], ["Kamel", "#c99768"], ["Tabak", "#815c3f"], ["Mokka", "#44301f"], ["Ebenholz", "#1f160c"]]},
