@@ -16,6 +16,8 @@
 "bilderwand-2": {"g": 50510, "p": [["Greige", "#bdb2a7"], ["Sandstein", "#c6a988"], ["Milchkaffee", "#a68869"], ["Umbra", "#6d6151"], ["Olivbraun", "#3e3d1f"]]},
 "boho": {"g": 134181, "p": [["Sandstein", "#cdad8b"], ["Aprikose", "#daa56c"], ["Haselnuss", "#ac8059"], ["Olivbraun", "#5e4b22"], ["Kastanie", "#6c3a17"]]},
 "boho-2": {"g": 125333, "p": [["Kamel", "#c29267"], ["Taupe", "#937b61"], ["Oliv", "#81753b"], ["Nussbaum", "#724f35"], ["Mahagoni", "#4b2c16"]]},
+"erste-wohnung": {"g": 52957, "p": [["Honig", "#e9aa56"], ["Karamell", "#ae7035"], ["Teak", "#814f29"], ["Dämmerblau", "#3c425b"], ["Mokka", "#4e321f"]]},
+"erste-wohnung-2": {"g": 66340, "p": [["Milchkaffee", "#bea592"], ["Haselnuss", "#a57855"], ["Umbra", "#775d49"], ["Teak", "#7f522d"], ["Espresso", "#2f2314"]]},
 "essen": {"g": 93749, "p": [["Honig", "#f3ac49"], ["Bernstein", "#ca813a"], ["Jeansblau", "#50698e"], ["Kupfer", "#985722"], ["Mahagoni", "#562c11"]]},
 "esszimmer": {"g": 73382, "p": [["Pfirsich", "#f2c184"], ["Teak", "#80502d"], ["Schiefer", "#5b555b"], ["Mokka", "#4a2c18"], ["Espresso", "#231309"]]},
 "esszimmer-2": {"g": 68324, "p": [["Aprikose", "#d59d68"], ["Haselnuss", "#9d7556"], ["Rauch", "#63554f"], ["Zeder", "#744d2d"], ["Mokka", "#463120"]]},

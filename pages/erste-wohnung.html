@@ -1,0 +1,243 @@
+<!--meta {"key": "erste-wohnung", "title": "Erste eigene Wohnung einrichten: Checkliste und Kosten – Stil-Daheim", "desc": "Erste eigene Wohnung einrichten: Was du in der ersten Nacht brauchst, was warten kann und was es kostet. Mit Einzugs-Planer, Mengen und Checkliste.", "og": "assets/erste-wohnung.jpg", "updated": "2026-12-21", "kurz": "Für die erste Nacht reichen Matratze, Bettzeug, Licht, Handtuch und ein Topf. Schrank, Sofa und Deko haben Zeit. Gebraucht gekauft kostet die Einrichtung einer Einzimmerwohnung laut ING 800 bis 1.500&nbsp;Euro, neu gekauft kosten zwei Zimmer mindestens 8.000 bis 10.000&nbsp;Euro. Anmelden musst du dich innerhalb von zwei Wochen nach dem Umzug."} -->
+<!--HEAD-->
+<style>
+.hero.sub img{object-position:54% 50%}
+.bplan{display:grid;gap:22px;margin-top:28px}
+.bplan fieldset{border:0;margin:0;padding:0;min-width:0}
+.bplan legend{font-weight:700;margin-bottom:10px;display:block}
+.bplan .opts{display:flex;flex-wrap:wrap;gap:8px}
+.bplan .opts label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--pan);cursor:pointer;font-weight:600}
+.bplan .opts input{accent-color:var(--brass-t);width:18px;height:18px;margin:0}
+.bplan .opts label:has(input:checked){border-color:var(--brass-t);box-shadow:inset 0 0 0 1px var(--brass-t)}
+.bplan .nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.bplan .num{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600}
+.bplan .num small{display:block;font-weight:400;color:var(--mut);font-size:.88rem}
+.bplan .num input{flex:none;width:5.2em;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--pan);color:var(--ink);font:inherit;font-variant-numeric:tabular-nums}
+.bres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.bres>div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+.bres b{display:block;font-size:1.45rem;font-stretch:85%;line-height:1.1;color:var(--brass-t);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.bres span{font-size:.93rem;color:var(--mut)}
+.bplan .num input[type=date]{width:10.4em}
+.blist{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.bres>.blist{background:none;border:0;padding:0}
+.blist span{font-size:inherit;color:inherit}
+.blist h3{margin:0 0 10px;font-size:1.05rem}
+.blist>div{background:var(--pan);border:1px solid var(--line);border-top:3px solid var(--brass-t);border-radius:12px;padding:16px}
+.blist ul{margin:0;padding-left:1.1em}
+.blist li{margin:5px 0}
+@media (max-width:820px){.blist{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.bplan .nums,.bres{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!--MAIN-->
+<div class="hero sub">
+  {{HERO:erste-wohnung|Fast leeres Altbau-Zimmer am ersten Abend: Holzbett mit Leinenbettwäsche, leuchtende Papierlampe, zwei Umzugskartons und eine Pflanze}}
+  <div class="wrap">
+    <h1>Erste eigene Wohnung einrichten</h1>
+    <p>Du musst nicht alles am ersten Tag haben. Der Einzugs-Planer sortiert, was du sofort brauchst, was zwei Wochen warten kann und was richtig Zeit hat.</p>
+    <div class="btns"><a class="btn" href="#planer">Zum Einzugs-Planer</a><a class="btn ghost" href="#checkliste">Zur Checkliste</a></div>
+  </div>
+</div>
+
+<section class="band" id="planer"><div class="wrap narrow">
+  <h2>Der Einzugs-Planer.</h2>
+  <p class="lede">Hak ab, was du schon hast oder geschenkt bekommst. Übrig bleibt deine Einkaufsliste.</p>
+  <div class="bplan">
+    <fieldset><legend>Deine Wohnung</legend><div class="nums">
+      <label class="num"><span>Personen</span><input id="ew-n" type="text" inputmode="numeric" autocomplete="off" value="1" aria-label="Anzahl der Personen"></label>
+      <label class="num"><span>Kaltmiete<small>Euro im Monat, ohne Nebenkosten</small></span><input id="ew-k" type="text" inputmode="decimal" autocomplete="off" value="500" aria-label="Kaltmiete in Euro im Monat"></label>
+      <label class="num"><span>Einzug am</span><input id="ew-d" type="date" aria-label="Datum des Einzugs"></label>
+    </div></fieldset>
+    <fieldset><legend>Ist eine Küche drin?</legend><div class="opts">
+      <label><input type="radio" name="ew-c" value="1" checked> Ja, mit Herd und Kühlschrank</label>
+      <label><input type="radio" name="ew-c" value="0"> Nein, der Raum ist leer</label>
+    </div></fieldset>
+    <fieldset><legend>Das habe ich schon</legend><div class="opts">
+      <label><input type="checkbox" data-h="bett"> Bett und Matratze</label>
+      <label><input type="checkbox" data-h="tisch"> Tisch und Stühle</label>
+      <label><input type="checkbox" data-h="schrank"> Kleiderschrank</label>
+      <label><input type="checkbox" data-h="sofa"> Sofa</label>
+      <label><input type="checkbox" data-h="geschirr"> Geschirr und Töpfe</label>
+      <label><input type="checkbox" data-h="textil"> Handtücher und Bettwäsche</label>
+      <label><input type="checkbox" data-h="wama"> Waschmaschine</label>
+      <label><input type="checkbox" data-h="werk"> Werkzeug</label>
+    </div></fieldset>
+    <div class="bres" aria-live="polite">
+      <div><b id="ew-a"></b><span>bis dahin beim Bürgeramt anmelden</span></div>
+      <div><b id="ew-r"></b><span id="ew-rs"></span></div>
+      <div class="blist">
+        <div><h3>Für die erste Nacht</h3><ul id="ew-1"></ul></div>
+        <div><h3>In den ersten zwei Wochen</h3><ul id="ew-2"></ul></div>
+        <div><h3>Hat Zeit</h3><ul id="ew-3"></ul></div>
+      </div>
+    </div>
+  </div>
+  <p class="tip">So rechnet der Planer: drei Handtücher und drei Duschtücher je Person nach einer Empfehlung von BAUR. Bei Geschirr nehmen wir zwei Gedecke je Person, mindestens vier, bei Bettwäsche zwei Garnituren je Person. Das sind unsere Faustregeln. Ob die Möbel passen, siehst du vorher im <a href="raumplaner.html">Raumplaner</a>.</p>
+</div></section>
+
+<section id="kosten"><div class="wrap narrow">
+  <h2>Was kostet die Einrichtung?</h2>
+  <p class="lede">Das hängt vor allem davon ab, wie viel du gebraucht kaufst. Die ING nennt drei Beispiele.</p>
+  <div style="margin-top:28px"><table class="ltab">
+    <thead><tr><th>So kaufst du</th><th>Wohnung</th><th>Kosten</th></tr></thead>
+    <tbody>
+      <tr><td><b>Gebraucht</b></td><td>Ein Zimmer</td><td>800 bis 1.500&nbsp;€</td></tr>
+      <tr><td><b>Gemischt</b></td><td>Zwei Zimmer, oft mit einfacher Waschmaschine und Basisküche</td><td>etwa 3.000 bis 5.000&nbsp;€</td></tr>
+      <tr><td><b>Alles neu</b></td><td>Zwei Zimmer</td><td>mindestens 8.000 bis 10.000&nbsp;€</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:20px">Dazu kommt die Kaution: höchstens drei Monatsmieten ohne Nebenkosten. Du darfst sie in drei gleichen Raten zahlen, die erste zu Beginn des Mietverhältnisses, die beiden anderen mit den nächsten zwei Mieten. Für den Umzug selbst nennt WG-Gesucht etwa 200 bis 1.500&nbsp;Euro.</p>
+  <p class="tip">Wenig Geld? Jobcenter oder Sozialamt können die Erstausstattung zahlen, auch Herd, Kühlschrank und Waschmaschine. Das ist auch möglich, wenn du sonst keine Sozialleistungen bekommst. Wichtig: Stell den Antrag vor dem Kauf.</p>
+</div></section>
+
+<section class="band" id="reihenfolge"><div class="wrap narrow">
+  <h2>In sechs Schritten eingerichtet.</h2>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>Leere Wohnung messen</h3><p>Wände, Fenster, Türen, Nischen und Steckdosen. Auch Treppenhaus und Aufzug, damit das Sofa nicht unten stehen bleibt.</p></li>
+    <li><h3>Schlafen und Licht zuerst</h3><p>Eine gute Matratze ist wichtiger als das Gestell. Viele Wohnungen werden ohne Lampen übergeben: Eine Stehlampe mit Stecker leuchtet sofort, ganz ohne Anschluss an der Decke.</p></li>
+    <li><h3>Küche mit wenig starten</h3><p>Ein paar Teller, Gläser, Besteck, Topf, Pfanne und ein scharfes Messer. Was fehlt, merkst du beim Kochen.</p></li>
+    <li><h3>Zwei Wochen wohnen</h3><p>Dann weißt du, wo morgens die Sonne steht, wo du isst und wo die Jacke landet. Erst danach kaufst du die großen Möbel.</p></li>
+    <li><h3>Große Möbel nacheinander</h3><p>Erst der Stauraum, dann das Sofa. Maße und Tipps findest du bei <a href="kleiderschrank.html">Kleiderschrank</a>, <a href="bett.html">Bett</a> und <a href="sofa.html">Sofa</a>.</p></li>
+    <li><h3>Zum Schluss Farbe und Textilien</h3><p>Teppich, Vorhänge und Kissen halten den Raum zusammen. Welcher Stil zu dir passt, zeigt der <a href="./#stil-finder">Stil-Finder</a>.</p></li>
+  </ol>
+</div></section>
+
+{{FIG:erste-wohnung-2|Offener Umzugskarton auf einer Holzarbeitsplatte, davor Teller, Schalen, Gläser, ein Topf, Kochlöffel, Messer und Schneidebrett|Vier Teller, vier Gläser, ein Topf und ein gutes Messer: Mehr braucht die Küche am Anfang nicht.}}
+
+<section id="mengen"><div class="wrap narrow">
+  <h2>Wie viel brauchst du wovon?</h2>
+  <p class="lede">Weniger, als die meisten Listen behaupten. Nachkaufen geht immer.</p>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Handtücher</dt><dd>Drei Handtücher und drei Duschtücher je Person. Gewechselt wird laut AOK mindestens einmal in der Woche.</dd>
+    <dt>Bettwäsche</dt><dd>Zwei Garnituren je Person: eine auf dem Bett, eine in der Wäsche. Meist reicht ein Wechsel alle 14&nbsp;Tage.</dd>
+    <dt>Geschirr</dt><dd>Vier Gedecke genügen für dich und ein paar Gäste. Wer oft Besuch hat, nimmt sechs.</dd>
+    <dt>Töpfe und Pfannen</dt><dd>Zwei bis drei Stück in verschiedenen Größen, bei Schüsseln genauso.</dd>
+    <dt>Werkzeug</dt><dd>Hammer, Schraubendreher, Sechskantschlüssel, Zollstock, Wasserwaage, Schrauben und Dübel. Eine Bohrmaschine kannst du dir leihen.</dd>
+  </dl>
+</div></section>
+
+<section class="band" id="gebraucht"><div class="wrap narrow">
+  <h2>Gebraucht oder neu?</h2>
+  <p class="lede">Hier sparst du am meisten, und oft sieht es sogar schöner aus. So würden wir aufteilen.</p>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Gern gebraucht</dt><dd>Tisch, Stühle, Regale, Kommode, Spiegel, Lampen und Geschirr. Massivholz lässt sich abschleifen und ölen. Ideen dazu: <a href="vintage.html">Vintage einrichten</a>.</dd>
+    <dt>Mit Vorsicht</dt><dd>Polstermöbel nur nach dem Probesitzen, ohne Geruch und Flecken. Elektrogeräte nur, wenn du sie laufen siehst.</dd>
+    <dt>Besser neu</dt><dd>Matratze, Kissen und Bettdecke. Bei der Waschmaschine lohnt der Blick aufs Energielabel.</dd>
+    <dt>Vorher fragen</dt><dd>Familie und Vormieter haben oft genau das übrig, was dir fehlt. Halte fest, was du vom Vormieter übernimmst und was es kostet.</dd>
+  </dl>
+</div></section>
+
+<section id="papierkram"><div class="wrap narrow">
+  <h2>Der Papierkram in Kürze.</h2>
+  <div class="masse" style="margin-top:28px">
+    <div><b>2 Wochen</b><span>Zeit für die Anmeldung beim Bürgeramt</span></div>
+    <div><b>3 Raten</b><span>darfst du für die Kaution nehmen</span></div>
+    <div><b>18,36&nbsp;€</b><span>Rundfunkbeitrag im Monat, einmal je Wohnung</span></div>
+  </div>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Anmelden</dt><dd>Mit Ausweis und der Wohnungsgeberbestätigung vom Vermieter. Der Mietvertrag allein reicht dem Amt nicht.</dd>
+    <dt>Strom</dt><dd>Zählerstand beim Einzug fotografieren und einen Vertrag aussuchen. Fristen und Ablauf erklärt <a href="https://strom-daheim.de/strom-ummelden.html">Strom ummelden</a> auf unserer Schwesterseite.</dd>
+    <dt>Rundfunkbeitrag</dt><dd>In einer WG zahlt nur eine Person. Wer zum Beispiel BAföG bekommt, kann sich befreien lassen. Stand Dezember 2026.</dd>
+    <dt>Haftpflicht</dt><dd>Prüf, ob du noch über deine Eltern versichert bist. Eine eigene kostet oft weniger als 100&nbsp;Euro im Jahr.</dd>
+    <dt>Bohren und streichen</dt><dd>Was du als Mieter darfst, steht unter <a href="mieten.html">Schöner wohnen zur Miete</a>.</dd>
+  </dl>
+</div></section>
+
+<section class="band" id="checkliste"><div class="wrap narrow">
+  <h2>Checkliste für den Einzug.</h2>
+  <p class="lede">Hak ab, was erledigt ist. Der Stand bleibt nur in deinem Browser.</p>
+  <div class="ck" id="ck" style="margin-top:26px"></div>
+</div></section>
+
+<section id="einkauf"><div class="wrap">
+  <div class="sec-h"><h2>Der gute Start.</h2><p class="lede">Dinge für die ersten Tage. Die Links führen zu einer Suche bei Amazon, OTTO oder Lampenwelt<span class="tag">Anzeige</span></p></div>
+  <div class="shop">
+    <h3>Schlafen und Licht</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Massivholz Bett 140x200}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Einfaches Holzbett</b><span>Schlicht, passt zu jedem Stil</span><span class="chk">Achte auf: Außenmaß und Lattenrost, der oft extra kostet</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Stehlampe Papier}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Stehlampe mit Stecker</b><span>Licht am ersten Abend, ohne Montage</span><span class="chk">Achte auf: Kabellänge und Fassung für das Leuchtmittel</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:LED Lampe E27 warmweiß 2700K}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Leuchtmittel</b><span>Für die Lampen der ersten Tage</span><span class="chk">Achte auf: 2.700&nbsp;Kelvin für warmes Licht</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Küche und Bad</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Geschirrset 4 Personen Steingut}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Geschirr für vier</b><span>Teller und Schalen in einem Ton</span><span class="chk">Achte auf: Spülmaschinenfest und einzeln nachkaufbar</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Topfset Edelstahl 3 teilig}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Zwei bis drei Töpfe</b><span>Reichen für fast alles</span><span class="chk">Achte auf: Passend für deinen Herd, bei Induktion prüfen</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Handtuch Set Baumwolle 6 teilig}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Handtücher</b><span>Drei kleine, drei große je Person</span><span class="chk">Achte auf: Bei 60&nbsp;Grad waschbar</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Für den Aufbau</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Werkzeugkoffer Haushalt}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Kleiner Werkzeugkoffer</b><span>Zum Aufbauen und Aufhängen</span><span class="chk">Achte auf: Sechskantschlüssel und Wasserwaage dabei</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Steckdosenleiste mit Schalter}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Steckdosenleiste</b><span>In Altbauten fehlen oft Steckdosen</span><span class="chk">Achte auf: Nie zwei Leisten hintereinander stecken</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Filzgleiter Möbel selbstklebend Set}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Filzgleiter</b><span>Schonen den Boden, den du zurückgeben musst</span><span class="chk">Achte auf: Vor dem Aufstellen aufkleben</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="fragen"><div class="wrap narrow">
+  <h2>Häufige Fragen.</h2>
+  <div class="faq" style="margin-top:28px">
+    <details><summary>Was braucht man in der ersten eigenen Wohnung zuerst?</summary><div><p>Matratze, Bettzeug, eine Lampe, Handtücher, etwas Geschirr, einen Topf und Dinge fürs Bad. Alles andere kannst du nach und nach kaufen.</p></div></details>
+    <details><summary>Wie viel kostet es, die erste Wohnung einzurichten?</summary><div><p>Die ING rechnet für ein Zimmer mit gebrauchten Möbeln 800 bis 1.500&nbsp;Euro, für zwei Zimmer mit gemischtem Einkauf etwa 3.000 bis 5.000&nbsp;Euro. Ganz neu sind es für zwei Zimmer mindestens 8.000 bis 10.000&nbsp;Euro.</p></div></details>
+    <details><summary>Wie schnell muss ich mich nach dem Einzug anmelden?</summary><div><p>Innerhalb von zwei Wochen nach dem Umzug. Nimm Ausweis und Wohnungsgeberbestätigung mit.</p></div></details>
+    <details><summary>Kann ich die Kaution in Raten zahlen?</summary><div><p>Ja. Das Gesetz erlaubt drei gleiche monatliche Raten. Die erste ist zu Beginn des Mietverhältnisses fällig. Mehr als drei Monatsmieten ohne Nebenkosten darf die Kaution nicht betragen.</p></div></details>
+    <details><summary>Wie viele Handtücher braucht eine Person?</summary><div><p>Drei Handtücher und drei Duschtücher reichen, wenn du einmal in der Woche wäschst.</p></div></details>
+    <details><summary>Bekomme ich Geld für die Erstausstattung?</summary><div><p>Möglich ist das über Jobcenter oder Sozialamt, wenn dein Einkommen dafür nicht reicht, auch ohne laufende Leistungen. Du musst den Antrag vor dem Kauf stellen.</p></div></details>
+  </div>
+</div></section>
+
+<section id="quellen"><div class="wrap narrow">
+  <h2>Quellen.</h2>
+  <div class="src"><ol>
+    <li>ING: Erste eigene Wohnung, Kosten der Erstausstattung (06.02.2026) <a href="https://www.ing.de/wissen/erste-eigene-wohnung/" target="_blank" rel="noopener">ing.de</a></li>
+    <li>WG-Gesucht: Erste eigene Wohnung, Umzugskosten, Lampen, Werkzeug, Haftpflicht <a href="https://www.wg-gesucht.de/service/wohnungssuche/erste-eigene-wohnung" target="_blank" rel="noopener">wg-gesucht.de</a></li>
+    <li>Studyflix: Erste Wohnung, Reihenfolge und Werkzeug <a href="https://studyflix.de/allgemeinwissen/erste-wohnung-checkliste-5537" target="_blank" rel="noopener">studyflix.de</a></li>
+    <li>inFranken: Erstausstattung der Küche (24.10.2025) <a href="https://www.infranken.de/ratgeber/genuss/rezepte/die-erste-eigene-wohnung-tipps-fuer-die-erstausstattung-der-kueche-art-6341358" target="_blank" rel="noopener">infranken.de</a></li>
+    <li>BAUR: Wie viele Handtücher je Person <a href="https://www.baur.de/magazin/handtuecher-ratgeber" target="_blank" rel="noopener">baur.de</a></li>
+    <li>AOK: Wie oft Handtücher wechseln (28.07.2025) <a href="https://www.aok.de/pk/magazin/nachhaltigkeit/gesundes-wohnen/wie-oft-sollte-man-handtuecher-wechseln/" target="_blank" rel="noopener">aok.de</a></li>
+    <li>ÖKO-TEST: Wie oft Bettwäsche wechseln (24.11.2026) <a href="https://www.oekotest.de/bauen-wohnen/Wie-oft-sollte-man-Bettwaesche-wechseln-_15662_1.html" target="_blank" rel="noopener">oekotest.de</a></li>
+    <li>Bürgerliches Gesetzbuch § 551: Kaution <a href="https://www.gesetze-im-internet.de/bgb/__551.html" target="_blank" rel="noopener">gesetze-im-internet.de</a></li>
+    <li>Verbraucherzentrale Niedersachsen: Erste eigene Wohnung, Anmeldung (23.09.2026) <a href="https://www.verbraucherzentrale-niedersachsen.de/themen/freizeit-reise/freizeit/erste-eigene-wohnung-das-gibt-es-zu-beachten" target="_blank" rel="noopener">verbraucherzentrale-niedersachsen.de</a></li>
+    <li>Verbraucherzentrale: Behördengänge nach dem Umzug (07.04.2025) <a href="https://www.verbraucherzentrale.de/laura-zieht-aus/behoerdengaenge" target="_blank" rel="noopener">verbraucherzentrale.de</a></li>
+    <li>Beitragsservice: Rundfunkbeitrag je Wohnung <a href="https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen" target="_blank" rel="noopener">rundfunkbeitrag.de</a></li>
+    <li>betanet: Einmalige Leistungen, Erstausstattung (02.07.2026) <a href="https://www.betanet.de/sozialhilfe-grundsicherungsgeld-einmalige-leistungen.html" target="_blank" rel="noopener">betanet.de</a></li>
+  </ol><p style="margin-top:14px">Geprüft am 21.12.2026.</p></div>
+</div></section>
+
+<section class="sis"><div class="wrap narrow"><a class="sis-a" href="https://strom-daheim.de/strom-ummelden.html"><span class="sis-k">Von unserer Schwesterseite Strom-Daheim</span><b>Strom ummelden beim Umzug →</b><span>Fristen-Planer, Mehrkosten-Rechner und Checkliste.</span></a></div></section>
+{{RELATED:mieten,raumplaner,kleine-raeume}}
+
+<script>
+/* Einzugs-Planer: Kaution höchstens 3 Kaltmieten in 3 Raten, Anmeldung 14 Tage nach Einzug, je Person 3 Handtücher + 3 Duschtücher,
+   2 Garnituren Bettwäsche, 2 Gedecke (mindestens 4). Wer Werte ändert, ändert auch den Text der Seite. Speichert nichts. */
+(function(){var $=function(i){return document.getElementById(i)};
+ function num(v){v=String(v).trim().replace(/\.(?=\d{3}(\D|$))/g,'').replace(',','.');return /^\d+(\.\d+)?$/.test(v)?parseFloat(v):NaN}
+ function eur(x){return x.toLocaleString('de-DE',{minimumFractionDigits:x%1?2:0,maximumFractionDigits:2})+' €'}
+ function p2(x){return ('0'+x).slice(-2)}
+ function fill(id,a){var u=$(id);u.innerHTML='';(a.length?a:['Alles da, wunderbar.']).forEach(function(t){var li=document.createElement('li');li.textContent=t;u.appendChild(li)})}
+ function up(){var n=num($('ew-n').value),k=num($('ew-k').value),h={},ok=n>=1&&n<=8&&n%1===0,c=document.querySelector('input[name=ew-c]:checked').value==='1',m=/^(\d{4})-(\d\d)-(\d\d)$/.exec($('ew-d').value);
+  document.querySelectorAll('[data-h]').forEach(function(x){h[x.getAttribute('data-h')]=x.checked});
+  if(m){var d=new Date(+m[1],+m[2]-1,+m[3]+14);$('ew-a').textContent=p2(d.getDate())+'.'+p2(d.getMonth()+1)+'.'+d.getFullYear()}else $('ew-a').textContent='–';
+  if(k>0&&k<=10000){$('ew-r').textContent='höchstens '+eur(k*3);$('ew-rs').textContent='Kaution, zahlbar in drei Raten zu je '+eur(k)}else{$('ew-r').textContent='–';$('ew-rs').textContent='Kaution: Bitte gib eine Kaltmiete bis 10.000 Euro ein.'}
+  if(!ok){fill('ew-1',['Bitte gib 1 bis 8 Personen ein.']);fill('ew-2',['–']);fill('ew-3',['–']);return}
+  var g=Math.max(4,2*n),A=[],B=[],C=[];
+  if(!h.bett)A.push(n>1?'Matratzen für '+n+' Personen':'Matratze, zur Not auf dem Boden');
+  if(!h.textil)A.push('Decke, Kissen und Bettwäsche',n>1?n+' Handtücher und '+n+' Duschtücher':'1 Handtuch und 1 Duschtuch');
+  A.push('Eine Lampe mit Stecker','Toilettenpapier, Seife, Müllbeutel','Ladekabel und Verlängerungskabel');
+  if(!h.geschirr)A.push('Tasse, Teller, Besteck, Topf');
+  if(!h.werk)A.push('Schraubendreher, Sechskantschlüssel, Hammer');
+  if(!c)B.push('Kochplatte und Kühlschrank für den Übergang');
+  if(!h.geschirr)B.push(g+' Gedecke mit Gläsern und Besteck','2 bis 3 Töpfe und Pfannen, Messer, Brett');
+  if(!h.textil)B.push('Auffüllen auf '+3*n+' Handtücher und '+3*n+' Duschtücher',2*n+' Garnituren Bettwäsche');
+  if(!h.tisch)B.push('Tisch und '+(n<2?'2':Math.max(n,2))+' Stühle');
+  if(!h.bett)B.push('Bettgestell mit Lattenrost');
+  if(!h.wama)B.push('Waschmaschine oder ein Waschsalon in der Nähe');
+  B.push('Lampen für Bad, Küche und Flur','Vorhang oder Rollo im Schlafzimmer','Wischer, Besen, Eimer');
+  if(!c)C.push('Küche planen und einbauen');
+  if(!h.schrank)C.push('Kleiderschrank, bis dahin Kleiderstange');
+  if(!h.sofa)C.push('Sofa oder Sessel');
+  C.push('Teppich','Regale und Kommode','Bilder, Spiegel, Pflanzen','Wandfarbe');
+  fill('ew-1',A);fill('ew-2',B);fill('ew-3',C)}
+ var t=new Date();t=new Date(t.getFullYear(),t.getMonth()+1,1);if(!$('ew-d').value)$('ew-d').value=t.getFullYear()+'-'+p2(t.getMonth()+1)+'-01';
+ document.querySelectorAll('.bplan input').forEach(function(x){x.addEventListener(/text|date/.test(x.type)?'input':'change',up)});up()})();
+addEventListener('DOMContentLoaded',function(){sdChecklist('ck',[["Wohnung ausgemessen", "Auch Türen, Treppenhaus und Aufzug."], ["Übergabe festgehalten", "Protokoll ausgefüllt, Mängel fotografiert."], ["Zählerstände notiert", "Am besten mit Foto."], ["Strom und Internet bestellt", "Beim Internet früh anfragen."], ["Bestätigung vom Vermieter da", "Die Wohnungsgeberbestätigung für das Amt."], ["Angemeldet", "Beim Bürgeramt, innerhalb von zwei Wochen."], ["Rundfunkbeitrag geklärt", "Angemeldet oder Befreiung beantragt."], ["Haftpflicht geprüft", "Über die Eltern oder eine eigene."], ["Name angebracht", "An Klingel und Briefkasten."], ["Erste Nacht gepackt", "Bettzeug, Lampe, Handtuch in einen eigenen Karton."], ["Familie und Freunde gefragt", "Wer hat was übrig?"]],'sdew',{verb:'erledigt',done:'Du bist angekommen. Willkommen daheim!'})});
+</script>
+<!--END-->
