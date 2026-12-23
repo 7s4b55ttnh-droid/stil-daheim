@@ -1,0 +1,263 @@
+<!--meta {"key": "kissen", "title": "Sofakissen kombinieren: Größe, Anzahl und Farben – Stil-Daheim", "desc": "Sofakissen kombinieren: auf den Dreisitzer 4 bis 5 Kissen, hinten groß und vorn klein, höchstens zwei Muster. Der Kissen-Planer zeigt dein Sofa.", "og": "assets/kissen.jpg", "updated": "2026-12-23", "kurz": "Rechne mit ein bis zwei Kissen pro Sitzplatz: auf den Zweisitzer zwei bis drei, auf den Dreisitzer vier bis fünf, aufs Ecksofa fünf bis sieben. Große Kissen stehen hinten, kleinere davor. Zwei bis drei Farben und höchstens zwei Muster halten das Sofa ruhig, ein bis zwei Kissen in einer Akzentfarbe genügen."} -->
+<!--HEAD-->
+<style>
+.hero.sub img{object-position:70% 50%}
+.kplan{display:grid;gap:22px;margin-top:28px}
+.kplan fieldset{border:0;margin:0;padding:0;min-width:0}
+.kplan legend{font-weight:700;margin-bottom:10px;display:block}
+.kplan .opts{display:flex;flex-wrap:wrap;gap:8px}
+.kplan .opts label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--pan);cursor:pointer;font-weight:600}
+.kplan .opts input{accent-color:var(--brass-t);width:18px;height:18px;margin:0}
+.kplan .opts label:has(input:checked){border-color:var(--brass-t);box-shadow:inset 0 0 0 1px var(--brass-t)}
+.kplan .num{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;max-width:420px}
+.kplan .num small{display:block;font-weight:400;color:var(--mut);font-size:.88rem}
+.kplan .num input{flex:none;width:5.2em;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--pan);color:var(--ink);font:inherit;font-variant-numeric:tabular-nums}
+.kres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kres>div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kres b{display:block;font-size:1.45rem;font-stretch:85%;line-height:1.1;color:var(--brass-t);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.kres span{font-size:.93rem;color:var(--mut)}
+.kres .wide{grid-column:1/-1}
+.kres .wide>b{font-size:1.05rem;color:var(--ink)}
+.ksk svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.ksk svg text{font:600 13px Archivo,sans-serif;fill:currentColor}
+.kfarb{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.kfarb div{display:flex;align-items:center;gap:10px;min-width:0}
+.kfarb i{flex:none;width:34px;height:34px;border-radius:8px;border:1px solid var(--line)}
+.kfarb span{color:var(--ink);font-size:.93rem}
+.kfarb small{display:block;color:var(--mut);font-size:.82rem}
+.ktips{margin:0;padding-left:1.2em;color:var(--mut)}
+.ktips li{margin:4px 0}
+@media (max-width:640px){.ksk svg text{font-size:19px}.kres{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!--MAIN-->
+<div class="hero sub">
+  {{HERO:kissen|Helles Leinensofa im Altbau-Wohnzimmer mit großen Samtkissen in Rost und Oliv hinten, kleineren Kissen aus Bouclé und Streifenleinen davor und einer Strickdecke am Abend}}
+  <div class="wrap">
+    <h1>Sofakissen kombinieren: Größe, Anzahl und Farben</h1>
+    <p>Mit ein paar Kissen sieht dasselbe Sofa gleich viel wohnlicher aus. Es kommt auf drei Dinge an: wie viele, wie groß und in welchen Farben. Der Kissen-Planer zeigt dir, wie es auf deinem Sofa aussehen kann.</p>
+    <div class="btns"><a class="btn" href="#planer">Zum Kissen-Planer</a><a class="btn ghost" href="#farben">Farben kombinieren</a></div>
+  </div>
+</div>
+
+<section class="band" id="planer"><div class="wrap narrow">
+  <h2>Der Kissen-Planer.</h2>
+  <p class="lede">Sofa, Breite, Farbe und gewünschte Wirkung: Mehr braucht der Planer nicht.</p>
+  <div class="kplan">
+    <fieldset><legend>Welches Sofa?</legend><div class="opts">
+      <label><input type="radio" name="kp-s" value="2"> Zweisitzer</label>
+      <label><input type="radio" name="kp-s" value="3" checked> Dreisitzer</label>
+      <label><input type="radio" name="kp-s" value="e"> Ecksofa</label>
+    </div></fieldset>
+    <label class="num"><span>Breite des Sofas<small>in cm, beim Ecksofa die lange Seite</small></span><input id="kp-b" type="text" inputmode="decimal" autocomplete="off" value="210" aria-label="Breite des Sofas in Zentimetern"></label>
+    <fieldset><legend>Welche Wirkung gefällt dir?</legend><div class="opts">
+      <label><input type="radio" name="kp-w" value="r"> Ruhig und geordnet</label>
+      <label><input type="radio" name="kp-w" value="l" checked> Locker und lässig</label>
+    </div></fieldset>
+    <fieldset><legend>Farbe des Sofas</legend><div class="opts">
+      <label><input type="radio" name="kp-f" value="beige" checked> Beige oder Creme</label>
+      <label><input type="radio" name="kp-f" value="hgrau"> Hellgrau</label>
+      <label><input type="radio" name="kp-f" value="dgrau"> Dunkelgrau</label>
+      <label><input type="radio" name="kp-f" value="braun"> Braun oder Cognac</label>
+      <label><input type="radio" name="kp-f" value="schwarz"> Schwarz</label>
+    </div></fieldset>
+    <div class="kres" aria-live="polite">
+      <div><b id="kp-n"></b><span id="kp-ns"></span></div>
+      <div><b id="kp-g"></b><span id="kp-gs"></span></div>
+      <div class="wide ksk" id="kp-sk" aria-hidden="true"></div>
+      <div class="wide"><b>Farben für deine Kissen</b><div class="kfarb" id="kp-fa"></div></div>
+      <div class="wide"><b>So legst du sie hin</b><ul class="ktips" id="kp-tips"></ul></div>
+    </div>
+  </div>
+  <p class="tip">So rechnet der Planer: Die Anzahl folgt den Spannen auf dieser Seite, ruhig mit gerader, locker mit ungerader Zahl. Unter 160&nbsp;cm Breite nimmt er hinten 45er-Kissen, bis 220&nbsp;cm 50er und darüber 60er, davor eine Nummer kleiner. Die Farbvorschläge stammen aus den Regeln im Abschnitt <a href="#farben">Farben</a>. Die genaue Aufteilung ist unser Vorschlag, kein Muss.</p>
+</div></section>
+
+<section id="groessen"><div class="wrap narrow">
+  <h2>Welche Kissengröße passt?</h2>
+  <p class="lede">Kissengrößen sind nicht genormt, aber ein paar Maße findest du fast überall.</p>
+  <div style="margin-top:28px"><table class="ltab">
+    <thead><tr><th>Größe</th><th>Wofür</th><th>Gut zu wissen</th></tr></thead>
+    <tbody>
+      <tr><td><b>40 × 40&nbsp;cm</b></td><td>Vorn in der Reihe, kleine Sofas</td><td>Auf großen Sofas wirkt es allein schnell verloren.</td></tr>
+      <tr><td><b>45 × 45&nbsp;cm</b></td><td>Zweisitzer, Sessel</td><td>Passt auf fast jedes Sofa.</td></tr>
+      <tr><td><b>50 × 50&nbsp;cm</b></td><td>Hinten auf dem Dreisitzer, vorn auf großen Sofas</td><td>Die vielseitigste Größe.</td></tr>
+      <tr><td><b>60 × 60&nbsp;cm</b></td><td>Hinten auf großen Sofas und Ecksofas</td><td>Gibt Halt beim Anlehnen.</td></tr>
+      <tr><td><b>30 × 50&nbsp;cm</b></td><td>Längliches Kissen ganz vorn</td><td>Lockert eine Reihe quadratischer Kissen auf und stützt den Rücken.</td></tr>
+      <tr><td><b>80 × 80&nbsp;cm</b></td><td>Breite, tiefe Sofas und Wohnlandschaften</td><td>Auf kleinen Sofas wird es schnell zu wuchtig.</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:20px">Faustregel: Je größer und tiefer das Sofa, desto größer die Kissen. Auf einer zierlichen Chaiselongue dürfen sie klein sein. Liegt auf einem Zweisitzer nur ein einziges Kissen, darf es etwas größer ausfallen. Wichtiger als die genaue Zahl ist die Mischung: Gleich große Kissen in Reih und Glied wirken steif.</p>
+</div></section>
+
+<section class="band" id="anzahl"><div class="wrap narrow">
+  <h2>Wie viele Kissen?</h2>
+  <p class="lede">Als Anhaltspunkt gelten ein bis zwei Kissen pro Sitzplatz.</p>
+  <div class="masse" style="margin-top:28px">
+    <div><b>2–3</b><span>Kissen auf dem Zweisitzer, höchstens 4</span></div>
+    <div><b>4–5</b><span>Kissen auf dem Dreisitzer</span></div>
+    <div><b>5–7</b><span>Kissen auf dem Ecksofa, mit Fokus auf der Ecke</span></div>
+    <div><b>1–2</b><span>Kissen in einer Akzentfarbe</span></div>
+  </div>
+  <p style="margin-top:20px">Eine ungerade Zahl wirkt lockerer und moderner, eine gerade klassisch und geordnet. Fang mit drei oder vier an und leg nach, wenn es noch leer wirkt. Der einfachste Test: Kannst du dich nicht mehr anlehnen, ohne erst Kissen wegzuräumen, sind es zu viele.</p>
+</div></section>
+
+<section id="anordnen"><div class="wrap narrow">
+  <h2>Fünf Arten, Kissen anzuordnen.</h2>
+  <p class="lede">Eine Regel gilt immer: Große Kissen stehen hinten, die kleineren davor.</p>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Schlicht</dt><dd>Zwei oder drei Kissen im Ton des Sofas, gerade nebeneinander oder mittig auf den Sitzteilen. Passt besonders zu Modulsofas.</dd>
+    <dt>Spiegelbild</dt><dd>An beiden Enden dieselben Kissen, die sich leicht überlappen. Die Mitte bleibt frei oder bekommt ein Akzentkissen. Wirkt ordentlich und klassisch.</dd>
+    <dt>Doppelt gestapelt</dt><dd>Symmetrisch, an jedem Ende ein großes Kissen hinten und ein kleineres davor. Wichtig ist nur, dass das vordere kleiner ist.</dd>
+    <dt>Versetzt</dt><dd>Mehr Kissen auf einer Seite als auf der anderen, zum Beispiel drei links und zwei rechts, in verschiedenen Größen. Das ist die beliebteste Variante.</dd>
+    <dt>Frei gemischt</dt><dd>Runde und eckige Kissen, verschiedene Größen und Muster. Das klappt am besten, wenn sich eine Farbe durch alle Kissen zieht.</dd>
+  </dl>
+  <p class="tip">Eine gerade Zahl muss nicht steif wirken: Lehn ein Kissen in die Ecke und stell das andere an die Rückenlehne, dann ist es schon locker.</p>
+</div></section>
+
+{{FIG:kissen-2|Ecke eines hellen Leinensofas mit einem großen Samtkissen in Rost, davor ein Bouclé-Kissen in Creme und ein kleines gestreiftes Leinenkissen|Samt, Bouclé und Leinen in ähnlichen Tönen: Der Wechsel der Oberflächen bringt Abwechslung, ohne dass es unruhig wird.}}
+
+<section class="band" id="farben"><div class="wrap narrow">
+  <h2>Farben und Muster kombinieren.</h2>
+  <p class="lede">Zwei bis drei Farben reichen: eine Hauptfarbe, eine Variante Ton in Ton und ein Akzent.</p>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>Vom Sofa ausgehen</h3><p>Gemusterte Kissen passen leicht, wenn ein Ton des Bezugs im Muster wiederkehrt. Einfarbige Kissen wählst du entweder Ton in Ton oder als klaren Kontrast.</p></li>
+    <li><h3>Höchstens zwei Muster</h3><p>Mehr als zwei Muster wirken schnell unruhig. Ein gemustertes Kissen als Blickfang, der Rest einfarbig: Damit liegst du fast immer richtig.</p></li>
+    <li><h3>Akzent sparsam</h3><p>Ein bis zwei Kissen in einer kräftigen Farbe genügen. Oft reicht schon ein einziges rotes Kissen.</p></li>
+    <li><h3>Oberflächen mischen</h3><p>Samt, Leinen, Bouclé oder Strick bringen Abwechslung, auch ganz ohne Muster. Die Stoffe sollten sich klar unterscheiden, etwa ein glattes Kissen auf einem Cordsofa.</p></li>
+  </ol>
+  <div style="margin-top:32px"><table class="ltab">
+    <thead><tr><th>Sofa</th><th>Passt gut</th><th>Als Akzent</th><th>Vorsicht</th></tr></thead>
+    <tbody>
+      <tr><td><b>Beige oder Creme</b></td><td>Helle bis dunkle Brauntöne, Oliv, warmes Grau mit beigem Unterton</td><td>Marineblau, Petrol, Smaragd oder ein Rot</td><td>Kaltes Grau mit Blaustich wirkt wie ein Fremdkörper</td></tr>
+      <tr><td><b>Hellgrau</b></td><td>Cremeweiß, Beige</td><td>Senfgelb, Rostrot, auch Rosé oder Mint</td><td>Lieber mindestens ein gemustertes Kissen</td></tr>
+      <tr><td><b>Dunkelgrau</b></td><td>Grau ein bis zwei Nuancen heller oder dunkler, grau-weiße Muster</td><td>Beige oder Braun für Wärme</td><td>Einfarbiges Weiß sieht schnell nach Bettzeug aus</td></tr>
+      <tr><td><b>Braun oder Cognac</b></td><td>Erdtöne Ton in Ton</td><td>Zu Dunkelbraun Rosé, Hellblau, Hellgrün oder Orange; zu Cognac Royalblau oder Bordeaux</td><td>Für Kontrast deutlich hellere Töne wählen</td></tr>
+      <tr><td><b>Schwarz</b></td><td>Beige oder Grau einfarbig</td><td>Ein oder zwei gemusterte Kissen mit Schwarzanteil</td><td>Kräftiges Rot, Orange oder Gelb einfarbig wird schnell dominant</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:20px">Welche Farben im ganzen Raum zusammenpassen, zeigt der <a href="farben.html">Farb-Kombinierer</a>. Im Winter dürfen es Samt und Wolle sein, im Sommer Leinen: Wechselst du nur die Bezüge, bleiben die Innenkissen dieselben.</p>
+</div></section>
+
+<section id="fuellung"><div class="wrap narrow">
+  <h2>Füllung und Bezug.</h2>
+  <p class="lede">Eine schlaffe Füllung lässt das schönste Kissen müde aussehen.</p>
+  <div style="margin-top:28px"><table class="ltab">
+    <thead><tr><th>Füllung</th><th>Dafür</th><th>Dagegen</th></tr></thead>
+    <tbody>
+      <tr><td><b>Polyesterwatte</b></td><td>Leicht, formstabil, meist waschbar</td><td>Wirkt mit der Zeit flacher</td></tr>
+      <tr><td><b>Federn und Daunen</b></td><td>Je mehr Daunen, desto weicher; je mehr Federn, desto fester</td><td>Mehr Pflege, kann verklumpen</td></tr>
+      <tr><td><b>Schaumstoffflocken</b></td><td>Schmiegen sich an</td><td>Wollen regelmäßig aufgeschüttelt werden</td></tr>
+    </tbody>
+  </table></div>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Bezug und Inlett</dt><dd>Nimm das Innenkissen im Maß des Bezugs, also 50&nbsp;cm zu einem 50er-Bezug. Ist der Bezug zu knapp geschnitten, drückt die Füllung gegen die Nähte.</dd>
+    <dt>Verschluss</dt><dd>Ein Reißverschluss hält pralle Füllungen besser zusammen als ein Hotelverschluss zum Umschlagen.</dd>
+    <dt>Mit Kindern oder Tieren</dt><dd>Wähl Bezüge, die du abnehmen und waschen kannst.</dd>
+    <dt>Schlapp geworden?</dt><dd>Aufschütteln hilft, Schaumkissen drehst du um. Bleibt die Füllung dünn oder verklumpt, tausch nur das Innenkissen.</dd>
+  </dl>
+</div></section>
+
+<section class="band" id="pflege"><div class="wrap narrow">
+  <h2>Kissen waschen.</h2>
+  <p class="lede">Zuerst gilt immer das Pflegeetikett. Innenkissen und Bezug wäschst du getrennt.</p>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>Bezüge</h3><p>Auf links drehen, Reißverschluss schließen, mit Feinwaschmittel im Schon- oder Wollprogramm bei 30&nbsp;°C waschen. Auf dem Wäscheständer trocknen lassen. Als Faustregel alle drei bis sechs Monate.</p></li>
+    <li><h3>Füllung aus Polyester</h3><p>Normales Flüssigwaschmittel, meist 30&nbsp;°C, manche vertragen 60&nbsp;°C. An der Luft trocknen und zwischendurch aufschütteln.</p></li>
+    <li><h3>Federn und Daunen</h3><p>Daunenwaschmittel, 30&nbsp;°C, Schonprogramm, zwei bis drei Tennisbälle in die Trommel. Danach bei niedriger Temperatur im Trockner ganz trocknen, sonst in die Reinigung.</p></li>
+    <li><h3>Eingenäht oder ohne Etikett</h3><p>Nicht in die Maschine: Handwäsche lauwarm mit Feinwaschmittel oder chemische Reinigung. Füllungen wäschst du etwa alle ein bis zwei Jahre.</p></li>
+  </ol>
+  <p class="tip">Ausgediente Kissen gehören in den Restmüll, nicht in die gelbe Tonne. Größere Mengen nimmt der Wertstoffhof.</p>
+</div></section>
+
+<section id="einkauf"><div class="wrap">
+  <div class="sec-h"><h2>Kissen und Bezüge.</h2><p class="lede">Ideen für dein Sofa. Die Links führen zu einer Suche bei Amazon<span class="tag">Anzeige</span></p></div>
+  <div class="shop">
+    <h3>Bezüge</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Kissenbezug Samt 50x50 2er Set}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Samtbezüge</b><span>Warm und edel für den Winter</span><span class="chk">Achte auf: verdeckter Reißverschluss</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Kissenbezug Leinen 50x50}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Leinenbezüge</b><span>Leicht und ruhig, schön im Sommer</span><span class="chk">Achte auf: waschbar bei 30 bis 40&nbsp;°C</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Kissenbezug Bouclé 45x45}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Bouclé-Bezüge</b><span>Weiche Schlingen bringen Struktur</span><span class="chk">Achte auf: Maß passend zum Innenkissen</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Formen und Muster</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Kissenbezug 30x50 Leinen}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Längliches Kissen</b><span>30 × 50&nbsp;cm für ganz vorn</span><span class="chk">Achte auf: Innenkissen gleich mitbestellen</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Kissenbezug gestreift 50x50 Baumwolle}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Gestreifter Bezug</b><span>Ein Muster als Blickfang</span><span class="chk">Achte auf: ein Ton deines Sofas im Muster</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Strickkissen Bezug 45x45}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Strickkissen</b><span>Gemütlich in der kalten Jahreszeit</span><span class="chk">Achte auf: Pflegehinweis Wolle oder Baumwolle</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Innenkissen</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Kissenfüllung 50x50 Federn}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Federfüllung</b><span>Fest und schön bauschig</span><span class="chk">Achte auf: dichtes Inlett, damit nichts piekst</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Kissenfüllung 50x50 waschbar Polyester}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Waschbare Füllung</b><span>Pflegeleicht mit Kindern und Tieren</span><span class="chk">Achte auf: Waschtemperatur auf dem Etikett</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Kuscheldecke Strick Sofa}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Decke dazu</b><span>Über die Lehne gelegt rundet sie das Sofa ab</span><span class="chk">Achte auf: Farbe aus deinen Kissen</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="fragen"><div class="wrap narrow">
+  <h2>Häufige Fragen.</h2>
+  <div class="faq" style="margin-top:28px">
+    <details><summary>Wie viele Kissen gehören auf ein Sofa?</summary><div><p>Rechne mit ein bis zwei Kissen pro Sitzplatz: zwei bis drei auf den Zweisitzer, vier bis fünf auf den Dreisitzer und fünf bis sieben aufs Ecksofa. Du solltest dich noch anlehnen können, ohne Kissen wegzuräumen.</p></div></details>
+    <details><summary>Gerade oder ungerade Anzahl Kissen?</summary><div><p>Eine ungerade Zahl wie drei oder fünf wirkt locker und modern. Eine gerade Zahl wirkt klassisch und symmetrisch. Beides ist richtig, es kommt auf die Wirkung an, die du willst.</p></div></details>
+    <details><summary>Welche Kissengröße für das Sofa?</summary><div><p>Hinten auf dem Dreisitzer sind 50 × 50&nbsp;cm gut, auf großen Sofas und Ecksofas 60 × 60&nbsp;cm. Davor kommen kleinere Kissen mit 40 oder 45&nbsp;cm, ganz vorn gern ein längliches mit 30 × 50&nbsp;cm.</p></div></details>
+    <details><summary>Wie ordne ich Kissen auf dem Sofa an?</summary><div><p>Große Kissen hinten, kleinere davor. Für eine ruhige Wirkung legst du an beide Enden dieselben Kissen, für eine lockere legst du mehr Kissen auf eine Seite als auf die andere.</p></div></details>
+    <details><summary>Wie viele Muster darf ich mischen?</summary><div><p>Höchstens zwei. Mehr wirkt schnell unruhig. Lieber mit Oberflächen wie Samt, Leinen, Bouclé oder Strick spielen und eine Farbe in allen Kissen wiederholen.</p></div></details>
+    <details><summary>Welche Kissen passen zu einem grauen Sofa?</summary><div><p>Zu Hellgrau passen Cremeweiß und Beige, als Akzent Senfgelb oder Rostrot. Zu Dunkelgrau passen hellere Grautöne und grau-weiße Muster. Einfarbig weiße Kissen sehen auf Dunkelgrau schnell nach Bettzeug aus.</p></div></details>
+    <details><summary>Wie oft sollte man Sofakissen waschen?</summary><div><p>Die Bezüge als Faustregel alle drei bis sechs Monate, die Füllung alle ein bis zwei Jahre. Vorher aufs Pflegeetikett schauen und Bezug und Innenkissen getrennt waschen.</p></div></details>
+  </div>
+</div></section>
+
+<section id="quellen"><div class="wrap narrow">
+  <h2>Quellen.</h2>
+  <div class="src"><ol>
+    <li>BAUR: Mit Sofakissen dekorieren, Größen, Anzahl, Füllungen <a href="https://www.baur.de/magazin/kissen-ratgeber" target="_blank" rel="noopener">baur.de</a></li>
+    <li>BAUR: Sofa mit Kissen dekorieren, Farben zu grau, braun und schwarz <a href="https://www.baur.de/magazin/sofa-mit-kissendekorieren" target="_blank" rel="noopener">baur.de</a></li>
+    <li>BAUR: Sofakissen waschen und entsorgen <a href="https://www.baur.de/magazin/sofakissen-waschen" target="_blank" rel="noopener">baur.de</a></li>
+    <li>desired: So viele Kissen gehören auf dein Sofa (01.11.2026) <a href="https://www.desired.de/lifestyle/gemuetlich-oder-kissenlager-so-viele-kissen-gehoeren-auf-dein-sofa--01M66XPMT2JM148S6XPXMBSZP4" target="_blank" rel="noopener">desired.de</a></li>
+    <li>wmn: Sofakissen arrangieren, fünf Anordnungen <a href="https://wmn.de/living/home/wohnzimmer-einrichten-sofakissen-arrangieren-id786131" target="_blank" rel="noopener">wmn.de</a></li>
+    <li>Ideal Home: How many cushions should you have on your sofa? (18.11.2024) <a href="https://www.idealhome.co.uk/living-room/how-many-sofa-cushions-should-you-have" target="_blank" rel="noopener">idealhome.co.uk</a></li>
+    <li>mokebo: Welche Kissen passen auf mein Sofa? (14.08.2025) <a href="https://mokebo.de/en/blogs/news/welche-kissen-passen-auf-mein-sofa" target="_blank" rel="noopener">mokebo.de</a></li>
+    <li>kita.de: Couchkissen 80x80, Verschluss und Pflege (10.09.2026) <a href="https://www.kita.de/ratgeber/haushalt/moebel/couchkissen-80x80/" target="_blank" rel="noopener">kita.de</a></li>
+  </ol><p style="margin-top:14px">Geprüft am 23.12.2026.</p></div>
+</div></section>
+
+{{RELATED:sofa,wohnzimmer,gemuetlich}}
+
+<script>
+/* Kissen-Planer: Anzahl ruhig 2/4/6, locker 3/5/7 (Spannen der Seite). Größe hinten: unter 160 cm 45, bis 220 cm 50, darüber oder Ecksofa 60;
+   vorn eine Nummer kleiner. Farben nach der Tabelle im Abschnitt #farben. Wer Werte ändert, ändert auch den Text der Seite. */
+(function(){var $=function(i){return document.getElementById(i)};
+ function num(v){v=String(v).trim().replace(',','.');return /^\d+(\.\d+)?$/.test(v)?parseFloat(v):NaN}
+ var F={beige:{sofa:'#d9c8ad',c:[['#a8774f','Karamell','Hauptfarbe'],['#c9b79c','Sand','Ton in Ton'],['#2f5d62','Petrol','Akzent, ein bis zwei Kissen']]},
+  hgrau:{sofa:'#c4c4c0',c:[['#efe8da','Cremeweiß','Hauptfarbe'],['#9d9d98','Grau-Weiß gemustert','Ton in Ton'],['#c58b2a','Senfgelb','Akzent, ein bis zwei Kissen']]},
+  dgrau:{sofa:'#5b5d60',c:[['#8a8c8f','Grau, heller','Hauptfarbe'],['#d6cfc4','Grau-Weiß gemustert','Muster'],['#b08a63','Beige-Braun','Akzent für Wärme']]},
+  braun:{sofa:'#8a5a3a',c:[['#c7a77f','Sand','Hauptfarbe, Ton in Ton'],['#e0b8ad','Rosé','Kontrast'],['#284f8f','Royalblau','Akzent, zu Cognac']]},
+  schwarz:{sofa:'#2a2a2a',c:[['#cdbfa8','Beige','Hauptfarbe'],['#9a9a96','Grau','Ton in Ton'],['#e8e2d6','Muster mit Schwarz','Blickfang, ein bis zwei Kissen']]}};
+ function sk(B,big,sm,L,col,sofa){/* L: Liste von Gruppen [x-Anteil, [Größen...]] */
+  var W=520,s=440/Math.max(B,120),w=B*s,x0=(W-w)/2,top=12+Math.max(0,big-45)*s,seat=top+45*s,H=Math.round(seat+40*s+44),o='<svg viewBox="0 0 '+W+' '+H+'">';
+  o+='<rect x="'+x0+'" y="'+top+'" width="'+w+'" height="'+(85*s)+'" rx="'+(10*s)+'" fill="'+sofa+'" opacity=".55"/><rect x="'+(x0-14)+'" y="'+seat+'" width="'+(w+28)+'" height="'+(40*s)+'" rx="'+(8*s)+'" fill="'+sofa+'" opacity=".8"/>';
+  L.forEach(function(g){var cx=x0+g[0]*w,list=g[1],i;for(i=0;i<list.length;i++){var k=list[i],kw=k.w*s,kh=k.h*s,dx=(i-(list.length-1)/2)*kw*.45,y=seat-kh+(i+1)*6*s;
+   o+='<rect x="'+(cx-kw/2+dx)+'" y="'+y+'" width="'+kw+'" height="'+kh+'" rx="'+(kw*.18)+'" fill="'+col[k.c]+'" stroke="rgba(0,0,0,.25)" stroke-width="1"/>'}});
+  o+='<path d="M'+x0+' '+(H-22)+'H'+(x0+w)+'M'+x0+' '+(H-28)+'V'+(H-16)+'M'+(x0+w)+' '+(H-28)+'V'+(H-16)+'" stroke="var(--brass-t)" stroke-width="2"/><text x="'+(W/2)+'" y="'+(H-4)+'" text-anchor="middle">'+B+' cm</text>';
+  return o+'</svg>'}
+ function up(){var s=document.querySelector('input[name=kp-s]:checked').value,wk=document.querySelector('input[name=kp-w]:checked').value,f=F[document.querySelector('input[name=kp-f]:checked').value],
+  B=num($('kp-b').value),T=$('kp-tips');T.innerHTML='';function tip(x){var li=document.createElement('li');li.textContent=x;T.appendChild(li)}
+  var fa=$('kp-fa');fa.innerHTML=f.c.map(function(c){return '<div><i style="background:'+c[0]+'"></i><span>'+c[1]+'<small>'+c[2]+'</small></span></div>'}).join('');
+  if(!(B>=80&&B<=500)){$('kp-n').textContent='–';$('kp-ns').textContent='Kissen';$('kp-g').textContent='–';$('kp-gs').textContent='Größe';$('kp-sk').innerHTML='';tip('Bitte prüfe die Breite: 80 bis 500 cm.');return}
+  var r=wk==='r',n={2:r?2:3,3:r?4:5,e:r?6:7}[s],big=(s==='e'||B>220)?60:B<160?45:50,sm=big===60?50:40,col=[f.c[0][0],f.c[1][0],f.c[2][0]],
+   Bg={w:big,h:big,c:0},Sm={w:sm,h:sm,c:1},Ak={w:sm,h:sm,c:2},Lg={w:50,h:30,c:2},G;
+  if(s==='2')G=r?[[.2,[Bg]],[.8,[Bg]]]:[[.22,[Bg,Ak]],[.8,[{w:big,h:big,c:1}]]];
+  else if(s==='3')G=r?[[.15,[Bg,Sm]],[.85,[Bg,Sm]]]:[[.2,[Bg,{w:big,h:big,c:1},Ak]],[.82,[Bg,Lg]]];
+  else G=r?[[.12,[Bg,Sm]],[.88,[Bg,Ak]],[.5,[Bg,Sm]]]:[[.13,[Bg,{w:sm,h:sm,c:1},Ak]],[.88,[Bg,Lg]],[.5,[Bg,Sm]]];
+  $('kp-n').textContent=n+' Kissen';$('kp-ns').textContent=r?'gerade Zahl, an beiden Enden gleich':'ungerade Zahl, auf einer Seite mehr';
+  $('kp-g').textContent=big+' und '+sm+' cm';$('kp-gs').textContent='hinten '+big+' × '+big+' cm, davor '+sm+' × '+sm+' cm'+(!r&&s!=='2'?', dazu 30 × 50 cm':'');
+  $('kp-sk').innerHTML=sk(s==='e'?Math.min(B,500):B,big,sm,G,col,f.sofa);
+  tip('Große Kissen an die Lehne, die kleineren davor, leicht überlappend.');
+  if(r)tip(s==='e'?'Ein Paar an jedes Ende, ein drittes in die Ecke. Die Sitzplätze dazwischen bleiben frei zum Anlehnen.':'An beide Enden dieselben Kissen. Die Mitte bleibt frei oder bekommt später ein Akzentkissen.');
+  else tip(s==='2'?'Zwei Kissen an ein Ende, eins ans andere.':s==='3'?'Drei Kissen an ein Ende, zwei ans andere, das längliche ganz vorn.':'Drei an ein Ende, zwei in die Ecke, zwei ans andere Ende.');
+  tip('Das Akzentkissen höchstens ein- bis zweimal, '+f.c[2][1]+' passt zu deinem Sofa.');
+  if(document.querySelector('input[name=kp-f]:checked').value==='dgrau')tip('Einfarbig weiße Kissen sehen auf Dunkelgrau schnell nach Bettzeug aus.');
+  if(s!=='e'&&B>220&&s==='2')tip('Für einen Zweisitzer ist das sehr breit. Prüf, ob die Breite stimmt.');
+  if(s==='e'&&B<200)tip('Für ein Ecksofa ist das schmal. Nimm lieber 50er-Kissen hinten, sonst wird es wuchtig.');
+  tip('Kannst du dich nicht mehr anlehnen, ohne Kissen wegzuräumen, nimm eins weg.')}
+ document.querySelectorAll('.kplan input').forEach(function(x){x.addEventListener(x.type==='text'?'input':'change',up)});up()})();
+</script>
+<!--END-->
