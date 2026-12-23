@@ -481,3 +481,46 @@ window.__VTHERO='.hero.sub';
   var t=0;addEventListener('resize',function(){clearTimeout(t);t=setTimeout(fit,120)});
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);fit();
 })();
+
+/* Ergebnis-Zeilen und Live-Ergebnis (Design-Agent 23.12.2026). (1) Ergebnis-Raster [aria-live] mit Klasse ?res bekommen .zres,
+   ihre einfachen Kacheln (nur b + span) .zr, erste/letzte einer Folge .zf/.zl; site.css macht daraus am Handy Zeilen.
+   Ändert eine Eingabe einen Wert, leuchtet links an der Zeile kurz eine Messinglinie. (2) Am Handy liegt das Ergebnis oft unter
+   dem Bildschirm: Solange man im Rechner eingibt und die Ergebnisse noch darunter liegen, zeigt eine Leiste unten den ersten
+   Wert und wie viele weitere es gibt. Antippen springt zu den Ergebnissen. Bis 900 px Breite, nicht im Einbett-Modus. */
+(function(){
+  var d=document,root=d.documentElement;if(!window.MutationObserver)return;
+  var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function simple(k){return k.tagName==='DIV'&&(!k.className||/^(zr|z[fl]| )+$/.test(k.className))&&k.children.length===2&&k.children[0].tagName==='B'&&k.children[1].tagName==='SPAN'}
+  function txt(e){return e?e.textContent.replace(/\s+/g,' ').trim():''}
+  function mark(g){var K=[].slice.call(g.children),S=K.map(simple);if(S.filter(Boolean).length<2)return false;g.classList.add('zres');
+    K.forEach(function(k,i){k.classList.toggle('zr',S[i]);k.classList.toggle('zf',S[i]&&!S[i-1]);k.classList.toggle('zl',S[i]&&!S[i+1])});return true}
+  var G=[].filter.call(d.querySelectorAll('main [aria-live="polite"]'),function(g){return /^[a-z]res$/.test(g.className)&&mark(g)});
+  if(!G.length)return;
+  var P=G.map(function(g){return{g:g,c:g.parentElement}}),cur=null,tick=0,last='',bar=null,V,L;
+  if(!root.classList.contains('emb')){
+    bar=d.createElement('button');bar.type='button';bar.className='lvb';
+    bar.innerHTML='<span class="lvb-t"><span class="lvb-v"></span><span class="lvb-l"></span></span><span class="lvb-g">Ergebnis<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>';
+    d.body.appendChild(bar);V=bar.querySelector('.lvb-v');L=bar.querySelector('.lvb-l')}
+  function first(g){var z=g.querySelectorAll(':scope>.zr');for(var i=0;i<z.length;i++)if(z[i].offsetParent&&txt(z[i].children[0])&&!/^[…–-]$/.test(txt(z[i].children[0])))return{z:z[i],n:z.length};return null}
+  function fill(){var f=first(cur.g);if(!f)return false;var v=txt(f.z.children[0]);
+    if(v!==last){V.textContent=v;if(last&&!RM){bar.classList.remove('puls');void bar.offsetWidth;bar.classList.add('puls')}last=v}
+    L.textContent=txt(f.z.children[1])+(f.n>1?' · +'+(f.n-1)+' Werte':'');return true}
+  function upd(){tick=0;if(!bar)return;var vh=innerHeight,f=null;
+    if(innerWidth<=900)for(var i=0;i<P.length;i++){var p=P[i],r=p.g.getBoundingClientRect();
+      if(!r.height||!p.c.querySelector('input,select'))continue;
+      if(p.c.getBoundingClientRect().top<vh*.55&&r.top>vh-70&&first(p.g)){f=p;break}}
+    if(f!==cur){cur=f;last=''}var ok=!!(cur&&fill());
+    bar.classList.toggle('on',ok);root.classList.toggle('lvb-on',ok)}
+  function ask(){if(!tick)tick=requestAnimationFrame(upd)}
+  if(bar)bar.addEventListener('click',function(){if(!cur)return;if(d.activeElement&&d.activeElement.blur)d.activeElement.blur();
+    scrollBy({top:cur.g.getBoundingClientRect().top-90,behavior:RM?'auto':'smooth'});cur.g.tabIndex=-1;cur.g.focus({preventScroll:true})});
+  var ready=false;setTimeout(function(){ready=true},1200);
+  var mo=new MutationObserver(function(ms){ms.forEach(function(m){var g=m.target.nodeType===1?m.target:m.target.parentElement;g=g&&g.closest('.zres');if(!g)return;
+      if(m.type==='childList'&&m.target===g)mark(g);
+      var z=ready&&!RM&&m.target!==g&&(m.target.nodeType===1?m.target:m.target.parentElement).closest('.zr');
+      if(z){z.classList.add('neu');clearTimeout(z.__t);z.__t=setTimeout(function(){z.classList.remove('neu')},700)}});ask()});
+  G.forEach(function(g){mo.observe(g,{childList:true,characterData:true,subtree:true})});
+  var vv=window.visualViewport;function kb(){if(!bar)return;var k=Math.max(0,innerHeight-vv.height-vv.offsetTop);bar.style.setProperty('--kb',(vv.scale>1.05||k<80?0:k)+'px')}
+  if(vv){vv.addEventListener('resize',kb);vv.addEventListener('scroll',kb)}
+  addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);upd();
+})();
