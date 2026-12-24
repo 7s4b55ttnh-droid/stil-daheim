@@ -1,7 +1,26 @@
-<!--meta {"key":"gemuetlich","title":"Gemütlich einrichten im Winter: Licht, Textilien, Farben – Stil-Daheim","desc":"Gemütlich einrichten im Winter: warmes Licht in Inseln statt einer Deckenlampe, Textilien in Schichten, Holz und warme Farben. Mit Checkliste.","og":"assets/gemuetlich.jpg","updated":"2026-11-14","kurz":"Gemütlich wird es mit mehreren warmen Lichtquellen um 2.700&nbsp;Kelvin statt einer hellen Deckenlampe, mit geschichteten Decken, Kissen und Teppichen und mit Holz, Wolle, Leinen und Keramik. Kaltes, helles Licht wirkt ungemütlich und steril."} -->
+<!--meta {"key":"gemuetlich","title":"Gemütlich einrichten im Winter: Licht, Textilien, Farben – Stil-Daheim","desc":"Gemütlich einrichten im Winter: warmes Licht in Inseln, Textilien in Schichten, Holz und warme Farben. Mit Raumklima-Check für Temperatur, Luftfeuchte und Lüften.","og":"assets/gemuetlich.jpg","updated":"2026-12-24","kurz":"Gemütlich wird es mit mehreren warmen Lichtquellen um 2.700&nbsp;Kelvin statt einer hellen Deckenlampe, mit geschichteten Decken, Kissen und Teppichen und mit Holz, Wolle, Leinen und Keramik. Kaltes, helles Licht wirkt ungemütlich und steril. Das Umweltbundesamt empfiehlt im Wohnbereich höchstens 20&nbsp;°C, in der Küche 18&nbsp;°C und im Schlafzimmer 17&nbsp;°C; im Winter genügen fünf bis zehn Minuten Stoßlüften."} -->
 <!--HEAD-->
 <style>
 .hero.sub img{object-position:30% 55%}
+.kplan{display:grid;gap:22px;margin-top:28px}
+.kplan fieldset{border:0;margin:0;padding:0;min-width:0}
+.kplan legend{font-weight:700;margin-bottom:10px;display:block}
+.kplan .opts{display:flex;flex-wrap:wrap;gap:8px}
+.kplan .opts label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--pan);cursor:pointer;font-weight:600}
+.kplan .opts input{accent-color:var(--brass-t);width:18px;height:18px;margin:0}
+.kplan .opts label:has(input:checked){border-color:var(--brass-t);box-shadow:inset 0 0 0 1px var(--brass-t)}
+.kplan .num{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;max-width:420px}
+.kplan .num small{display:block;font-weight:400;color:var(--mut);font-size:.88rem}
+.kplan .num input{flex:none;width:5.2em;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--pan);color:var(--ink);font:inherit;font-variant-numeric:tabular-nums}
+.kres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kres>div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kres b{display:block;font-size:1.45rem;font-stretch:85%;line-height:1.1;color:var(--brass-t);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.kres span{font-size:.93rem;color:var(--mut)}
+.kres .wide{grid-column:1/-1}
+.kres .wide>b{font-size:1.05rem;color:var(--ink)}
+.ktips{margin:0;padding-left:1.2em;color:var(--mut)}
+.ktips li{margin:4px 0}
+@media (max-width:640px){.kres{grid-template-columns:minmax(0,1fr)}}
 </style>
 <!--MAIN-->
 <div class="hero sub">
@@ -9,7 +28,7 @@
   <div class="wrap">
     <h1>Gemütlich einrichten im Winter</h1>
     <p>Warmes Licht, weiche Stoffe, Holz und ein Platz zum Lesen. So wird deine Wohnung in der dunklen Jahreszeit zum Rückzugsort, ohne neu einzurichten.</p>
-    <div class="btns"><a class="btn" href="#schritte">So geht's</a><a class="btn ghost" href="#checkliste">Zur Checkliste</a></div>
+    <div class="btns"><a class="btn" href="#schritte">So geht's</a><a class="btn ghost" href="#klima">Raumklima-Check</a></div>
   </div>
 </div>
 
@@ -36,6 +55,38 @@
   </dl>
 </div></section>
 
+<section id="klima"><div class="wrap narrow">
+  <h2>Der Raumklima-Check.</h2>
+  <p class="lede">Gemütlich ist es nur, wenn Wärme und Luft stimmen. Lies Thermometer und Hygrometer ab und trag die Werte ein.</p>
+  <div class="kplan">
+    <fieldset><legend>Welcher Raum?</legend><div class="opts">
+      <label><input type="radio" name="rk-r" value="w" checked> Wohnzimmer</label>
+      <label><input type="radio" name="rk-r" value="s"> Schlafzimmer</label>
+      <label><input type="radio" name="rk-r" value="k"> Küche</label>
+      <label><input type="radio" name="rk-r" value="b"> Bad</label>
+      <label><input type="radio" name="rk-r" value="f"> Flur</label>
+    </div></fieldset>
+    <label class="num"><span>Temperatur jetzt<small>in °C, vom Thermometer</small></span><input id="rk-t" type="text" inputmode="decimal" autocomplete="off" value="22" aria-label="Temperatur in Grad Celsius"></label>
+    <label class="num"><span>Luftfeuchte jetzt<small>in Prozent, vom Hygrometer, leer lassen geht auch</small></span><input id="rk-h" type="text" inputmode="decimal" autocomplete="off" value="55" aria-label="Relative Luftfeuchte in Prozent"></label>
+    <fieldset><legend>Wie ist die Wohnung gedämmt?</legend><div class="opts">
+      <label><input type="radio" name="rk-d" value="g" checked> Gut oder neu</label>
+      <label><input type="radio" name="rk-d" value="s"> Altbau, kaum gedämmt</label>
+    </div></fieldset>
+    <div class="kres" aria-live="polite">
+      <div><b id="rk-z"></b><span id="rk-zs"></span></div>
+      <div><b id="rk-hz"></b><span id="rk-hs"></span></div>
+      <div class="wide"><b>Das kannst du tun</b><ul class="ktips" id="rk-tips"></ul></div>
+    </div>
+  </div>
+  <p class="tip">So rechnet der Check: Für Wohnzimmer, Küche und Schlafzimmer nimmt er die Empfehlung des Umweltbundesamts (20, 18 und 17&nbsp;°C), für Bad und Flur die Spannen von EnBW (22 bis 24 und 16 bis 18&nbsp;°C). Als gute Luftfeuchte gelten 40 bis 60&nbsp;Prozent, im kaum gedämmten Altbau im Winter unter 50&nbsp;Prozent. Ein halbes Grad Abweichung wertet er als passend. Der Check speichert nichts.</p>
+  <dl class="kv" style="margin-top:24px">
+    <dt>Stoßlüften</dt><dd>Mehrmals am Tag die Fenster ganz öffnen, im Winter fünf bis zehn Minuten. Dreh die Heizung dabei ab. Gekippte Fenster kühlen nur die Wand aus.</dd>
+    <dt>Thermostat</dt><dd>Die mittlere Stufe, meist die 3, entspricht etwa 20&nbsp;°C. Nachts oder wenn du ein paar Stunden weg bist, reichen etwa 18&nbsp;°C.</dd>
+    <dt>Nach dem Duschen</dt><dd>Badtür zu und direkt nach draußen lüften, damit die feuchte Luft nicht in die kühleren Räume zieht.</dd>
+    <dt>Hygrometer</dt><dd>Häng es in einen Wohnraum, nicht in Bad oder Küche. Dort schwankt die Feuchte beim Kochen und Duschen stark.</dd>
+  </dl>
+</div></section>
+
 {{FIG:gemuetlich-2|Leseecke am Winterabend mit Sessel, Schaffell, Wolldecke, Stehleuchte und einer Tasse Tee|Eine Leseecke braucht wenig: einen Sessel, Licht von der Seite und eine Ablage für die Tasse.}}
 
 <section id="checkliste"><div class="wrap narrow">
@@ -55,6 +106,7 @@
       <a class="item" href="{{amz:Schaffell Lammfell}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Fell</b><span>Über die Sessellehne oder vors Sofa</span><span class="chk">Achte auf: Herkunft und Gerbung auf dem Etikett</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
       <a class="item" href="{{amz:Lichterkette Fenster warmweiß Timer}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Lichterkette fürs Fenster</b><span>Warmes Licht in der dunklen Ecke</span><span class="chk">Achte auf: LED, Timer und ein Prüfzeichen wie VDE oder GS</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
       <a class="item" href="{{amz:Korb geflochten Decken Aufbewahrung}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Geflochtener Korb</b><span>Für Decken und Kissen</span><span class="chk">Achte auf: Groß genug für zwei Decken</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Thermometer Hygrometer digital innen}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Thermometer mit Hygrometer</b><span>Zeigt Wärme und Luftfeuchte</span><span class="chk">Achte auf: Gut lesbare Anzeige, Werte für Feuchte in Prozent</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
       <a class="item" href="{{amz:Duftkerze Zimt Vanille}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Duftkerze</b><span>Zimt, Vanille oder Kiefer</span><span class="chk">Achte auf: Nie unbeaufsichtigt brennen lassen</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
     </div>
   </div>
@@ -65,6 +117,9 @@
   <div class="faq" style="margin-top:28px">
     <details><summary>Was macht einen Raum gemütlich?</summary><div><p>Warmes Licht aus mehreren Quellen, weiche Textilien, natürliche Materialien wie Holz und Wolle und ein paar persönliche Dinge. Kaltes, helles Licht von oben wirkt dagegen schnell steril.</p></div></details>
     <details><summary>Welche Lichtfarbe ist gemütlich?</summary><div><p>Warmweiß um 2.700&nbsp;Kelvin. Die Zahl steht auf der Packung des Leuchtmittels. Mehr dazu unter <a href="licht.html">Licht planen</a>.</p></div></details>
+    <details><summary>Wie warm sollte es im Wohnzimmer sein?</summary><div><p>Das Umweltbundesamt empfiehlt im Wohnbereich möglichst nicht mehr als 20&nbsp;°C, in der Küche 18&nbsp;°C und im Schlafzimmer 17&nbsp;°C. Jedes Grad weniger spart Heizenergie. Mit Decke, Fell und warmem Licht fühlt sich das gemütlicher an, als es klingt.</p></div></details>
+    <details><summary>Welche Luftfeuchtigkeit ist im Winter richtig?</summary><div><p>Als ideal gelten 40 bis 60&nbsp;Prozent relative Luftfeuchte. In schlecht gedämmten Wohnungen sollte sie im Winter laut Umweltbundesamt im Normalfall unter 50&nbsp;Prozent liegen, sonst droht Schimmel an kalten Wänden. Prüf deine Werte im <a href="#klima">Raumklima-Check</a>.</p></div></details>
+    <details><summary>Wie lange lüften im Winter?</summary><div><p>Fünf bis zehn Minuten Stoßlüften mit ganz geöffnetem Fenster, mehrmals am Tag. Die Heizung drehst du dabei ab. Dauerhaft gekippte Fenster lassen viel Wärme hinaus und tauschen die Luft kaum aus.</p></div></details>
     <details><summary>Geht das auch zur Miete?</summary><div><p>Ja, fast alles hier kommt ohne Bohren aus: Stehleuchten, Lichterketten, Decken, Kissen und Teppiche. Was sonst erlaubt ist, steht unter <a href="mieten.html">Schöner wohnen zur Miete</a>.</p></div></details>
     <details><summary>Passt Hygge zu meinem Stil?</summary><div><p>Hygge kommt aus Dänemark und passt besonders gut zum <a href="skandinavisch.html">skandinavischen Stil</a>, die Tipps funktionieren aber in jeder Wohnung.</p></div></details>
   </div>
@@ -76,7 +131,10 @@
     <li>immowelt: So machst du deine Wohnung hyggelig, 5 einfache Tricks (16.10.2025) <a href="https://www.immowelt.de/ratgeber/news/so-machst-du-deine-wohnung-hyggelig-5-einfache-tricks-fuer-mehr-gemuetlichkeit" target="_blank" rel="noopener">immowelt.de</a></li>
     <li>toom: Hygge, so wird dein Zuhause gemütlich <a href="https://toom.de/selbermachen/wohnen-haushalt/raumgestaltung/hygge/" target="_blank" rel="noopener">toom.de</a></li>
     <li>Verbraucherzentrale Niedersachsen: Weniger heizen ohne Schimmelbildung (Stand 24.06.2026) <a href="https://www.verbraucherzentrale-niedersachsen.de/themen/energie-wohnen/weniger-heizen-ohne-schimmelbildung" target="_blank" rel="noopener">verbraucherzentrale-niedersachsen.de</a></li>
-  </ol><p style="margin-top:14px">Geprüft am 04.11.2026.</p></div>
+    <li>Umweltbundesamt: Richtiges Heizen schützt das Klima und den Geldbeutel (zuletzt aktualisiert 14.12.2026) <a href="https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/heizen-bauen/heizen-raumtemperatur" target="_blank" rel="noopener">umweltbundesamt.de</a></li>
+    <li>EnBW: Raumklima, optimale Raumtemperatur und Luftfeuchtigkeit finden (17.04.2026) <a href="https://www.enbw.com/blog/wohnen/energie-sparen/das-optimale-raumklima/" target="_blank" rel="noopener">enbw.com</a></li>
+    <li>AOK: Raumklima, was Sie für gesunde Innenluft tun können (18.03.2021, Hygrometer nicht in Bad oder Küche) <a href="https://www.aok.de/pk/magazin/nachhaltigkeit/gesundes-wohnen/raumklima-was-sie-fuer-gesunde-innenluft-tun-koennen/" target="_blank" rel="noopener">aok.de</a></li>
+  </ol><p style="margin-top:14px">Quellen 1 bis 3 geprüft am 04.11.2026, Quellen 4 bis 6 geprüft am 24.12.2026.</p></div>
 </div></section>
 
 <section class="sis"><div class="wrap narrow"><a class="sis-a" href="https://strom-daheim.de/heizluefter.html"><span class="sis-k">Von unserer Schwesterseite Strom-Daheim</span><b>Heizlüfter und Elektroheizung →</b><span>Was Heizen mit Strom wirklich kostet und wann es sich lohnt.</span></a></div></section>
@@ -86,4 +144,21 @@
 /* Checkliste, gespeichert nur im Browser */
 document.addEventListener('DOMContentLoaded',()=>{const L=[['Deckenlampe abends aus, Steh- und Tischleuchten an','Mehrere kleine Lichtinseln statt einer hellen Quelle.'],['Leuchtmittel auf Warmweiß umstellen','Um 2.700 Kelvin, steht auf der Packung.'],['Decken und Kissen aufs Sofa','Verschiedene Stoffe übereinander.'],['Weichen Teppich oder Fell auslegen','Warme Füße machen viel aus.'],['Eine Leseecke einrichten','Sessel, Leuchte, Decke, Bücher.'],['Etwas Holz, Keramik oder Korb dazu','Naturmaterialien wirken warm.'],['Heizkörper frei räumen','Kein Sofa und kein Vorhang direkt davor.'],['Ein paar persönliche Dinge zeigen','Fotos, Erinnerungen, Lieblingsbücher.']];
 sdChecklist('ck',L,'sdgm',{verb:'erledigt',done:'Alles erledigt. Mach es dir gemütlich!'})});
+/* Raumklima-Check, speichert nichts */
+document.addEventListener('DOMContentLoaded',()=>{const $=i=>document.getElementById(i),R={w:[20,20,'Wohnzimmer','Empfehlung des Umweltbundesamts: möglichst nicht mehr als 20 °C.'],s:[17,17,'Schlafzimmer','Empfehlung des Umweltbundesamts: 17 °C.'],k:[18,18,'Küche','Empfehlung des Umweltbundesamts: 18 °C.'],b:[22,24,'Bad','Spanne nach EnBW: 22 bis 24 °C.'],f:[16,18,'Flur','Spanne nach EnBW: 16 bis 18 °C.']};
+const v=n=>{const x=parseFloat(String($(n).value).replace(',','.'));return isFinite(x)?x:null},r=n=>(document.querySelector('input[name="'+n+'"]:checked')||{}).value,f=x=>String(Math.round(x*10)/10).replace('.',',');
+function go(){const q=R[r('rk-r')],t=v('rk-t'),h=v('rk-h'),alt=r('rk-d')==='s',T=[];const ziel=q[0]===q[1]?f(q[0])+' °C':f(q[0])+' bis '+f(q[1])+' °C';
+let zs=q[3];if(t===null||t<5||t>35){$('rk-z').textContent=ziel;zs='Trag eine Temperatur zwischen 5 und 35 °C ein. '+q[3];}
+else{$('rk-z').textContent=ziel;const d=t>q[1]+.5?t-q[1]:t<q[0]-.5?t-q[0]:0;
+if(d>0){zs='Jetzt '+f(t)+' °C, also '+f(d)+' Grad wärmer als nötig. '+q[3];T.push('Dreh das Thermostat etwas zurück. Die mittlere Stufe, meist die 3, entspricht etwa 20 °C.');T.push('Leg eine Decke bereit und mach Steh- und Tischleuchten an: Warmes Licht und weiche Stoffe machen ein kühleres Zimmer gemütlich.');}
+else if(d<0){zs='Jetzt '+f(t)+' °C, also '+f(-d)+' Grad kühler als empfohlen. '+q[3];T.push('Prüf, ob Sofa, Vorhang oder Möbel vor dem Heizkörper stehen. Die Wärme muss frei in den Raum.');T.push('Abends Rollläden und Vorhänge schließen, das hält Wärme im Raum.');}
+else{zs='Jetzt '+f(t)+' °C: passt. '+q[3];}}
+$('rk-zs').textContent=zs;const lim=alt?50:60;
+if(h===null||h<=0||h>100){$('rk-hz').textContent=alt?'40 bis 50 %':'40 bis 60 %';$('rk-hs').textContent='Mit einem Hygrometer siehst du die Luftfeuchte. Trag den Wert ein, dann bewertet der Check ihn.';}
+else if(h>lim){$('rk-hz').textContent=f(h)+' %: zu feucht';$('rk-hs').textContent=alt?'Im kaum gedämmten Altbau sollte die Feuchte im Winter unter 50 % liegen, sonst droht Schimmel an kalten Wänden.':'Über 60 % wird es stickig, an kalten Stellen droht Schimmel.';T.push('Jetzt Stoßlüften: Fenster ganz auf, fünf bis zehn Minuten, Heizung dabei abdrehen. Mehrmals am Tag wiederholen.');T.push('Wäsche möglichst nicht in diesem Raum trocknen und nach dem Duschen die Badtür schließen.');}
+else if(h<40){$('rk-hz').textContent=f(h)+' %: eher trocken';$('rk-hs').textContent='Unter 40 % trocknen Schleimhäute leicht aus. Ideal sind 40 bis 60 %.';T.push('Kurz und kräftig lüften statt lange kippen, und nicht wärmer heizen als nötig: Warme Heizungsluft ist trockener.');T.push('Zimmerpflanzen geben etwas Feuchte ab. Welche den Winter gut schaffen, steht bei den Zimmerpflanzen.');}
+else{$('rk-hz').textContent=f(h)+' %: gut';$('rk-hs').textContent=alt?'Im Altbau ist das im Winter ein guter Wert. Behalt ihn im Auge, wenn es draußen sehr kalt wird.':'Zwischen 40 und 60 % fühlst du dich wohl.';}
+if(!(h>lim))T.push('Lüften im Winter: mehrmals am Tag fünf bis zehn Minuten mit ganz geöffnetem Fenster.');
+$('rk-tips').innerHTML='';T.forEach(x=>{const li=document.createElement('li');li.textContent=x;$('rk-tips').appendChild(li)});}
+document.querySelectorAll('#klima input').forEach(i=>i.addEventListener('input',go));document.querySelectorAll('#klima input[type=radio]').forEach(i=>i.addEventListener('change',go));go();});
 </script>
