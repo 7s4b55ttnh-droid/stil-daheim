@@ -93,6 +93,7 @@ GRID = [('index.html#stil-finder', 'Welcher Stil passt zu mir?', 'Der Stil-Finde
         ('flur.html', 'Flur und Eingang einrichten', 'Maße, Garderobe, Licht, Flur-Check', 'flur', 'flur'),
         ('ausmisten.html', 'Wohnung ausmisten', 'Vier Kisten, Ausmist-Planer, wohin damit', 'ausmisten', 'ausmisten'),
         ('winterdeko.html', 'Winterdeko nach Weihnachten', 'Was bleibt, was geht, Deko-Check', 'winterdeko', 'winterdeko'),
+        ('raumteiler.html', 'Raumteiler', 'Raumteiler-Finder, Maße, ohne Bohren', 'raumteiler', 'raumteiler'),
         ('kissen.html', 'Sofakissen kombinieren', 'Kissen-Planer, Größen, Anzahl, Farben', 'kissen', 'kissen'),
         ('erste-wohnung.html', 'Erste eigene Wohnung einrichten', 'Einzugs-Planer, Kosten, Mengen, Checkliste', 'erste-wohnung', 'erste-wohnung'),
         ('bett.html', 'Bett kaufen', 'Bett-Finder, Größe, Höhe, Matratze', 'bett', 'bett'),
@@ -264,6 +265,7 @@ AWIN_SEITEN = {
     'arbeitsecke': [LW('Tischlampen', 'innenleuchten/tischlampen')],
     'mieten': [LW('Stehlampen', 'innenleuchten/stehlampen'), TP('Teppiche', 'teppiche')],
     'vorhaenge': [OTTO('Vorhänge', 'vorhänge')],
+    'raumteiler': [OTTO('Raumteiler', 'raumteiler'), OTTO('Paravents', 'paravent'), OTTO('Regale', 'regal')],
     'kissen': [OTTO('Kissenbezüge', 'kissenbezug'), OTTO('Dekokissen', 'dekokissen'), OTTO('Kuscheldecken', 'kuscheldecke')],
     'erste-wohnung': [OTTO('Betten', 'bett'), OTTO('Matratzen', 'matratze'), LW('Stehlampen', 'innenleuchten/stehlampen')],
     'bett': [OTTO('Betten', 'bett'), OTTO('Matratzen', 'matratze'), INH('Betten und Matratzen', 'schlafen/betten-matratzen')],
@@ -431,7 +433,7 @@ def fig(name, alt, cap):
 
 # Themen für die Filter auf der Startseite ({{ALLE}}). Neue Seite: Schlüssel hier eintragen (auch mehrere Themen, mit Leerzeichen).
 KAT = {'wohnideen': 'stile', 'stile': 'stile', 'vintage': 'stile', 'modern': 'stile', 'skandinavisch': 'stile', 'japandi': 'stile', 'industrial': 'stile', 'boho': 'stile', 'landhaus': 'stile',
-       'kleine-raeume': 'raum', 'wohnzimmer': 'raum', 'esszimmer': 'raum', 'gaestezimmer': 'raum saison', 'vorhaenge': 'raum licht', 'schlafzimmer': 'raum', 'flur': 'raum', 'arbeitsecke': 'raum werkzeug', 'kaffee': 'raum', 'kaffee-rezepte': 'raum', 'tee': 'raum', 'matcha': 'raum', 'mieten': 'raum', 'ausmisten': 'raum saison', 'kueche': 'raum werkzeug', 'bad': 'raum werkzeug', 'kinderzimmer': 'raum werkzeug', 'teppich': 'raum werkzeug', 'sofa': 'raum werkzeug', 'regal': 'raum werkzeug', 'kleiderschrank': 'raum werkzeug', 'bett': 'raum werkzeug', 'erste-wohnung': 'raum werkzeug', 'kissen': 'raum werkzeug',
+       'kleine-raeume': 'raum', 'wohnzimmer': 'raum', 'esszimmer': 'raum', 'gaestezimmer': 'raum saison', 'vorhaenge': 'raum licht', 'schlafzimmer': 'raum', 'flur': 'raum', 'arbeitsecke': 'raum werkzeug', 'kaffee': 'raum', 'kaffee-rezepte': 'raum', 'tee': 'raum', 'matcha': 'raum', 'mieten': 'raum', 'ausmisten': 'raum saison', 'kueche': 'raum werkzeug', 'bad': 'raum werkzeug', 'kinderzimmer': 'raum werkzeug', 'teppich': 'raum werkzeug', 'sofa': 'raum werkzeug', 'regal': 'raum werkzeug', 'kleiderschrank': 'raum werkzeug', 'bett': 'raum werkzeug', 'erste-wohnung': 'raum werkzeug', 'kissen': 'raum werkzeug', 'raumteiler': 'raum werkzeug',
        'farben': 'licht', 'wandfarben': 'licht', 'licht': 'licht', 'gemuetlich': 'licht saison',
        'weihnachten': 'saison', 'tischdeko': 'saison', 'adventskranz': 'saison', 'weihnachtsbaum': 'saison', 'fensterdeko': 'saison licht', 'silvester': 'saison', 'geschenke': 'saison', 'black-friday': 'saison', 'pflanzen': 'saison raum', 'winterdeko': 'saison',
        'rechner': 'werkzeug', 'raumplaner': 'werkzeug raum', 'bilderwand': 'werkzeug raum', 'farbpalette': 'werkzeug stile', 'wandfarbe-testen': 'werkzeug licht', 'lexikon': 'stile licht'}
@@ -509,6 +511,7 @@ LOOK_TIPP = {
     'licht': 'Plane Licht in drei Ebenen: Grundlicht, Arbeitslicht und Akzentlicht für die Stimmung.',
     'modern': 'Wenige gute Stücke, geschlossener Stauraum und ein warmer Akzent auf ruhiger Basis.',
     'pflanzen': 'Im Winter gehören Zimmerpflanzen nah ans Fenster. Gegossen wird erst, wenn die Erde trocken ist.',
+    'raumteiler': 'Neben dem Raumteiler etwa 70&nbsp;cm Durchgang frei lassen, offene Fächer lassen Licht durch.',
     'kissen': 'Große Kissen stehen hinten, kleinere davor. Zwei bis drei Farben und höchstens zwei Muster halten das Sofa ruhig.',
     'erste-wohnung': 'Für die erste Nacht reichen Matratze, Bettzeug und eine Lampe mit Stecker. Schrank und Sofa haben Zeit.',
     'bett': 'Die Matratze sollte mindestens 20&nbsp;cm länger sein als du. Neben dem Bett sind 80&nbsp;cm Platz bequem.',

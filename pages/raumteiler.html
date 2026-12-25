@@ -1,0 +1,262 @@
+<!--meta {"key": "raumteiler", "title": "Raumteiler: Ideen, Maße und Lösungen ohne Bohren – Stil-Daheim", "desc": "Raumteiler für Wohnung und Einzimmer-Apartment: Regal, Vorhang oder Paravent, dazu 70 cm Durchgang frei lassen. Der Raumteiler-Finder zeigt, was passt.", "og": "assets/raumteiler.jpg", "updated": "2026-12-25", "kurz": "Für Stauraum nimmst du ein offenes Regal, zum Schlafen einen Vorhang an Deckenschiene oder Klemmstange, für die Arbeitsecke einen Paravent. Lass neben dem Raumteiler etwa 70 cm Durchgang frei. Steht der Teiler vor dem einzigen Fenster, muss er Licht durchlassen. Hohe Regale sicherst du gegen Kippen."} -->
+<!--HEAD-->
+<style>
+.hero.sub img{object-position:55% 50%}
+.kplan{display:grid;gap:22px;margin-top:28px}
+.kplan fieldset{border:0;margin:0;padding:0;min-width:0}
+.kplan legend{font-weight:700;margin-bottom:10px;display:block}
+.kplan .opts{display:flex;flex-wrap:wrap;gap:8px}
+.kplan .opts label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--pan);cursor:pointer;font-weight:600}
+.kplan .opts input{accent-color:var(--brass-t);width:18px;height:18px;margin:0}
+.kplan .opts label:has(input:checked){border-color:var(--brass-t);box-shadow:inset 0 0 0 1px var(--brass-t)}
+.kplan .num{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;max-width:420px}
+.kplan .num small{display:block;font-weight:400;color:var(--mut);font-size:.88rem}
+.kplan .num input{flex:none;width:5.2em;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--pan);color:var(--ink);font:inherit;font-variant-numeric:tabular-nums}
+.kres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kres>div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kres b{display:block;font-size:1.45rem;font-stretch:85%;line-height:1.1;color:var(--brass-t);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.kres span{font-size:.93rem;color:var(--mut)}
+.kres .wide{grid-column:1/-1}
+.kres .wide>b{font-size:1.05rem;color:var(--ink)}
+.ksk svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.ksk svg text{font:600 13px Archivo,sans-serif;fill:currentColor}
+.ktips{margin:0;padding-left:1.2em;color:var(--mut)}
+.ktips li{margin:4px 0}
+@media (max-width:640px){.ksk svg text{font-size:19px}.kres{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!--MAIN-->
+<div class="hero sub">
+  {{HERO:raumteiler|Altbau-Einzimmerwohnung am Abend mit offenem Eichenregal als Raumteiler zwischen Wohnbereich mit beigem Sofa und Schlafbereich mit Leinenbett}}
+  <div class="wrap">
+    <h1>Raumteiler: Ideen, Maße und Lösungen ohne Bohren</h1>
+    <p>Ein Raumteiler macht aus einem Zimmer zwei Bereiche, ganz ohne Mauer. Regal, Vorhang, Paravent oder Pflanzen: Welcher passt, hängt davon ab, was du abtrennen willst und wie viel Licht durchkommen soll. Der Raumteiler-Finder hilft dir beim Aussuchen.</p>
+    <div class="btns"><a class="btn" href="#finder">Zum Raumteiler-Finder</a><a class="btn ghost" href="#ohne-bohren">Ohne Bohren</a></div>
+  </div>
+</div>
+
+<section class="band" id="finder"><div class="wrap narrow">
+  <h2>Der Raumteiler-Finder.</h2>
+  <p class="lede">Sag, was du abtrennen willst. Der Finder schlägt einen Raumteiler vor und rechnet die Maße.</p>
+  <div class="kplan">
+    <fieldset><legend>Was willst du abtrennen?</legend><div class="opts">
+      <label><input type="radio" name="rt-z" value="schlaf" checked> Schlafbereich</label>
+      <label><input type="radio" name="rt-z" value="arbeit"> Arbeitsecke</label>
+      <label><input type="radio" name="rt-z" value="essen"> Essbereich</label>
+      <label><input type="radio" name="rt-z" value="eingang"> Eingang</label>
+    </div></fieldset>
+    <fieldset><legend>Wie stark soll er trennen?</legend><div class="opts">
+      <label><input type="radio" name="rt-b" value="ja" checked> Blickdicht</label>
+      <label><input type="radio" name="rt-b" value="nein"> Nur andeuten</label>
+    </div></fieldset>
+    <fieldset><legend>Brauchst du Stauraum?</legend><div class="opts">
+      <label><input type="radio" name="rt-s" value="ja"> Ja</label>
+      <label><input type="radio" name="rt-s" value="nein" checked> Nein</label>
+    </div></fieldset>
+    <fieldset><legend>Hat der hintere Bereich ein eigenes Fenster?</legend><div class="opts">
+      <label><input type="radio" name="rt-f" value="ja"> Ja</label>
+      <label><input type="radio" name="rt-f" value="nein" checked> Nein</label>
+    </div></fieldset>
+    <fieldset><legend>Ohne Bohren?</legend><div class="opts">
+      <label><input type="radio" name="rt-m" value="ja" checked> Ja, zur Miete</label>
+      <label><input type="radio" name="rt-m" value="nein"> Bohren ist okay</label>
+    </div></fieldset>
+    <label class="num"><span>Breite, die du teilen willst<small>in cm, von Wand zu Wand</small></span><input id="rt-w" type="text" inputmode="decimal" autocomplete="off" value="320" aria-label="Breite in Zentimetern"></label>
+    <label class="num"><span>Raumhöhe<small>in cm, vom Boden bis zur Decke</small></span><input id="rt-h" type="text" inputmode="decimal" autocomplete="off" value="270" aria-label="Raumhöhe in Zentimetern"></label>
+    <div class="kres" aria-live="polite">
+      <div class="wide"><b id="rt-t"></b><span id="rt-ts"></span></div>
+      <div><b id="rt-br"></b><span id="rt-brs"></span></div>
+      <div><b id="rt-ho"></b><span id="rt-hos"></span></div>
+      <div class="wide ksk" id="rt-sk" aria-hidden="true"></div>
+      <div class="wide"><b>Darauf achtest du</b><ul class="ktips" id="rt-tips"></ul></div>
+    </div>
+  </div>
+  <p class="tip">So rechnet der Finder: Er lässt 70&nbsp;cm Durchgang frei, so viel wie ein Laufweg zwischen Möbeln braucht. Ein Vorhang braucht das 1,5- bis 2-Fache seiner Breite an Stoff und endet 1 bis 2&nbsp;cm über dem Boden. Die Zuordnung der Raumteiler zu den Zwecken und die Höhe für halbhohe Teiler (etwa 80 bis 120&nbsp;cm) sind unser Vorschlag, keine Norm.</p>
+</div></section>
+
+<section id="arten"><div class="wrap narrow">
+  <h2>Welcher Raumteiler wofür?</h2>
+  <p class="lede">Jeder Raumteiler hat eine Stärke. Die Frage ist, was dir am wichtigsten ist: Sichtschutz, Licht oder Stauraum.</p>
+  <div style="margin-top:28px"><table class="ltab">
+    <thead><tr><th>Raumteiler</th><th>Gut für</th><th>Licht</th><th>Ohne Bohren</th></tr></thead>
+    <tbody>
+      <tr><td><b>Offenes Regal</b></td><td>Wohn- und Essbereich, Schlafbereich mit Stauraum</td><td>Kommt durch die offenen Fächer</td><td>Ja, halbhoch. Hohe Regale gegen Kippen sichern.</td></tr>
+      <tr><td><b>Schrank oder Regal mit Rückwand</b></td><td>Ankleide, Schlafbereich</td><td>Schluckt viel Licht</td><td>Nur gesichert</td></tr>
+      <tr><td><b>Vorhang</b></td><td>Schlafbereich, Gästebett</td><td>Heller, dünner Stoff lässt Licht durch</td><td>Mit Klemm- oder Spannstange</td></tr>
+      <tr><td><b>Paravent</b></td><td>Arbeitsecke, Ankleide</td><td>Viele Modelle lassen Licht durch</td><td>Ja, steht frei</td></tr>
+      <tr><td><b>Pflanzen</b></td><td>Bereiche andeuten, Wohnzimmer</td><td>Luftig, brauchen aber selbst Licht</td><td>Ja</td></tr>
+      <tr><td><b>Sofa oder Sideboard</b></td><td>Wohn- und Essbereich</td><td>Bleibt fast unverändert</td><td>Ja</td></tr>
+      <tr><td><b>Teppich</b></td><td>Bereiche optisch zusammenfassen</td><td>Kein Einfluss</td><td>Ja</td></tr>
+      <tr><td><b>Schiebe- oder Glaswand</b></td><td>Feste Trennung</td><td>Glas lässt am meisten Licht durch</td><td>Nein, braucht Deckenschiene</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:20px">Faustregel: Je kleiner der Raum, desto leichter und luftiger sollte der Raumteiler sein. Ein deckenhohes, geschlossenes Möbel teilt zwar am stärksten, macht kleine Räume aber eng und dunkel. Raumteiler müssen nicht bis zur Decke reichen: Oft genügt ein halbhohes Regal, das den Blick lenkt.</p>
+</div></section>
+
+<section class="band" id="masse"><div class="wrap narrow">
+  <h2>Die wichtigsten Maße.</h2>
+  <p class="lede">Bevor du kaufst, miss zwei Dinge: die Breite von Wand zu Wand und die Raumhöhe.</p>
+  <div class="masse" style="margin-top:28px">
+    <div><b>70&nbsp;cm</b><span>Durchgang neben dem Raumteiler frei lassen</span></div>
+    <div><b>1,5–2×</b><span>so viel Stoff wie die Breite des Vorhangs</span></div>
+    <div><b>1–2&nbsp;cm</b><span>Abstand zwischen Vorhang und Boden</span></div>
+    <div><b>80–120&nbsp;cm</b><span>halbhoch, wenn du nur andeuten willst (unser Vorschlag)</span></div>
+  </div>
+  <p style="margin-top:20px">Für Klemm- und Spannstangen zählt die Raumhöhe genau: Jede Stange hat einen Spannbereich, und deine Raumhöhe muss darin liegen. Im Altbau sind die Decken oft höher, das schaffen nicht alle Modelle. Wie du Laufwege im ganzen Zimmer planst, zeigt der <a href="raumplaner.html">Raumplaner</a>.</p>
+</div></section>
+
+<section id="schritte"><div class="wrap narrow">
+  <h2>In fünf Schritten zum Raumteiler.</h2>
+  <p class="lede">Erst die Bereiche, dann das Möbel.</p>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>Bereiche festlegen</h3><p>Was passiert wo? Schlafen gehört in den ruhigsten Teil des Zimmers, möglichst weg von der Tür. Die Arbeitsecke braucht Tageslicht, der Essbereich die Nähe zur Küche.</p></li>
+    <li><h3>Licht prüfen</h3><p>Hat nur ein Bereich ein Fenster, muss der Raumteiler Licht durchlassen: offene Regale ohne Rückwand oder dünner, heller Stoff. Ein zusätzliches Möbel im Raum schluckt sonst viel Tageslicht.</p></li>
+    <li><h3>Durchgang planen</h3><p>Der Raumteiler läuft nicht von Wand zu Wand. Lass etwa 70&nbsp;cm frei, damit du bequem in den hinteren Bereich kommst.</p></li>
+    <li><h3>Raumteiler wählen</h3><p>Brauchst du Stauraum, nimm ein Regal. Brauchst du Sichtschutz zum Schlafen, einen Vorhang. Willst du flexibel bleiben, einen Paravent, den du wegklappen kannst.</p></li>
+    <li><h3>Mit Teppich und Licht verbinden</h3><p>Ein eigener Teppich und eine eigene Leuchte für jeden Bereich machen die Trennung deutlicher, auch ohne Wand.</p></li>
+  </ol>
+</div></section>
+
+{{FIG:raumteiler-2|Halb zugezogener heller Leinenvorhang vor einem Schlafbereich, dahinter ein Bett und warmes Lampenlicht|Ein heller Leinenvorhang trennt den Schlafbereich ab und lässt trotzdem Licht durch.}}
+
+<section class="band" id="ohne-bohren"><div class="wrap narrow">
+  <h2>Raumteiler ohne Bohren.</h2>
+  <p class="lede">Zur Miete kommst du ganz ohne Löcher in Decke und Wand aus.</p>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Klemm- oder Spannstange</dt><dd>Wird zwischen Boden und Decke oder zwischen zwei Wänden verspannt. Daran hängst du einen Vorhang. Achte auf den Spannbereich und auf Gummikappen, die nichts beschädigen.</dd>
+    <dt>Freistehende Regale</dt><dd>Halbhohe Regale und Sideboards stehen sicher von allein. Hohe, schmale Regale können kippen: Stell sie mit einer Schmalseite an die Wand und sichere sie dort mit dem Kippschutz, oder nimm ein Regal, das du zur Decke hin verspannen kannst.</dd>
+    <dt>Paravent</dt><dd>Steht frei, lässt sich zusammenklappen und wandert mit, wenn du umziehst.</dd>
+    <dt>Pflanzen</dt><dd>Große Pflanzen in schweren Kübeln oder ein Regal voller Pflanzen. Sie brauchen genug Licht, sonst kümmern sie.</dd>
+    <dt>Möbel als Trennung</dt><dd>Ein Sofa mit dem Rücken zum Essbereich oder ein Schrank mit dem Rücken zum Bett: Das trennt, ohne dass du etwas montierst.</dd>
+  </dl>
+  <p class="tip">Ein paar Dübellöcher in üblichem Umfang sind in Mietwohnungen meist erlaubt. Was genau gilt, steht im Ratgeber <a href="mieten.html">Wohnen zur Miete</a>.</p>
+</div></section>
+
+<section id="feste-wand"><div class="wrap narrow">
+  <h2>Lieber gleich eine Wand?</h2>
+  <p class="lede">Eine feste Trennwand ist etwas anderes als ein Raumteiler.</p>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Zur Miete</dt><dd>Eine Trockenbauwand oder fest montierte Glaswand verändert die Wohnung. Frag vorher den Vermieter und lass dir die Erlaubnis schriftlich geben.</dd>
+    <dt>Fenster</dt><dd>Wird aus dem abgetrennten Teil ein eigenes Zimmer, braucht es nach den Bauordnungen der Länder ein eigenes Fenster. In Bayern muss die Fensteröffnung zum Beispiel mindestens ein Achtel der Grundfläche des Raums groß sein. Ohne Fenster bleibt es eine Nische.</dd>
+    <dt>Rauchmelder</dt><dd>In allen Bundesländern gilt eine Rauchmelderpflicht, mindestens für Schlafräume, Kinderzimmer und Flure, über die man nach draußen flieht. Schläfst du hinter dem Raumteiler, gehört dort ein Rauchmelder hin.</dd>
+  </dl>
+</div></section>
+
+<section class="band" id="fehler"><div class="wrap narrow">
+  <h2>Häufige Fehler.</h2>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Zu schwer für den Raum</dt><dd>Ein dunkler, geschlossener Schrank mitten im kleinen Zimmer macht beide Hälften eng. Nimm offene Fächer oder hellen Stoff.</dd>
+    <dt>Das Fenster zugestellt</dt><dd>Steht der Raumteiler direkt vor dem einzigen Fenster, wird der hintere Bereich dunkel. Lass Abstand zum Fenster.</dd>
+    <dt>Kein Durchgang</dt><dd>Wer sich seitlich am Regal vorbeischieben muss, ärgert sich jeden Tag. Plane etwa 70&nbsp;cm.</dd>
+    <dt>Hohes Regal nicht gesichert</dt><dd>Ein hohes, voll beladenes Regal mitten im Raum kann kippen, besonders wenn Kinder daran ziehen.</dd>
+    <dt>Spannstange zu kurz</dt><dd>Erst die Raumhöhe messen, dann kaufen. Bei hohen Altbaudecken reicht der Spannbereich vieler Stangen nicht.</dd>
+  </dl>
+</div></section>
+
+<section id="einkauf"><div class="wrap">
+  <div class="sec-h"><h2>Raumteiler zum Aussuchen.</h2><p class="lede">Ideen für dein Zimmer. Die Links führen zu einer Suche bei Amazon<span class="tag">Anzeige</span></p></div>
+  <div class="shop">
+    <h3>Regale und Möbel</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Raumteiler Regal offen Holz}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Offenes Regal</b><span>Trennt und schafft Stauraum</span><span class="chk">Achte auf: ohne Rückwand, von beiden Seiten nutzbar</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Raumteiler Regal deckenhoch klemmen}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Regal zum Verspannen</b><span>Hält zwischen Boden und Decke</span><span class="chk">Achte auf: Spannbereich passend zur Raumhöhe</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Kippschutz Möbel Wandbefestigung}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Kippschutz</b><span>Sichert hohe Regale</span><span class="chk">Achte auf: Dübel passend zu deiner Wand</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Vorhänge und Stangen</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Klemmstange Raumteiler Vorhang Boden Decke}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Spannstange</b><span>Vorhang ohne Bohren aufhängen</span><span class="chk">Achte auf: Spannbereich und Gummikappen</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Vorhangschiene Decke einläufig}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Deckenschiene</b><span>Vorhang läuft leicht, auch über Eck</span><span class="chk">Achte auf: Länge zuschneidbar, genug Gleiter</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Leinenvorhang halbtransparent Raumteiler}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Heller Leinenvorhang</b><span>Trennt und lässt Licht durch</span><span class="chk">Achte auf: Länge zur Raumhöhe, waschbar</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Frei stehend</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Paravent Raumteiler Holz}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Paravent</b><span>Klappbar für Arbeitsecke und Ankleide</span><span class="chk">Achte auf: Höhe über Augenhöhe, stabile Scharniere</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Pflanzenregal Raumteiler}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Pflanzenregal</b><span>Grüne, luftige Trennung</span><span class="chk">Achte auf: Platz mit genug Licht</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Rauchmelder 10 Jahre Batterie}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Rauchmelder</b><span>Für den neuen Schlafbereich</span><span class="chk">Achte auf: Prüfzeichen nach DIN EN 14604</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="fragen"><div class="wrap narrow">
+  <h2>Häufige Fragen.</h2>
+  <div class="faq" style="margin-top:28px">
+    <details><summary>Welcher Raumteiler ist der beste für eine Einzimmerwohnung?</summary><div><p>Brauchst du Stauraum, ist ein offenes Regal ohne Rückwand ideal: Es trennt und lässt Licht durch. Für den Schlafbereich ist ein heller Vorhang an einer Deckenschiene oder Spannstange gut, weil du ihn tagsüber aufziehen kannst.</p></div></details>
+    <details><summary>Wie trenne ich den Schlafbereich ohne Bohren ab?</summary><div><p>Mit einem Vorhang an einer Klemm- oder Spannstange, mit einem Paravent oder mit einem Regal, das du zur Decke hin verspannst. Miss vorher die Raumhöhe, damit sie in den Spannbereich der Stange passt.</p></div></details>
+    <details><summary>Wie viel Platz muss neben einem Raumteiler frei bleiben?</summary><div><p>Plane etwa 70&nbsp;cm Durchgang ein. So viel braucht ein bequemer Laufweg zwischen Möbeln und Wand.</p></div></details>
+    <details><summary>Wie hoch sollte ein Raumteiler sein?</summary><div><p>Er muss nicht bis zur Decke reichen. Zum Andeuten von Bereichen genügen halbhohe Möbel, etwa 80 bis 120&nbsp;cm. Für Sichtschutz am Bett sollte der Teiler über Augenhöhe gehen.</p></div></details>
+    <details><summary>Muss ein Regal als Raumteiler gesichert werden?</summary><div><p>Hohe, schmale Regale können kippen und sollten mit einem Kippschutz an der Wand befestigt oder zur Decke hin verspannt werden. Halbhohe, breite Regale stehen meist sicher von allein.</p></div></details>
+    <details><summary>Darf ich in der Mietwohnung eine Trennwand einziehen?</summary><div><p>Eine feste Trockenbau- oder Glaswand nur mit Erlaubnis des Vermieters. Soll daraus ein eigenes Zimmer werden, braucht es nach der Bauordnung auch ein eigenes Fenster.</p></div></details>
+    <details><summary>Brauche ich hinter dem Raumteiler einen Rauchmelder?</summary><div><p>Schläfst du dort, ja. In allen Bundesländern gilt die Rauchmelderpflicht mindestens für Schlafräume, Kinderzimmer und Flure, die als Fluchtweg dienen.</p></div></details>
+  </div>
+</div></section>
+
+<section id="quellen"><div class="wrap narrow">
+  <h2>Quellen.</h2>
+  <div class="src"><ol>
+    <li>toom: 10 Ideen für Raumteiler, von klassisch bis ausgefallen <a href="https://toom.de/selbermachen/wohnen-haushalt/raumgestaltung/ideen-fuer-raumteiler/" target="_blank" rel="noopener">toom.de</a></li>
+    <li>sanier.de: Räume clever teilen (18.07.2025) <a href="https://www.sanier.de/wohnen/einrichten/raeume-clever-teilen" target="_blank" rel="noopener">sanier.de</a></li>
+    <li>wohnglück: Raumteiler geschickt nutzen, Tipps und Tricks <a href="https://wohnglueck.de/artikel/raumtrenner-tipps-25227" target="_blank" rel="noopener">wohnglueck.de</a></li>
+    <li>für sie: 5 Raumteiler-Ideen für kleine Räume (23.08.2024) <a href="https://www.fuersie.de/lifestyle/raumteiler-ideen-fuer-kleine-raeume-16059.html" target="_blank" rel="noopener">fuersie.de</a></li>
+    <li>hausjournal: Raumtrennung ohne Bohren (31.10.2024) <a href="https://www.hausjournal.net/trennwand-ohne-bohren" target="_blank" rel="noopener">hausjournal.net</a></li>
+    <li>Bayerische Bauordnung: Art. 45 Aufenthaltsräume, Fenster ein Achtel der Grundfläche (gilt ab 01.05.2026) <a href="https://www.gesetze-bayern.de/Content/Document/BayBO-45" target="_blank" rel="noopener">gesetze-bayern.de</a></li>
+    <li>Stiftung Warentest: Rauchmelderpflicht, welche Vorschriften in Ihrem Bundesland gelten <a href="https://www.test.de/Rauchmelderpflicht-Welche-Vorschriften-in-Ihrem-Bundesland-gelten-4485955-0/" target="_blank" rel="noopener">test.de</a></li>
+    <li>fertighaus.de: Raumplanung, 10 wichtige Einrichtungstipps, Durchgangsbreite (27.11.2024) <a href="https://www.fertighaus.de/ratgeber/einzug-wohnen/raumplanung-10-wichtige-einrichtungstipps/" target="_blank" rel="noopener">fertighaus.de</a></li>
+  </ol><p style="margin-top:14px">Geprüft am 25.12.2026. Den Laufweg von 70&nbsp;cm (fertighaus.de) und die Stoffmenge für Vorhänge übernehmen wir aus unseren Ratgebern <a href="wohnzimmer.html">Wohnzimmer</a> und <a href="vorhaenge.html">Vorhänge</a>.</p></div>
+</div></section>
+
+{{RELATED:kleine-raeume,mieten,vorhaenge}}
+
+<script>
+/* Raumteiler-Finder: Durchgang 70 cm (Laufweg wie im Wohnzimmer-Ratgeber), Vorhang 1,5- bis 2-fache Stoffbreite, 1 bis 2 cm über dem Boden (Vorhänge-Ratgeber).
+   Zuordnung Zweck -> Raumteiler und halbhoch 80 bis 120 cm sind eigener Vorschlag. Wer Werte ändert, ändert auch den Text der Seite. */
+(function(){var $=function(i){return document.getElementById(i)},q=function(n){return document.querySelector('input[name='+n+']:checked').value};
+ function num(v){v=String(v).trim().replace(',','.');return /^\d+(\.\d+)?$/.test(v)?parseFloat(v):NaN}
+ function r5(x){return Math.round(x/5)*5}
+ var N={regal:['Offenes Regal','ohne Rückwand, trennt und lässt Licht durch'],schrank:['Regal mit Rückwand','blickdicht, mit viel Stauraum'],
+  vorhang:['Vorhang','an Deckenschiene, tagsüber aufziehen'],vorhangk:['Vorhang an Spannstange','ohne Bohren, tagsüber aufziehen'],
+  paravent:['Paravent','steht frei und lässt sich wegklappen'],sideboard:['Sideboard oder Sofa','halbhoch, mit Teppich für jeden Bereich'],
+  pflanzen:['Pflanzen oder halbhohes Regal','luftig, deutet Bereiche nur an']};
+ function sk(W,tw,h,H,typ){var S=500/Math.max(W,100),x0=10,w=W*S,top=10,hh=Math.min(H,450)*S*.55,base=top+hh,o='<svg viewBox="0 0 520 '+Math.round(base+46)+'">';
+  o+='<rect x="'+x0+'" y="'+top+'" width="'+w+'" height="'+hh+'" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>';
+  var dh=Math.min(h,H)/Math.min(H,450)*hh*(Math.min(H,450)/H),dw=tw*S,dx=x0,c='var(--brass-t)';
+  if(typ.indexOf('vorhang')===0){for(var i=0;i<Math.max(4,Math.round(dw/14));i++){var xx=dx+i*dw/Math.max(4,Math.round(dw/14));o+='<path d="M'+xx+' '+top+'q6 '+(hh/2)+' 0 '+(hh-3)+'" fill="none" stroke="'+c+'" stroke-width="2"/>'}o+='<path d="M'+dx+' '+(top+2)+'H'+(dx+dw)+'" stroke="currentColor" stroke-width="3"/>'}
+  else if(typ==='regal'||typ==='schrank'){var y0=base-dh;o+='<rect x="'+dx+'" y="'+y0+'" width="'+dw+'" height="'+dh+'" fill="'+(typ==='schrank'?c:'none')+'" fill-opacity=".25" stroke="'+c+'" stroke-width="2"/>';
+   for(var k=1;k<4;k++)o+='<path d="M'+dx+' '+(y0+k*dh/4)+'H'+(dx+dw)+'" stroke="'+c+'" stroke-width="1.5"/>';for(var m=1;m<Math.round(dw/60);m++)o+='<path d="M'+(dx+m*dw/Math.round(dw/60))+' '+y0+'V'+base+'" stroke="'+c+'" stroke-width="1.5"/>'}
+  else{var y1=base-dh;o+='<rect x="'+dx+'" y="'+y1+'" width="'+dw+'" height="'+dh+'" rx="4" fill="'+c+'" fill-opacity=".2" stroke="'+c+'" stroke-width="2"/>'}
+  var gx=x0+dw,ge=x0+w;if(W-tw>=10)o+='<path d="M'+(gx+4)+' '+(base+14)+'H'+(ge-4)+'" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/><text x="'+((gx+ge)/2)+'" y="'+(base+36)+'" text-anchor="middle">'+r5(W-tw)+' cm frei</text>';
+  o+='<text x="'+(x0+dw/2)+'" y="'+(base+36)+'" text-anchor="middle">'+tw+' cm</text>';return o+'</svg>'}
+ function up(){var z=q('rt-z'),b=q('rt-b')==='ja',s=q('rt-s')==='ja',f=q('rt-f')==='ja',m=q('rt-m')==='ja',W=num($('rt-w').value),H=num($('rt-h').value),T=$('rt-tips');T.innerHTML='';
+  function tip(x){var li=document.createElement('li');li.textContent=x;T.appendChild(li)}
+  function leer(t){$('rt-t').textContent='–';$('rt-ts').textContent='';$('rt-br').textContent='–';$('rt-brs').textContent='';$('rt-ho').textContent='–';$('rt-hos').textContent='';$('rt-sk').innerHTML='';tip(t)}
+  if(!(W>=100&&W<=1000)){leer('Bitte prüfe die Breite: 100 bis 1000 cm.');return}
+  if(!(H>=200&&H<=450)){leer('Bitte prüfe die Raumhöhe: 200 bis 450 cm.');return}
+  var typ,alt;
+  if(s)typ=(b&&f)?'schrank':'regal';
+  else if(!b)typ=z==='essen'?'sideboard':'pflanzen';
+  else if(z==='schlaf')typ=m?'vorhangk':'vorhang';
+  else if(z==='arbeit')typ='paravent';
+  else if(z==='essen')typ='regal';
+  else typ='paravent';
+  alt={regal:z==='schlaf'?(m?'vorhangk':'vorhang'):'sideboard',schrank:'regal',vorhang:'regal',vorhangk:'paravent',paravent:'regal',sideboard:'pflanzen',pflanzen:'sideboard'}[typ];
+  var tw=r5(W-70),zuEng=tw<60,hoch,hs;
+  if(zuEng){typ=m?'vorhangk':'vorhang';alt='paravent';tw=r5(W)}
+  if(typ==='vorhang'||typ==='vorhangk'){hoch=r5(H-5);hs='Stofflänge, je nach Schiene oder Stange; endet 1 bis 2 cm über dem Boden';
+   $('rt-br').textContent=r5(tw*1.5)+'–'+r5(tw*2)+' cm';$('rt-brs').textContent='Stoffbreite für '+tw+' cm Vorhang (1,5- bis 2-fach)'}
+  else{hoch=(typ==='sideboard'||typ==='pflanzen')?100:(typ==='paravent'?180:(b?Math.min(H-10,220):120));hs=(typ==='sideboard'||typ==='pflanzen')?'halbhoch, etwa 80 bis 120 cm':typ==='paravent'?'über Augenhöhe, meist 170 bis 180 cm':(b?'über Augenhöhe, gegen Kippen sichern':'halbhoch, steht meist sicher');
+   $('rt-br').textContent=tw+' cm';$('rt-brs').textContent='Breite des Raumteilers, daneben 70 cm Durchgang'}
+  $('rt-t').textContent=N[typ][0];$('rt-ts').textContent=N[typ][1]+'. Alternative: '+N[alt][0]+'.';
+  $('rt-ho').textContent='ca. '+hoch+' cm';$('rt-hos').textContent=hs;
+  $('rt-sk').innerHTML=sk(W,tw,typ.indexOf('vorhang')===0?H:hoch,H,typ);
+  if(zuEng)tip('Für Raumteiler und 70 cm Durchgang ist die Breite knapp. Ein Vorhang über die ganze Breite lässt sich zum Durchgehen aufziehen.');
+  if(!f&&(typ==='schrank'))tip('Der hintere Bereich hat kein eigenes Fenster: Nimm offene Fächer statt Rückwand.');
+  if(!f)tip('Ohne eigenes Fenster muss der Raumteiler Licht durchlassen: offene Fächer oder heller, dünner Stoff.');
+  if(typ==='regal'||typ==='schrank')tip(m?'Hohe Regale gegen Kippen sichern: mit der Schmalseite an die Wand und dort den Kippschutz verschrauben, oder ein Regal zum Verspannen nehmen.':'Hohe Regale mit dem Kippschutz an Wand oder Decke sichern.');
+  if(typ==='vorhangk')tip('Miss die Raumhöhe genau: '+H+' cm müssen im Spannbereich der Stange liegen.');
+  if(typ==='vorhang')tip('Eine einläufige Deckenschiene reicht. Sie lässt sich auf die Breite zuschneiden.');
+  if(z==='schlaf')tip('Schläfst du hinter dem Raumteiler, gehört dort ein Rauchmelder hin.');
+  if(z==='arbeit')tip('Stell den Schreibtisch auf die Fensterseite, den Raumteiler zwischen Tisch und Bett.');
+  if(z==='essen')tip('Ein eigener Teppich und eine Leuchte über dem Tisch machen den Essbereich deutlich.');
+  if(z==='eingang')tip('Lass den Weg von der Tür ins Zimmer frei und stell eine Ablage für Schlüssel an den Raumteiler.');
+  if(H>=280&&typ==='vorhangk')tip('Bei hohen Decken reicht der Spannbereich vieler Stangen nicht. Prüf das vor dem Kauf.')}
+ document.querySelectorAll('.kplan input').forEach(function(x){x.addEventListener(x.type==='text'?'input':'change',up)});up()})();
+</script>
+<!--END-->
