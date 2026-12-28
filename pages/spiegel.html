@@ -1,0 +1,259 @@
+<!--meta {"key": "spiegel", "title": "Spiegel aufhängen: richtige Höhe, Größe und Platz – Stil-Daheim", "desc": "Spiegel aufhängen: Ein Ganzkörperspiegel ist halb so hoch wie du, der Badspiegel so breit wie der Waschtisch. Der Spiegel-Planer rechnet Höhe und Maße.", "og": "assets/spiegel.jpg", "updated": "2026-12-28", "kurz": "Ein Ganzkörperspiegel muss halb so hoch sein wie du, egal wie weit du davor stehst. Die Mitte eines Wandspiegels hängt etwa auf Augenhöhe. Im Bad ist der Spiegel so breit wie der Waschtisch oder etwas schmaler und reicht mindestens 10 cm über den Kopf der größten Person. Über Sofa oder Sideboard nimmst du zwei Drittel bis drei Viertel der Möbelbreite."} -->
+<!--HEAD-->
+<style>
+.hero.sub img{object-position:74% 50%}
+.kplan{display:grid;gap:22px;margin-top:28px}
+.kplan fieldset{border:0;margin:0;padding:0;min-width:0}
+.kplan legend{font-weight:700;margin-bottom:10px;display:block}
+.kplan .opts{display:flex;flex-wrap:wrap;gap:8px}
+.kplan .opts label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--pan);cursor:pointer;font-weight:600}
+.kplan .opts input{accent-color:var(--brass-t);width:18px;height:18px;margin:0}
+.kplan .opts label:has(input:checked){border-color:var(--brass-t);box-shadow:inset 0 0 0 1px var(--brass-t)}
+.kplan .num{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;max-width:420px}
+.kplan .num[hidden],.kplan fieldset[hidden]{display:none}
+.kplan .num small{display:block;font-weight:400;color:var(--mut);font-size:.88rem}
+.kplan .num input{flex:none;width:5.2em;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--pan);color:var(--ink);font:inherit;font-variant-numeric:tabular-nums}
+.kres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kres>div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kres b{display:block;font-size:1.45rem;font-stretch:85%;line-height:1.1;color:var(--brass-t);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.kres span{font-size:.93rem;color:var(--mut)}
+.kres .wide{grid-column:1/-1}
+.kres .wide>b{font-size:1.05rem;color:var(--ink)}
+.ksk svg{display:block;width:100%;max-width:420px;height:auto;margin:0 auto}
+.ksk svg text{font:600 13px Archivo,sans-serif;fill:currentColor}
+.ktips{margin:0;padding-left:1.2em;color:var(--mut)}
+.ktips li{margin:4px 0}
+@media (max-width:640px){.ksk svg text{font-size:17px}.kres{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!--MAIN-->
+<div class="hero sub">
+  {{HERO:spiegel|Runder Spiegel mit Messingrahmen über einem niedrigen Eichen-Sideboard im Altbauflur am Abend, daneben eine Tischleuchte}}
+  <div class="wrap">
+    <h1>Spiegel aufhängen: richtige Höhe, Größe und Platz</h1>
+    <p>Ein Spiegel macht Räume heller und weiter. Damit du dich darin auch ganz siehst, zählen ein paar Zentimeter: wie groß er ist, wie hoch er hängt und wo. Der Spiegel-Planer rechnet das für den Flur, das Bad und die Wand über Sofa oder Sideboard.</p>
+    <div class="btns"><a class="btn" href="#planer">Zum Spiegel-Planer</a><a class="btn ghost" href="#aufhaengen">Sicher aufhängen</a></div>
+  </div>
+</div>
+
+<section class="band" id="planer"><div class="wrap narrow">
+  <h2>Der Spiegel-Planer.</h2>
+  <p class="lede">Sag, wofür der Spiegel ist und wer hineinschaut. Der Planer rechnet Größe und Höhe.</p>
+  <div class="kplan">
+    <fieldset><legend>Wofür ist der Spiegel?</legend><div class="opts">
+      <label><input type="radio" name="sp-z" value="ganz" checked> Ganzkörperspiegel</label>
+      <label><input type="radio" name="sp-z" value="bad"> Über dem Waschtisch</label>
+      <label><input type="radio" name="sp-z" value="deko"> Über Sofa oder Sideboard</label>
+    </div></fieldset>
+    <fieldset id="sp-mf" hidden><legend>Worüber hängt er?</legend><div class="opts">
+      <label><input type="radio" name="sp-m" value="sofa" checked> Sofa</label>
+      <label><input type="radio" name="sp-m" value="board"> Sideboard oder Kommode</label>
+    </div></fieldset>
+    <label class="num" id="sp-gl"><span>Größte Person<small>Körpergröße in cm</small></span><input id="sp-g" type="text" inputmode="decimal" autocomplete="off" value="185" aria-label="Größte Person in Zentimetern"></label>
+    <label class="num" id="sp-kl"><span>Kleinste Person<small>Körpergröße in cm, sonst gleich lassen</small></span><input id="sp-k" type="text" inputmode="decimal" autocomplete="off" value="165" aria-label="Kleinste Person in Zentimetern"></label>
+    <label class="num" id="sp-bl" hidden><span id="sp-bt">Breite des Möbels<small>in cm</small></span><input id="sp-b" type="text" inputmode="decimal" autocomplete="off" value="80" aria-label="Breite des Möbels in Zentimetern"></label>
+    <label class="num" id="sp-hl" hidden><span id="sp-ht">Höhe des Möbels<small>Oberkante in cm</small></span><input id="sp-h" type="text" inputmode="decimal" autocomplete="off" value="85" aria-label="Höhe des Möbels in Zentimetern"></label>
+    <div class="kres" aria-live="polite">
+      <div class="wide"><b id="sp-t"></b><span id="sp-ts"></span></div>
+      <div><b id="sp-gr"></b><span id="sp-grs"></span></div>
+      <div><b id="sp-hh"></b><span id="sp-hhs"></span></div>
+      <div class="wide ksk" id="sp-sk" aria-hidden="true"></div>
+      <div class="wide"><b>Darauf achtest du</b><ul class="ktips" id="sp-tips"></ul></div>
+    </div>
+  </div>
+  <p class="tip">So rechnet der Planer: Ein flacher Spiegel zeigt dich ganz, wenn er von der Hälfte deiner Augenhöhe bis zur Hälfte zwischen Augen und Scheitel reicht. Das ist halb so hoch wie du, egal wie weit du davor stehst. Die Augen nehmen wir etwa 11&nbsp;cm unter dem Scheitel an. Im Bad beginnt der Spiegel 20 bis 40&nbsp;cm über dem Waschtisch (wir nehmen 25&nbsp;cm) und endet mindestens 10&nbsp;cm über dem Kopf der größten Person. Über dem Sofa bleiben 15 bis 20&nbsp;cm frei, über dem Sideboard 10 bis 15&nbsp;cm, wie bei der <a href="bilderwand.html">Bilderwand</a>. Das Gewicht rechnen wir für 4&nbsp;mm Glas, ohne Rahmen.</p>
+</div></section>
+
+<section id="masse"><div class="wrap narrow">
+  <h2>Die wichtigsten Maße.</h2>
+  <p class="lede">Fünf Zahlen, mit denen fast jeder Spiegel richtig hängt.</p>
+  <div class="masse" style="margin-top:28px">
+    <div><b>½</b><span>deiner Körpergröße: so hoch ist ein Ganzkörperspiegel mindestens</span></div>
+    <div><b>Augenhöhe</b><span>dort liegt die Mitte eines Wandspiegels</span></div>
+    <div><b>20–40&nbsp;cm</b><span>vom Waschtisch bis zur Unterkante des Badspiegels</span></div>
+    <div><b>10&nbsp;cm</b><span>reicht der Badspiegel mindestens über den Kopf der größten Person</span></div>
+  </div>
+  <p style="margin-top:20px">Der Badspiegel ist so breit wie der Waschtisch oder einige Zentimeter schmaler, nie breiter. Über Sofa oder Sideboard wirkt ein Spiegel ruhig, wenn er zwei Drittel bis drei Viertel so breit ist wie das Möbel. Bei einem 160&nbsp;cm breiten Sideboard sind das etwa 105 bis 120&nbsp;cm.</p>
+</div></section>
+
+<section class="band" id="ganz"><div class="wrap narrow">
+  <h2>Ganzkörperspiegel: halb so hoch wie du.</h2>
+  <p class="lede">Das klingt zu wenig, stimmt aber. Den Grund kennst du aus dem Physikunterricht.</p>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Warum die Hälfte reicht</dt><dd>Ein flacher Spiegel zeigt deine Füße an der Stelle, die auf halber Höhe zwischen Boden und deinen Augen liegt. Deinen Scheitel zeigt er auf halber Höhe zwischen Augen und Scheitel. Dazwischen liegt genau die Hälfte deiner Körpergröße. Ob du einen oder drei Meter entfernt stehst, ändert daran nichts.</dd>
+    <dt>Wie hoch er hängt</dt><dd>Die Oberkante liegt etwa auf Höhe deines Scheitels, ein Stück unter deinem Kopf. Bei 1,80&nbsp;m Körpergröße reicht ein 90&nbsp;cm hoher Spiegel von etwa 85 bis 175&nbsp;cm über dem Boden.</dd>
+    <dt>Mehrere Personen</dt><dd>Sind alle unterschiedlich groß, muss der Spiegel tiefer anfangen und höher enden. Trag im Planer die größte und die kleinste Person ein. Ein Spiegel, der bis knapp über den Boden reicht, passt allen.</dd>
+    <dt>Wo er gut hängt</dt><dd>Neben der Garderobe im Flur, an der Innenseite der Schranktür oder im Schlafzimmer neben dem Kleiderschrank. Wie du einen schmalen Flur einrichtest, steht im Ratgeber <a href="flur.html">Flur und Eingang</a>.</dd>
+  </dl>
+</div></section>
+
+<section id="bad"><div class="wrap narrow">
+  <h2>Der Spiegel über dem Waschtisch.</h2>
+  <p class="lede">Im Bad soll dein Gesicht etwa in der Mitte des Spiegels sein, auch wenn du dich zum Waschbecken beugst.</p>
+  <ol class="steps" style="margin-top:32px">
+    <li><h3>Breite vom Waschtisch nehmen</h3><p>Der Spiegel ist so breit wie der Waschtisch oder etwas schmaler und hängt mittig darüber. Bei einem Doppelwaschtisch passen ein großer Spiegel oder zwei einzelne.</p></li>
+    <li><h3>Unterkante festlegen</h3><p>Lass 20 bis 40&nbsp;cm zwischen Waschtisch und Spiegel. Bei üblichen Waschtischen liegt die Unterkante dann etwa 115 bis 125&nbsp;cm über dem Boden. Sind kleine Kinder im Haushalt, hängst du ihn eher tiefer.</p></li>
+    <li><h3>Oberkante prüfen</h3><p>Der Spiegel sollte mindestens 10&nbsp;cm über den Kopf der größten Person reichen. Sehr hohe Spiegel ab etwa 80&nbsp;cm hängst du eher etwas tiefer.</p></li>
+    <li><h3>Licht dazu planen</h3><p>Am besten fällt das Licht von oben und von beiden Seiten aufs Gesicht, damit keine Schatten entstehen. Seitliche Leuchten hängen etwa auf Augenhöhe. Für Rasieren und Schminken rechnet man mit mindestens 300 bis 400 Lux. Was im Bad elektrisch erlaubt ist, steht im Ratgeber <a href="bad.html">Kleines Bad</a>.</p></li>
+  </ol>
+</div></section>
+
+{{FIG:spiegel-2|Schmaler Ganzkörperspiegel mit Eichenrahmen, angelehnt an eine helle Wand im Schlafzimmer, daneben ein Garderobenständer mit Leinenhemd|Ein Ganzkörperspiegel muss nur halb so hoch sein wie du. Lehnt er an der Wand, sicherst du ihn oben mit einem Kippschutz.}}
+
+<section class="band" id="wohin"><div class="wrap narrow">
+  <h2>Wo ein Spiegel am meisten bringt.</h2>
+  <p class="lede">Ein Spiegel verdoppelt, was er zeigt. Also zeig ihm etwas Schönes.</p>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Neben oder gegenüber dem Fenster</dt><dd>Dort wirft er Tageslicht zurück in den Raum. Dunkle Zimmer und kleine Räume wirken so heller und weiter. Blendet die Sonne direkt hinein, hängst du ihn lieber seitlich.</dd>
+    <dt>Über Sofa, Sideboard oder Kommode</dt><dd>Ein großer Spiegel ist hier ein ruhiger Blickfang. Über einem großen Sideboard darf er großzügig ausfallen, zwei Drittel bis drei Viertel der Möbelbreite.</dd>
+    <dt>Gegenüber einer Lampe</dt><dd>Abends spiegelt er das warme Licht einer Tisch- oder Wandleuchte. Das wirkt gemütlich und ersetzt fast eine zweite Lampe. Mehr dazu im Ratgeber <a href="licht.html">Licht planen</a>.</dd>
+    <dt>Lieber nicht</dt><dd>Gegenüber einer unaufgeräumten Ecke, dem Fernseher oder einer leeren dunklen Wand. Und nicht in eine unbeleuchtete Ecke, in der du dich selbst kaum siehst.</dd>
+  </dl>
+  <p class="tip">In kleinen Räumen ist ein großer Spiegel einer der einfachsten Tricks. Weitere stehen im Ratgeber <a href="kleine-raeume.html">Kleine Räume</a>.</p>
+</div></section>
+
+<section id="aufhaengen"><div class="wrap narrow">
+  <h2>Spiegel sicher aufhängen.</h2>
+  <p class="lede">Spiegel sind schwerer, als sie aussehen. Schon ein Quadratmeter Spiegelglas mit 4&nbsp;mm wiegt etwa 10&nbsp;kg, ohne Rahmen.</p>
+  <div style="margin-top:28px"><table class="ltab">
+    <thead><tr><th>Glasdicke</th><th>Gewicht je m²</th><th>Beispiel 50 × 150&nbsp;cm</th></tr></thead>
+    <tbody>
+      <tr><td><b>3&nbsp;mm</b></td><td>etwa 7,5&nbsp;kg</td><td>etwa 5,6&nbsp;kg</td></tr>
+      <tr><td><b>4&nbsp;mm</b></td><td>etwa 10&nbsp;kg</td><td>etwa 7,5&nbsp;kg</td></tr>
+      <tr><td><b>5&nbsp;mm</b></td><td>etwa 12,5&nbsp;kg</td><td>etwa 9,4&nbsp;kg</td></tr>
+      <tr><td><b>6&nbsp;mm</b></td><td>etwa 15&nbsp;kg</td><td>etwa 11,3&nbsp;kg</td></tr>
+    </tbody>
+  </table></div>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Zwei Halterungen</dt><dd>Auch kleine Spiegel hängen an zwei Punkten gerader und sicherer als an einem Nagel. Schwere Spiegel brauchen Dübel, Schrauben und Halter, die für das Gewicht gemacht sind.</dd>
+    <dt>Die Wand prüfen</dt><dd>Massive Wände tragen viel. Für Gipskarton und andere Leichtbauwände brauchst du spezielle Hohlraumdübel. Lehmputz trägt schwere Spiegel nicht sicher. Vor dem Bohren mit einem Leitungssucher nach Strom- und Wasserleitungen suchen.</dd>
+    <dt>Kleben</dt><dd>Doppelseitiges Klebeband oder Spiegelkleber taugen nur für kleine, leichte Spiegel. Kleber hält auf Tapete schlecht und lässt sich in der Mietwohnung kaum rückstandsfrei lösen.</dd>
+    <dt>Anlehnen</dt><dd>Ein großer, angelehnter Spiegel sieht lässig aus, kann aber rutschen oder kippen. Sichere ihn oben mit einem Kippschutz an der Wand, besonders wenn Kinder oder Haustiere im Haushalt leben (unser Hinweis).</dd>
+    <dt>Zur Miete</dt><dd>Ein paar Dübellöcher in üblichem Umfang sind in Mietwohnungen meist erlaubt. Was genau gilt und was beim Auszug passiert, steht im Ratgeber <a href="mieten.html">Wohnen zur Miete</a>.</dd>
+  </dl>
+  <p class="tip">Leben Kinder im Haushalt, nimm einen Spiegel mit Splitterschutz. Eine Folie auf der Rückseite hält Scherben zusammen, wenn das Glas bricht. Größere Spiegel sollten nicht dünner als 3&nbsp;mm sein.</p>
+</div></section>
+
+<section class="band" id="fehler"><div class="wrap narrow">
+  <h2>Häufige Fehler.</h2>
+  <dl class="kv" style="margin-top:30px">
+    <dt>Ganzkörperspiegel zu hoch gehängt</dt><dd>Dann fehlen dir die Füße. Die Unterkante gehört etwa auf die halbe Augenhöhe der kleinsten Person, bei 1,65&nbsp;m also auf rund 75&nbsp;cm.</dd>
+    <dt>Badspiegel breiter als der Waschtisch</dt><dd>Das wirkt unruhig. Nimm die Breite des Waschtischs oder einige Zentimeter weniger.</dd>
+    <dt>Zu klein über dem Sofa</dt><dd>Ein kleiner Spiegel über einem breiten Sofa wirkt verloren. Zwei Drittel der Sofabreite sind ein guter Anfang.</dd>
+    <dt>An einem Nagel</dt><dd>Ein Nagel hält nur sehr leichte Spiegel. Rechne das Gewicht aus und nimm passende Dübel und Halter.</dd>
+    <dt>In die dunkle Ecke</dt><dd>Ohne Licht spiegelt ein Spiegel nur Dunkelheit. Häng ihn dort auf, wo Tageslicht oder eine Lampe hinfällt.</dd>
+  </dl>
+</div></section>
+
+<section id="einkauf"><div class="wrap">
+  <div class="sec-h"><h2>Spiegel zum Aussuchen.</h2><p class="lede">Ideen für Flur, Bad und Wohnzimmer. Die Links führen zu einer Suche bei Amazon<span class="tag">Anzeige</span></p></div>
+  <div class="shop">
+    <h3>Spiegel</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Ganzkörperspiegel Wandspiegel Holzrahmen}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Ganzkörperspiegel</b><span>Für Flur und Schlafzimmer</span><span class="chk">Achte auf: mindestens halb so hoch wie du, Splitterschutz</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Spiegel rund Metallrahmen groß}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Runder Wandspiegel</b><span>Über Sideboard und Kommode</span><span class="chk">Achte auf: Durchmesser zur Möbelbreite, Gewicht</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Badspiegel mit Beleuchtung}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Badspiegel mit Licht</b><span>Licht direkt am Gesicht</span><span class="chk">Achte auf: Breite wie der Waschtisch, Schutzart fürs Bad</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Zum Aufhängen</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Spiegelhalter Set Wand}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Spiegelhalter</b><span>Für rahmenlose Spiegel</span><span class="chk">Achte auf: passend zur Glasdicke</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Hohlraumdübel Gipskarton schwer}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Hohlraumdübel</b><span>Für Gipskarton und Leichtbauwände</span><span class="chk">Achte auf: Traglast größer als das Gewicht</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Leitungssucher Ortungsgerät Wand}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Leitungssucher</b><span>Vor dem Bohren prüfen</span><span class="chk">Achte auf: findet Strom und Metall</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+    <h3>Sicherheit</h3>
+    <div class="items">
+      <a class="item" href="{{amz:Splitterschutzfolie Spiegel}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Splitterschutzfolie</b><span>Hält Scherben zusammen</span><span class="chk">Achte auf: Größe zum Spiegel, für die Rückseite</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Kippschutz Möbel Wandbefestigung}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Kippschutz</b><span>Für angelehnte Standspiegel</span><span class="chk">Achte auf: Dübel passend zu deiner Wand</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+      <a class="item" href="{{amz:Wasserwaage 60 cm}}" rel="sponsored nofollow noopener" target="_blank"><div><b>Wasserwaage</b><span>Damit er gerade hängt</span><span class="chk">Achte auf: lang genug für zwei Bohrlöcher</span></div><span class="go"><span>Bei Amazon{{EXT}}</span><small>Anzeige</small></span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="fragen"><div class="wrap narrow">
+  <h2>Häufige Fragen.</h2>
+  <div class="faq" style="margin-top:28px">
+    <details><summary>Wie hoch hängt man einen Spiegel auf?</summary><div><p>Die Mitte eines Wandspiegels hängt etwa auf Augenhöhe. Ein Ganzkörperspiegel endet oben etwa auf Höhe deines Scheitels. Im Bad liegt die Unterkante 20 bis 40&nbsp;cm über dem Waschtisch.</p></div></details>
+    <details><summary>Wie groß muss ein Ganzkörperspiegel sein?</summary><div><p>Mindestens halb so hoch wie du. Bei 1,80&nbsp;m Körpergröße reichen 90&nbsp;cm, wenn er richtig hängt. Der Abstand zum Spiegel ändert daran nichts. Nutzen ihn mehrere Personen, nimm ihn größer.</p></div></details>
+    <details><summary>Wie breit sollte ein Badspiegel sein?</summary><div><p>So breit wie der Waschtisch oder einige Zentimeter schmaler, aber nicht breiter. Er hängt mittig über dem Waschbecken.</p></div></details>
+    <details><summary>Wie hoch hängt der Badspiegel über dem Waschbecken?</summary><div><p>Zwischen Waschtisch und Unterkante bleiben 20 bis 40&nbsp;cm. Das sind meist 115 bis 125&nbsp;cm über dem Boden. Oben sollte er mindestens 10&nbsp;cm über den Kopf der größten Person reichen.</p></div></details>
+    <details><summary>Wie groß sollte ein Spiegel über dem Sofa sein?</summary><div><p>Zwei Drittel bis drei Viertel so breit wie das Sofa. Zwischen Rückenlehne und Unterkante bleiben 15 bis 20&nbsp;cm, über einem Sideboard 10 bis 15&nbsp;cm.</p></div></details>
+    <details><summary>Wo sollte man einen Spiegel nicht aufhängen?</summary><div><p>Nicht gegenüber einer unordentlichen Ecke, dem Fernseher oder in eine dunkle Ecke ohne Licht. Fällt direkte Sonne hinein, kann er blenden. Gut ist ein Platz neben oder gegenüber dem Fenster.</p></div></details>
+    <details><summary>Wie schwer ist ein Spiegel?</summary><div><p>Spiegelglas mit 4&nbsp;mm wiegt etwa 10&nbsp;kg pro Quadratmeter, mit 6&nbsp;mm etwa 15&nbsp;kg, dazu kommt der Rahmen. Ein Spiegel mit 50 × 150&nbsp;cm aus 4-mm-Glas wiegt also rund 7,5&nbsp;kg.</p></div></details>
+    <details><summary>Kann ich einen Spiegel ohne Bohren aufhängen?</summary><div><p>Nur kleine, leichte Spiegel halten mit Klebeband oder Klebehaken. Große Spiegel brauchen Dübel und Halter oder stehen angelehnt auf dem Boden und werden oben mit einem Kippschutz gesichert.</p></div></details>
+  </div>
+</div></section>
+
+<section id="quellen"><div class="wrap narrow">
+  <h2>Quellen.</h2>
+  <div class="src"><ol>
+    <li>BAUR: Spiegel aufhängen, aber richtig (Ganzkörperspiegel halbe Körpergröße, Gewicht je Glasdicke) <a href="https://www.baur.de/magazin/spiegel-anbringen" target="_blank" rel="noopener">baur.de</a></li>
+    <li>Aroundhome: So finden Sie den passenden Badspiegel (17.09.2024) <a href="https://www.aroundhome.de/badezimmer/magazin/badspiegel" target="_blank" rel="noopener">aroundhome.de</a></li>
+    <li>Omni Calculator: Badspiegel Maße Rechner (Breite zum Waschtisch) <a href="https://www.omnicalculator.com/de/alltaegliches-leben/badspiegel-rechner" target="_blank" rel="noopener">omnicalculator.com</a></li>
+    <li>Hausjournal: Spiegel aufhängen, 4 Techniken im Überblick (31.05.2022) <a href="https://www.hausjournal.net/spiegel-aufhaengen" target="_blank" rel="noopener">hausjournal.net</a></li>
+    <li>t-online: Spiegel in der Wohnung gekonnt einsetzen (14.10.2017) <a href="https://www.t-online.de/heim-garten/wohnen/id_66844868/spiegel-fuer-die-inneneinrichtung-drei-spiegel-sind-unverzichtbar.html" target="_blank" rel="noopener">t-online.de</a></li>
+    <li>Höffner: Mit Spiegeln einrichten <a href="https://www.hoeffner.de/inspiration/tipps/spiegel-einrichten" target="_blank" rel="noopener">hoeffner.de</a></li>
+  </ol><p style="margin-top:14px">Geprüft am 28.12.2026. Die Abstände über Sofa und Sideboard und die Breite von zwei Dritteln bis drei Vierteln übernehmen wir aus unserem <a href="bilderwand.html">Bilderwand-Planer</a>. Die Augenhöhe von etwa 11&nbsp;cm unter dem Scheitel und der Hinweis zum Anlehnen sind unsere Annahme.</p></div>
+</div></section>
+
+{{RELATED:flur,bad,bilderwand}}
+
+<script>
+/* Spiegel-Planer. Ganzkörper: Unterkante = Augenhöhe der kleinsten Person / 2, Oberkante = (Größe + Augenhöhe der größten) / 2 (Spiegelgesetz, eine Person = halbe Körpergröße, BAUR/t-online).
+   Augen 11 cm unter dem Scheitel (Annahme). Bad: Unterkante 25 cm über Waschtisch (20 bis 40, Aroundhome), Oberkante 10 cm über größtem Kopf (Aroundhome), Breite Waschtisch bis 10 cm schmaler (Omni).
+   Deko: Breite 2/3 bis 3/4 der Möbelbreite, Abstand Sofa 20 (15 bis 20), Sideboard 15 (10 bis 15), Mitte 150 cm (wie bilderwand.html). Gewicht 4 mm = 10 kg/m² (BAUR). Werte ändern = Text der Seite ändern. */
+(function(){var $=function(i){return document.getElementById(i)},q=function(n){return document.querySelector('input[name='+n+']:checked').value};
+ function num(v){v=String(v).trim().replace(',','.');return /^\d+(\.\d+)?$/.test(v)?parseFloat(v):NaN}
+ function dn(x){return Math.floor(x/5)*5}function upr(x){return Math.ceil(x/5)*5}function r5(x){return Math.round(x/5)*5}
+ function kg(b,h){var k=b*h/10000*10;return (k<10?k.toFixed(1).replace('.',','):Math.round(k))+' kg'}
+ function sk(z,uk,ok,bw,G,mh,mb){var S=300/Math.max(G+15,ok+15,200),H=Math.max(G+15,ok+15,200)*S,o='<svg viewBox="0 0 420 '+Math.round(H+30)+'">',y=function(v){return 10+H-v*S},c='var(--brass-t)';
+  o+='<path d="M10 '+y(0)+'H410" stroke="currentColor" stroke-opacity=".45" stroke-width="2"/>';
+  var mx=z==='ganz'?150:210,w=bw*S;
+  if(z!=='ganz'){var fw=Math.min(mb*S,380);o+='<rect x="'+(mx-fw/2)+'" y="'+y(mh)+'" width="'+fw+'" height="'+(mh*S)+'" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-opacity=".5" stroke-width="1.5"/>'}
+  o+='<rect x="'+(mx-w/2)+'" y="'+y(ok)+'" width="'+w+'" height="'+((ok-uk)*S)+'" rx="'+(z==='deko'?6:2)+'" fill="'+c+'" fill-opacity=".18" stroke="'+c+'" stroke-width="2.5"/>';
+  if(z==='ganz'){var px=300,hy=y(G),r=9;o+='<circle cx="'+px+'" cy="'+(hy+r)+'" r="'+r+'" fill="none" stroke="currentColor" stroke-width="2"/><path d="M'+px+' '+(hy+2*r)+'V'+y(G*.47)+'M'+px+' '+y(G*.47)+'l-12 '+(G*.47*S)+'M'+px+' '+y(G*.47)+'l12 '+(G*.47*S)+'M'+(px-18)+' '+y(G*.72)+'H'+(px+18)+'" fill="none" stroke="currentColor" stroke-width="2"/>'}
+  var lx=z==='ganz'?(mx-w/2-8):(mx+w/2+8),an=z==='ganz'?'end':'start';
+  o+='<text x="'+lx+'" y="'+(y(ok)+5)+'" text-anchor="'+an+'">'+ok+' cm</text><text x="'+lx+'" y="'+(y(uk)+5)+'" text-anchor="'+an+'">'+uk+' cm</text>';
+  return o+'</svg>'}
+ function up(){var z=q('sp-z'),m=q('sp-m'),T=$('sp-tips');T.innerHTML='';
+  $('sp-mf').hidden=z!=='deko';$('sp-bl').hidden=z==='ganz';$('sp-hl').hidden=z==='ganz';$('sp-gl').hidden=z==='deko';$('sp-kl').hidden=z==='deko';
+  $('sp-bt').firstChild.nodeValue=z==='bad'?'Breite des Waschtischs':(m==='sofa'?'Breite des Sofas':'Breite des Möbels');
+  $('sp-ht').firstChild.nodeValue=z==='bad'?'Höhe des Waschtischs':(m==='sofa'?'Höhe der Rückenlehne':'Höhe des Möbels');
+  function tip(x){var li=document.createElement('li');li.textContent=x;T.appendChild(li)}
+  function leer(t){['sp-t','sp-gr','sp-hh'].forEach(function(i){$(i).textContent='–'});['sp-ts','sp-grs','sp-hhs'].forEach(function(i){$(i).textContent=''});$('sp-sk').innerHTML='';tip(t)}
+  var G=num($('sp-g').value),K=num($('sp-k').value),B=num($('sp-b').value),M=num($('sp-h').value);
+  if(z!=='deko'){if(!(G>=100&&G<=220)){leer('Bitte prüfe die größte Person: 100 bis 220 cm.');return}
+   if(!(K>=80&&K<=220)){leer('Bitte prüfe die kleinste Person: 80 bis 220 cm.');return}
+   if(K>G){var t=K;K=G;G=t}}
+  if(z!=='ganz'){if(!(B>=30&&B<=400)){leer('Bitte prüfe die Breite: 30 bis 400 cm.');return}
+   if(!(M>=30&&M<=130)){leer('Bitte prüfe die Höhe des Möbels: 30 bis 130 cm.');return}}
+  var uk,ok,h,bw,Eg=G-11,Ek=K-11;
+  if(z==='ganz'){uk=dn(Ek/2);ok=upr((G+Eg)/2);h=ok-uk;bw=50;
+   $('sp-t').textContent='Spiegel mindestens '+h+' cm hoch';$('sp-ts').textContent=G===K?'Halb so hoch wie du. Der Abstand zum Spiegel ändert daran nichts.':'Damit sich die größte und die kleinste Person ganz sehen.';
+   $('sp-gr').textContent=uk+' bis '+ok+' cm';$('sp-grs').textContent='Unterkante und Oberkante über dem Boden';
+   $('sp-hh').textContent='ca. '+kg(bw,h);$('sp-hhs').textContent='Gewicht bei 50 cm Breite und 4 mm Glas, ohne Rahmen';
+   tip('Ein höherer Spiegel schadet nie: Lass ihn dann tiefer anfangen, die Oberkante bleibt bei etwa '+ok+' cm.');
+   if(G-K>=30)tip('Bei so unterschiedlichen Größen ist ein Spiegel, der fast bis zum Boden reicht, am einfachsten.');
+   tip('Leben Kinder im Haushalt, nimm einen Spiegel mit Splitterschutz.')}
+  else if(z==='bad'){uk=r5(M+25);ok=upr(G+10);
+   if(Ek-uk<15){uk=r5(M+20);tip('Die kleinste Person sieht sich knapp. Hänge den Spiegel möglichst tief, 20 cm über dem Waschtisch.')}
+   h=ok-uk;bw=B;
+   $('sp-t').textContent='Spiegel '+Math.max(30,B-10)+' bis '+B+' cm breit';$('sp-ts').textContent='So breit wie der Waschtisch oder etwas schmaler, mittig darüber.';
+   $('sp-gr').textContent='ca. '+h+' cm hoch';$('sp-grs').textContent='von '+uk+' bis '+ok+' cm über dem Boden';
+   $('sp-hh').textContent='ca. '+kg(B,h);$('sp-hhs').textContent='Gewicht bei 4 mm Glas, ohne Rahmen';
+   if(h>=80)tip('Ein so hoher Spiegel darf auch kürzer sein: Hauptsache, er reicht 10 cm über den Kopf der größten Person.');
+   tip('Licht von oben und von beiden Seiten verhindert Schatten im Gesicht. Seitliche Leuchten hängen etwa auf Augenhöhe.');
+   tip('Ein Spiegel mit eingebauter Leuchte muss für das Bad zugelassen sein. Achte auf die Schutzart.')}
+  else{var ab=m==='sofa'?20:15;uk=r5(M+ab);h=Math.max(40,Math.min(120,r5(2*(150-uk))));ok=uk+h;bw=r5(B*2/3);
+   $('sp-t').textContent='Spiegel '+r5(B*2/3)+' bis '+r5(B*3/4)+' cm breit';$('sp-ts').textContent='Zwei Drittel bis drei Viertel der '+(m==='sofa'?'Sofabreite':'Möbelbreite')+'.';
+   $('sp-gr').textContent='ab '+uk+' cm';$('sp-grs').textContent='Unterkante, '+(m==='sofa'?'15 bis 20':'10 bis 15')+' cm über '+(m==='sofa'?'der Rückenlehne':'dem Möbel');
+   $('sp-hh').textContent='ca. '+h+' cm hoch';$('sp-hhs').textContent='dann liegt die Mitte bei etwa '+(uk+h/2)+' cm';
+   if(uk+h/2>165)tip('Das Möbel ist recht hoch, die Mitte rutscht über Augenhöhe. Ein flacher, breiter Spiegel wirkt hier besser.');
+   if(B*3/4>150)tip('Ein so breiter Spiegel ist schwer: bei '+bw+' × '+h+' cm und 4 mm Glas etwa '+kg(bw,h)+'. Nimm passende Dübel und Halter.');
+   else tip('Gewicht bei '+bw+' × '+h+' cm und 4 mm Glas: etwa '+kg(bw,h)+', ohne Rahmen.');
+   tip('Ein Spiegel gegenüber oder neben dem Fenster bringt Tageslicht in den Raum.')}
+  $('sp-sk').innerHTML=sk(z,uk,ok,Math.min(bw,z==='ganz'?60:400),z==='deko'?180:G,z==='ganz'?0:M,z==='ganz'?0:B)}
+ var eig={};['sp-b','sp-h'].forEach(function(i){$(i).addEventListener('input',function(){eig[i]=1})});
+ var STD={bad:[80,85],sofa:[200,85],board:[160,80]};
+ function std(){var z=q('sp-z'),k=z==='bad'?'bad':(z==='deko'?q('sp-m'):null);if(!k)return;if(!eig['sp-b'])$('sp-b').value=STD[k][0];if(!eig['sp-h'])$('sp-h').value=STD[k][1]}
+ document.querySelectorAll('.kplan input').forEach(function(x){x.addEventListener(x.type==='text'?'input':'change',function(){if(x.type==='radio')std();up()})});up()})();
+</script>
+<!--END-->
