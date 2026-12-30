@@ -91,6 +91,8 @@
 "teppich-2": {"g": 104455, "p": [["Aprikose", "#d7985d"], ["Taupe", "#a18e7c"], ["Karamell", "#aa7549"], ["Tabak", "#745339"], ["Espresso", "#311808"]]},
 "tischdeko": {"g": 80289, "p": [["Karamell", "#c18e57"], ["Haselnuss", "#99693e"], ["Walnuss", "#5b3d27"], ["Tinte", "#262b39"], ["Ebenholz", "#1f150d"]]},
 "tischdeko-2": {"g": 78660, "p": [["Kamel", "#c89a6e"], ["Taupe", "#927463"], ["Umbra", "#6b5040"], ["Mokka", "#462e1d"], ["Ebenholz", "#120904"]]},
+"tv-wand": {"g": 53177, "p": [["Aprikose", "#d5a46f"], ["Haselnuss", "#976d4b"], ["Zeder", "#6d401c"], ["Schokolade", "#342713"], ["Ebenholz", "#150e05"]]},
+"tv-wand-2": {"g": 44183, "p": [["Aprikose", "#ebb064"], ["Karamell", "#b57b3e"], ["Zeder", "#774c2a"], ["Olivbraun", "#504629"], ["Kohle", "#100d09"]]},
 "vintage": {"g": 104796, "p": [["Düne", "#c2ad83"], ["Bernstein", "#ca7737"], ["Tabak", "#785a3b"], ["Rost", "#874a23"], ["Schokolade", "#3e1d0e"]]},
 "vintage-2": {"g": 69632, "p": [["Karamell", "#ba8045"], ["Taupe", "#967e67"], ["Nussbaum", "#715036"], ["Mahagoni", "#5b2b0e"], ["Espresso", "#22150b"]]},
 "vorhaenge": {"g": 62163, "p": [["Zinn", "#8a7f81"], ["Haselnuss", "#9c6e45"], ["Umbra", "#6f594f"], ["Schokolade", "#422d1e"], ["Ebenholz", "#190e06"]]},
