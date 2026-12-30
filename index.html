@@ -59,6 +59,12 @@
 .dots i{width:18px;height:18px;border-radius:50%;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
 .q-res .btns{margin-top:22px}
 .q-more{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px}
+.q-karte{display:flex;gap:22px;align-items:center;margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--band)}
+.q-karte[hidden]{display:none}
+.q-k-fig{margin:0;flex:0 0 min(46%,230px)}.q-k-fig img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.q-k-side{min-width:0}.q-k-h{font-weight:700;margin:0 0 4px}.q-k-note{margin:0;color:var(--mut);font-size:.92rem}
+.q-k-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.q-k-btns .btn{min-height:44px}
+@media (max-width:480px){.q-karte{flex-direction:column;align-items:stretch}.q-k-fig{flex:none;width:min(100%,300px);margin:0 auto}}
 .q-bar i{display:block;height:100%;width:0;background:var(--brass);transition:width .35s}
 .q-q{font-size:clamp(1.55rem,3.3vw,2.2rem);margin:0 0 24px;outline:none}
 .q-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -125,6 +131,7 @@
 .kf-b{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
 .kf-band h2{color:#fff;font-size:clamp(2.2rem,5vw,3.6rem);font-stretch:85%;line-height:1.02;margin:0}
 .kf-band .lede{color:rgba(239,228,214,.84);max-width:36ch}
+.kf-band .lede a{color:#efc98c;text-decoration-color:rgba(239,201,140,.6)}
 .kf-band .btn{background:#f1e4d2;color:#22150d;border-color:#f1e4d2}
 .kf-band .btn.ghost{background:transparent;color:#f6ede2;border-color:rgba(241,228,210,.45)}
 .kf-band .btn.ghost:hover{border-color:#f1e4d2}
@@ -300,9 +307,9 @@ function render(focus){
     const Nx=D[P.nr+1];if(Nx&&!P.stechen)[Nx[0],Nx[1]].forEach(k=>{new Image().src='assets/'+foto(k,Nx[2])[0]+(matchMedia('(max-width:720px)').matches?'-h.webp':'-m.webp')});
   }else if(art==='fragen'&&step<Q.length){const q=Q[step];
     box.innerHTML=`<div class="q-top"><span>Frage ${step+1} von ${Q.length}</span><div class="q-bar" aria-hidden="true"><i style="width:${step/Q.length*100}%"></i></div></div><h3 class="q-q" tabindex="-1">${esc(q[0])}</h3><div class="q-opts">${q[1].map((o,i)=>`<button type="button" data-i="${i}" aria-pressed="${ans[step]===i}">${o[2]?`<span class="dots" aria-hidden="true">${o[2].map(c=>`<i style="background:${c}"></i>`).join('')}</span>`:''}${esc(o[0])}</button>`).join('')}</div><div class="q-nav">${step?'<button type="button" class="q-link" data-back>Zurück</button>':''}<button type="button" class="q-link q-rechts" data-art="duell">Lieber Bilder vergleichen</button></div>`;
-  }else{const r=score(),a=S[r[0]],b=S[r[1]];
+  }else{const r=score(),a=S[r[0]],b=S[r[1]];last={a,b,rows:mixRows(r)};
     const ph=a.img?`<picture><source type="image/webp" srcset="assets/${a.img}-m.webp 960w, assets/${a.img}.webp 1672w" sizes="(max-width:720px) 100vw, 420px"><img src="assets/${a.img}-m.jpg" srcset="assets/${a.img}-m.jpg 960w, assets/${a.img}.jpg 1672w" sizes="(max-width:720px) 100vw, 420px" alt="${esc(a.alt)}" decoding="async"></picture>`:'';
-    box.innerHTML=`<div class="q-res"><div><p class="kicker">Dein Stil</p><h3 tabindex="-1" class="q-q">${esc(a.name)}</h3><p>${esc(a.desc)}</p>${mix(r)}<div class="starts"><p class="starts-h"><b>Damit fängst du an</b><span class="tag">Anzeige</span></p><ul>${a.start.map(x=>`<li><a href="${esc(x[1])}" rel="sponsored nofollow noopener" target="_blank"><span>${esc(x[0])}</span><em>Bei Amazon<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></em></a></li>`).join('')}</ul></div><p class="mix">Dein zweiter Stil ist <a href="${b.href}">${esc(b.name)}</a>. Ein Stück daraus macht den Raum persönlicher.</p><div class="btns"><a class="btn" href="${a.href}">Mehr über ${esc(a.name)}</a><a class="btn ghost" href="wandfarbe-testen.html?mix=${a.pal.map(p=>p[1].slice(1)+'-'+encodeURIComponent(p[0])).join(',')}">Deine Farben im Raum ansehen</a><a class="btn ghost" href="wohnideen.html${a.img?'#raum-'+a.img:''}">Räume zum Stöbern</a></div><div class="q-more"><button type="button" class="q-link" data-share data-share-text="Mein Wohnstil laut Stil-Finder: ${esc(a.name)}. Und deiner?" data-share-url="${location.href.split('#')[0].split('?')[0]}#stil-finder">Ergebnis teilen</button><button type="button" class="q-link" data-again>Noch einmal</button></div></div><div class="q-vis">${ph}<div class="bigpal" role="list" aria-label="Farbkarte ${esc(a.name)}">${a.pal.map(c=>`<span role="listitem" style="background:${c[1]};color:${lt(c[1])?'#1c1f1d':'#fff'}">${esc(c[0])}<small>${c[1].toUpperCase()}</small></span>`).join('')}</div></div></div>`;
+    box.innerHTML=`<div class="q-res"><div><p class="kicker">Dein Stil</p><h3 tabindex="-1" class="q-q">${esc(a.name)}</h3><p>${esc(a.desc)}</p>${mix(r)}<div class="starts"><p class="starts-h"><b>Damit fängst du an</b><span class="tag">Anzeige</span></p><ul>${a.start.map(x=>`<li><a href="${esc(x[1])}" rel="sponsored nofollow noopener" target="_blank"><span>${esc(x[0])}</span><em>Bei Amazon<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></em></a></li>`).join('')}</ul></div><p class="mix">Dein zweiter Stil ist <a href="${b.href}">${esc(b.name)}</a>. Ein Stück daraus macht den Raum persönlicher.</p><div class="btns"><a class="btn" href="${a.href}">Mehr über ${esc(a.name)}</a><a class="btn ghost" href="wandfarbe-testen.html?mix=${a.pal.map(p=>p[1].slice(1)+'-'+encodeURIComponent(p[0])).join(',')}">Deine Farben im Raum ansehen</a><a class="btn ghost" href="wohnideen.html${a.img?'#raum-'+a.img:''}">Räume zum Stöbern</a></div><div class="q-more"><button type="button" class="q-link" data-share data-share-text="Mein Wohnstil laut Stil-Finder: ${esc(a.name)}. Und deiner?" data-share-url="${location.href.split('#')[0].split('?')[0]}#stil-finder">Ergebnis teilen</button><button type="button" class="q-link" data-karte aria-expanded="false">Stil-Karte als Bild</button><button type="button" class="q-link" data-again>Noch einmal</button></div><div class="q-karte" hidden></div></div><div class="q-vis">${ph}<div class="bigpal" role="list" aria-label="Farbkarte ${esc(a.name)}">${a.pal.map(c=>`<span role="listitem" style="background:${c[1]};color:${lt(c[1])?'#1c1f1d':'#fff'}">${esc(c[0])}<small>${c[1].toUpperCase()}</small></span>`).join('')}</div></div></div>`;
   }
   if(focus){const h=box.querySelector('.q-q');if(h)h.focus({preventScroll:true})}
   if(focus){anim();const t=box.getBoundingClientRect().top;if(t<0||t>innerHeight*.6)scrollTo({top:scrollY+t-80,behavior:RM?'auto':'smooth'})}
@@ -317,6 +324,54 @@ function mix(r){const p=r.p,tot=ORDER.reduce((s,k)=>s+p[k],0);if(!tot)return '';
     return `<div class="q-mix"><p class="q-mix-h">Dein Stil-Mix <span>aus deinen fünf Antworten</span></p><ol>${top.map((k,i)=>zeile(k,i,pc[i],pc[i]+'&nbsp;%')).join('')}</ol></div>`}
   const B=bilanz();
   return `<div class="q-mix dl-mix"><p class="q-mix-h">Deine Wahl <span>gewählt von gezeigt</span></p><ol>${top.map((k,i)=>zeile(k,i,Math.round(B.ja[k]/Math.max(1,B.da[k])*100),B.ja[k]+'&nbsp;von&nbsp;'+B.da[k])).join('')}</ol></div>`}
+/* Stil-Karte als Bild (Design-Agent 30.12.2026): zeichnet Stilname, Farbkarte und Stil-Mix auf eine Leinwand (1080 x 1350, Hochformat für
+   Story und Pinnwand). Entsteht nur im Browser, nichts wird hochgeladen. Kein Foto auf der Karte, deshalb keine KI-Kennzeichnung nötig. */
+let last=null,kfile=null;
+function mixRows(r){const p=r.p,tot=ORDER.reduce((s,k)=>s+p[k],0);if(!tot)return {h:'',z:[]};const top=r.slice(0,3).filter(k=>p[k]>0);
+  if(art==='fragen')return {h:'Mein Stil-Mix',z:top.map(k=>{const v=Math.round(p[k]/tot*100);return [S[k].name,v,v+' %']})};
+  const B=bilanz();return {h:'Meine Wahl im Bilder-Duell',z:top.map(k=>[S[k].name,Math.round(B.ja[k]/Math.max(1,B.da[k])*100),B.ja[k]+' von '+B.da[k]])}}
+function zeichne(){const {a,b,rows}=last,W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  const F='"Archivo SD",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif',G='#1e4a3d',BR='#a8833f',BRT='#76591f',INK='#1c1f1d',MUT='#5c605d',L=96;
+  const sp=v=>{try{x.letterSpacing=v}catch(e){}},st=v=>{try{x.fontStretch=v}catch(e){}};
+  const rr=(X,Y,w,h,r)=>{x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()};
+  x.fillStyle='#f7f5ef';x.fillRect(0,0,W,H);
+  x.strokeStyle='rgba(168,131,63,.45)';x.lineWidth=2;x.strokeRect(40,40,W-80,H-80);
+  x.textBaseline='alphabetic';x.fillStyle=BRT;x.font='600 26px '+F;sp('5px');x.fillText('STIL-FINDER  ·  MEIN WOHNSTIL',L,150);sp('0px');
+  st('condensed');let fs=176;do{x.font='700 '+fs+'px '+F;fs-=4}while(x.measureText(a.name).width>W-2*L&&fs>60);
+  x.fillStyle=G;x.fillText(a.name,L,318);const nw=Math.min(W-2*L,x.measureText(a.name).width);st('normal');
+  /* Messing-Maßlinie unter dem Namen: das Erkennungszeichen der Seite */
+  const y0=356;x.strokeStyle=BR;x.lineWidth=3;x.beginPath();x.moveTo(L,y0);x.lineTo(L+nw,y0);x.moveTo(L,y0-14);x.lineTo(L,y0+14);x.moveTo(L+nw,y0-14);x.lineTo(L+nw,y0+14);x.stroke();
+  x.lineWidth=2;x.beginPath();for(let t=1;t<10;t++){const X=L+nw*t/10,h=t===5?10:6;x.moveTo(X,y0-h);x.lineTo(X,y0)}x.stroke();
+  const n=a.pal.length,gap=14,sw=(W-2*L-gap*(n-1))/n,top=420,hh=440;
+  a.pal.forEach((pc,i)=>{const X=L+i*(sw+gap),hell=lt(pc[1]);x.fillStyle=pc[1];rr(X,top,sw,hh,20);x.fill();
+    if(hell){x.strokeStyle='rgba(28,31,29,.12)';x.lineWidth=2;x.stroke()}
+    x.fillStyle=hell?INK:'#fff';let f=27,ws=String(pc[0]).replace(/([\s-])/g,'$1\u0001').split('\u0001'),zl;
+    for(;f>=17;f--){x.font='600 '+f+'px '+F;zl=[''];ws.forEach(w=>{const t=zl[zl.length-1]+w;if(x.measureText(t.trim()).width>sw-28&&zl[zl.length-1])zl.push(w);else zl[zl.length-1]=t});
+      if(zl.length<=2&&zl.every(t=>x.measureText(t.trim()).width<=sw-28))break}
+    zl.forEach((t,j)=>x.fillText(t.trim(),X+14,top+hh-58-(zl.length-1-j)*(f+6)));
+    x.font='400 21px '+F;x.globalAlpha=.8;x.fillText(pc[1].toUpperCase(),X+14,top+hh-24);x.globalAlpha=1});
+  let y=950;if(rows.z.length){x.fillStyle=INK;x.font='700 34px '+F;x.fillText(rows.h,L,y);y+=62;
+    rows.z.forEach((z,i)=>{x.fillStyle=i?MUT:INK;x.font=(i?'500 ':'700 ')+'29px '+F;x.fillText(z[0],L,y);
+      const bx=L+330,bw=W-2*L-330-150;x.fillStyle='rgba(168,131,63,.2)';rr(bx,y-16,bw,12,6);x.fill();
+      x.fillStyle=BR;rr(bx,y-16,Math.max(12,bw*z[1]/100),12,6);x.fill();
+      x.fillStyle=MUT;x.font='500 26px '+F;x.textAlign='right';x.fillText(z[2],W-L,y);x.textAlign='left';y+=60})}
+  x.fillStyle=MUT;x.font='400 28px '+F;x.fillText('Dazu passt als zweiter Stil: '+b.name,L,Math.min(y+24,1200));
+  x.strokeStyle='rgba(168,131,63,.45)';x.lineWidth=2;x.beginPath();x.moveTo(L,1232);x.lineTo(W-L,1232);x.stroke();
+  x.fillStyle=G;x.font='700 32px '+F;x.fillText('stil-daheim.de',L,1286);
+  x.fillStyle=MUT;x.font='400 26px '+F;x.textAlign='right';x.fillText('Und welcher Stil bist du?',W-L,1286);x.textAlign='left';
+  return c}
+async function karte(btn){const k=box.querySelector('.q-karte');if(!k||!last)return;
+  if(!k.hidden){k.hidden=true;btn.setAttribute('aria-expanded','false');return}
+  k.hidden=false;btn.setAttribute('aria-expanded','true');k.innerHTML='<p class="q-k-note">Stil-Karte wird gezeichnet …</p>';
+  try{await Promise.all([document.fonts.load('700 100px "Archivo SD"'),document.fonts.load('400 30px "Archivo SD"')])}catch(x){}
+  const cv=zeichne(),nm='stil-karte-'+last.a.name.toLowerCase().replace(/[^a-z0-9äöüß]+/g,'-')+'.png';
+  cv.toBlob(bl=>{if(!bl){k.innerHTML='<p class="q-k-note">Dein Browser kann das Bild leider nicht zeichnen.</p>';return}
+    const url=URL.createObjectURL(bl);kfile=null;try{kfile=new File([bl],nm,{type:'image/png'})}catch(x){}
+    const can=!!(kfile&&navigator.canShare&&navigator.canShare({files:[kfile]}));
+    k.innerHTML=`<figure class="q-k-fig"><img src="${url}" alt="Deine Stil-Karte: ${esc(last.a.name)} mit Farbkarte und Stil-Mix" width="1080" height="1350"></figure><div class="q-k-side"><p class="q-k-h">Deine Stil-Karte</p><p class="q-k-note">Hochformat für Story oder Pinnwand. Das Bild entsteht in deinem Browser, es wird nichts hochgeladen.</p><div class="q-k-btns">${can?'<button type="button" class="btn" data-kshare>Bild teilen</button>':''}<a class="btn${can?' ghost':''}" href="${url}" download="${nm}">Bild speichern</a></div></div>`;
+    const f=k.querySelector('.q-k-fig');if(!RM&&f.animate){f.animate([{opacity:0,transform:'translateY(18px) rotate(-2deg) scale(.94)'},{opacity:1,transform:'none'}],{duration:620,easing:'cubic-bezier(.2,.8,.2,1)'})}
+    const t=k.getBoundingClientRect();if(t.bottom>innerHeight)scrollTo({top:scrollY+Math.min(t.top-90,t.bottom-innerHeight+24),behavior:RM?'auto':'smooth'})},'image/png')}
+function kteilen(){if(!kfile||!navigator.share)return;navigator.share({files:[kfile],title:'Mein Wohnstil',text:'Mein Wohnstil laut Stil-Finder: '+last.a.name+'. Und deiner? https://stil-daheim.de/#stil-finder'}).catch(()=>{})}
 function anim(){if(RM||!Element.prototype.animate)return;const res=box.querySelector('.q-res');
   if(!res){box.querySelectorAll('.q-q,.q-opts,.dl').forEach((el,i)=>el.animate([{opacity:0,transform:`translateX(${dir*28}px)`},{opacity:1,transform:'none'}],{duration:340,delay:i*50,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'}));return}
   const img=res.querySelector('.q-vis img');if(img)img.animate([{opacity:0,transform:'scale(1.06)'},{opacity:1,transform:'none'}],{duration:900,easing:'cubic-bezier(.2,.8,.2,1)'});
@@ -326,6 +381,8 @@ function anim(){if(RM||!Element.prototype.animate)return;const res=box.querySele
 function lt(h){const n=parseInt(h.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;return (r*299+g*587+b*114)/1000>140}
 function merk(){try{if(art==='fragen')localStorage.setItem('sdquiz',JSON.stringify(ans));else localStorage.setItem('sdquiz',JSON.stringify({d:win}))}catch(x){}}
 let busy=0;box.addEventListener('click',e=>{if(busy)return;
+  if(e.target.closest('[data-karte]')){karte(e.target.closest('[data-karte]'));return}
+  if(e.target.closest('[data-kshare]')){kteilen();return}
   const w=e.target.closest('.dl-b');
   if(w){dir=1;const k=w.dataset.k,weiter=()=>{busy=0;win.push(k);if(!paar())merk();render(true)};
     if(RM){weiter();return}
