@@ -93,6 +93,7 @@ GRID = [('index.html#stil-finder', 'Welcher Stil passt zu mir?', 'Der Stil-Finde
         ('flur.html', 'Flur und Eingang einrichten', 'Maße, Garderobe, Licht, Flur-Check', 'flur', 'flur'),
         ('ausmisten.html', 'Wohnung ausmisten', 'Vier Kisten, Ausmist-Planer, wohin damit', 'ausmisten', 'ausmisten'),
         ('winterdeko.html', 'Winterdeko nach Weihnachten', 'Was bleibt, was geht, Deko-Check', 'winterdeko', 'winterdeko'),
+        ('valentinstag.html', 'Valentinstag zu Hause', 'Tisch-Planer für zwei, Licht, Rosen, Zeitplan', 'valentinstag', 'valentinstag'),
         ('tv-wand.html', 'TV-Wand gestalten', 'TV-Wand-Planer, Höhe, Abstand, Ideen', 'tv-wand', 'tv-wand'),
         ('spiegel.html', 'Spiegel aufhängen', 'Spiegel-Planer, Höhe, Größe, Befestigung', 'spiegel', 'spiegel'),
         ('raumteiler.html', 'Raumteiler', 'Raumteiler-Finder, Maße, ohne Bohren', 'raumteiler', 'raumteiler'),
@@ -439,7 +440,7 @@ def fig(name, alt, cap):
 KAT = {'wohnideen': 'stile', 'stile': 'stile', 'vintage': 'stile', 'modern': 'stile', 'skandinavisch': 'stile', 'japandi': 'stile', 'industrial': 'stile', 'boho': 'stile', 'landhaus': 'stile',
        'kleine-raeume': 'raum', 'wohnzimmer': 'raum', 'esszimmer': 'raum', 'gaestezimmer': 'raum saison', 'vorhaenge': 'raum licht', 'schlafzimmer': 'raum', 'flur': 'raum', 'arbeitsecke': 'raum werkzeug', 'kaffee': 'raum', 'kaffee-rezepte': 'raum', 'tee': 'raum', 'matcha': 'raum', 'mieten': 'raum', 'ausmisten': 'raum saison', 'kueche': 'raum werkzeug', 'bad': 'raum werkzeug', 'kinderzimmer': 'raum werkzeug', 'teppich': 'raum werkzeug', 'sofa': 'raum werkzeug', 'regal': 'raum werkzeug', 'kleiderschrank': 'raum werkzeug', 'bett': 'raum werkzeug', 'erste-wohnung': 'raum werkzeug', 'kissen': 'raum werkzeug', 'raumteiler': 'raum werkzeug', 'spiegel': 'raum werkzeug', 'tv-wand': 'raum werkzeug',
        'farben': 'licht', 'wandfarben': 'licht', 'licht': 'licht', 'gemuetlich': 'licht saison',
-       'weihnachten': 'saison', 'tischdeko': 'saison', 'adventskranz': 'saison', 'weihnachtsbaum': 'saison', 'fensterdeko': 'saison licht', 'silvester': 'saison', 'geschenke': 'saison', 'black-friday': 'saison', 'pflanzen': 'saison raum', 'winterdeko': 'saison',
+       'weihnachten': 'saison', 'tischdeko': 'saison', 'adventskranz': 'saison', 'weihnachtsbaum': 'saison', 'fensterdeko': 'saison licht', 'silvester': 'saison', 'geschenke': 'saison', 'black-friday': 'saison', 'pflanzen': 'saison raum', 'winterdeko': 'saison', 'valentinstag': 'saison',
        'rechner': 'werkzeug', 'raumplaner': 'werkzeug raum', 'bilderwand': 'werkzeug raum', 'farbpalette': 'werkzeug stile', 'wandfarbe-testen': 'werkzeug licht', 'lexikon': 'stile licht'}
 FILTER = [('', 'Alle'), ('stile', 'Wohnstile'), ('raum', 'Räume'), ('licht', 'Licht und Farbe'), ('saison', 'Saison'), ('werkzeug', 'Planer und Rechner')]
 
@@ -515,6 +516,7 @@ LOOK_TIPP = {
     'licht': 'Plane Licht in drei Ebenen: Grundlicht, Arbeitslicht und Akzentlicht für die Stimmung.',
     'modern': 'Wenige gute Stücke, geschlossener Stauraum und ein warmer Akzent auf ruhiger Basis.',
     'pflanzen': 'Im Winter gehören Zimmerpflanzen nah ans Fenster. Gegossen wird erst, wenn die Erde trocken ist.',
+    'valentinstag': 'Vase und Gesteck bleiben so niedrig, dass ihr euch im Sitzen gut seht.',
     'tv-wand': 'Die Bildschirmmitte hängt auf Augenhöhe im Sitzen, das Lowboard ist mindestens so breit wie der Fernseher.',
     'spiegel': 'Ein Ganzkörperspiegel ist halb so hoch wie du. Die Mitte eines Wandspiegels hängt etwa auf Augenhöhe.',
     'raumteiler': 'Neben dem Raumteiler etwa 70&nbsp;cm Durchgang frei lassen, offene Fächer lassen Licht durch.',
@@ -539,10 +541,10 @@ LOOK_TIPP = {
 }
 # Saison: Seite -> (von, bis) als Monat-Tag. Außerhalb blendet wohnideen.js die Fotos dieser Seite aus (im Quelltext bleiben sie stehen).
 LOOK_ZEIT = {'adventskranz': ('11-01', '12-24'), 'weihnachten': ('11-01', '12-26'), 'tischdeko': ('11-01', '12-26'), 'geschenke': ('11-01', '12-26'), 'weihnachtsbaum': ('11-15', '12-26'), 'fensterdeko': ('11-15', '12-26'),
-             'silvester': ('12-01', '01-01'), 'winterdeko': ('12-27', '02-28'), 'pflanzen': ('10-01', '03-31')}
+             'silvester': ('12-01', '01-01'), 'winterdeko': ('12-27', '02-28'), 'valentinstag': ('01-01', '02-14'), 'pflanzen': ('10-01', '03-31')}
 # Kurzname der Seite für Karten (Schaufenster, „Alle Räume“); ohne Eintrag: Titel aus GRID ohne „ einrichten“.
 LOOK_KURZ = {'kleine-raeume': 'Kleine Räume', 'kueche': 'Kleine Küche', 'bad': 'Kleines Bad', 'farben': 'Wandfarbe wählen', 'mieten': 'Wohnen zur Miete', 'pflanzen': 'Zimmerpflanzen', 'arbeitsecke': 'Arbeitsecke', 'flur': 'Flur und Eingang',
-             'kaffee': 'Kaffee-Ecke', 'matcha': 'Matcha', 'gemuetlich': 'Gemütlich', 'weihnachten': 'Weihnachten', 'tischdeko': 'Festliche Tischdeko', 'farbpalette': 'Farbpalette', 'bilderwand': 'Bilderwand', 'geschenke': 'Geschenke', 'fensterdeko': 'Fensterdeko', 'winterdeko': 'Winterdeko'}
+             'kaffee': 'Kaffee-Ecke', 'matcha': 'Matcha', 'gemuetlich': 'Gemütlich', 'weihnachten': 'Weihnachten', 'tischdeko': 'Festliche Tischdeko', 'farbpalette': 'Farbpalette', 'bilderwand': 'Bilderwand', 'geschenke': 'Geschenke', 'fensterdeko': 'Fensterdeko', 'winterdeko': 'Winterdeko', 'valentinstag': 'Valentinstag'}
 # Bildmitte (0 bis 1 von links) für den Hochformat-Ausschnitt (assets/<name>-h.webp); ohne Eintrag: Mitte.
 LOOK_FX = {'japandi': .34, 'modern': .42, 'start': .58, 'vintage': .36, 'weihnachten': .58, 'adventskranz': .44}
 # Kurze Filme über dem Standbild (kaffee-film.js): Foto -> Ausschnitt (object-position) für Bild und Film
@@ -1117,7 +1119,8 @@ JETZT = {'black-friday': ('2026-11-01', [('2026-11-30', 'Angebote bis 30.11.')])
          'gaestezimmer': ('2026-12-07', [('2026-12-24', 'Besuch zu Weihnachten')]),
          'silvester': ('2026-12-10', [('2026-12-31', 'Silvester am 31.12.')]),
          'winterdeko': ('2026-12-27', [('2027-01-06', 'Dreikönig am 6.1.'), ('2027-02-02', 'Lichtmess am 2.2.')]),
-         'ausmisten': ('2026-12-27', [('2027-01-31', 'Neues Jahr, neue Ordnung')])}
+         'ausmisten': ('2026-12-27', [('2027-01-31', 'Neues Jahr, neue Ordnung')]),
+         'valentinstag': ('2027-01-01', [('2027-02-14', 'Valentinstag am 14.2.')])}
 
 
 def jetzt(heute=None):
